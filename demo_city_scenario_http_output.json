@@ -1,0 +1,48 @@
+{
+  "synthetic_http_demo": true,
+  "before_revocation": {
+    "status": 200,
+    "coverage": {
+      "complete_sites": 9,
+      "configured_sites": 9
+    },
+    "scenarios": [
+      {
+        "cut_pct": 0,
+        "total_budget_huf": 126000,
+        "historical_cost_huf": 135000,
+        "uniform_gap_huf": 10500,
+        "pooled_gap_huf": 9000
+      },
+      {
+        "cut_pct": 5,
+        "total_budget_huf": 119700,
+        "historical_cost_huf": 135000,
+        "uniform_gap_huf": 15800,
+        "pooled_gap_huf": 15300
+      },
+      {
+        "cut_pct": 10,
+        "total_budget_huf": 113400,
+        "historical_cost_huf": 135000,
+        "uniform_gap_huf": 21600,
+        "pooled_gap_huf": 21600
+      },
+      {
+        "cut_pct": 20,
+        "total_budget_huf": 100800,
+        "historical_cost_huf": 135000,
+        "uniform_gap_huf": 34200,
+        "pooled_gap_huf": 34200
+      }
+    ],
+    "timed_watch_created": true,
+    "manual_hospitality_panel_disabled": true,
+    "action_authorized": false
+  },
+  "after_revocation": {
+    "historical_result_hidden": true,
+    "new_scenario_denied": true
+  },
+  "ledger_verified": true
+}

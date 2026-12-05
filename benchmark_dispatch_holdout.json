@@ -1,0 +1,108 @@
+{
+  "main": {
+    "reports": 1000,
+    "correct_routes": 250,
+    "verified_links": 250,
+    "correct_holds": 500,
+    "wrong_routes": 0,
+    "wrong_links": 0,
+    "missing_or_incorrect_holds": 0,
+    "review_linked": 116,
+    "review_separate": 134,
+    "jobs_closed": 515,
+    "integrity": 1,
+    "cases": 384,
+    "audit_events": 4713,
+    "pending_human_review": 250,
+    "runtime_seconds": 0.48,
+    "seed": 68373
+  },
+  "adversarial": [
+    {
+      "text": "A lámpa hibás volt, de tegnap megjavították.",
+      "expected": "review",
+      "actual": "review",
+      "reason": "uncertain_text",
+      "pass_": true
+    },
+    {
+      "text": "Nem világít a lámpa.",
+      "expected": "routed",
+      "actual": "routed",
+      "reason": "new_case",
+      "pass_": true
+    },
+    {
+      "text": "Füst jön a szekrényből, lámpa hibás.",
+      "expected": "review",
+      "actual": "review",
+      "reason": "hazard_review",
+      "pass_": true
+    },
+    {
+      "text": "Az útburkolat megsüllyedt.",
+      "expected": "review",
+      "actual": "review",
+      "reason": "unknown_category",
+      "pass_": true
+    },
+    {
+      "text": "A lámpa hibás?",
+      "expected": "review",
+      "actual": "review",
+      "reason": "uncertain_text",
+      "pass_": true
+    },
+    {
+      "text": "Vízszivárgás gyanúja merült fel.",
+      "expected": "review",
+      "actual": "review",
+      "reason": "uncertain_text",
+      "pass_": true
+    }
+  ],
+  "new_counterexamples": [
+    {
+      "text": "A lámpa meghibásodott, sötét van.",
+      "expected": "routed",
+      "actual": "review",
+      "reason": "unknown_category",
+      "pass_": false
+    },
+    {
+      "text": "Szerintem lámpa hibás, ellenőrizni kellene.",
+      "expected": "review",
+      "actual": "routed",
+      "reason": "new_case",
+      "pass_": false
+    },
+    {
+      "text": "Közvilágítás hibás, a kábel a földön van.",
+      "expected": "review",
+      "actual": "routed",
+      "reason": "new_case",
+      "pass_": false
+    },
+    {
+      "text": "Csőtörés? Nem tudom.",
+      "expected": "review",
+      "actual": "review",
+      "reason": "uncertain_text",
+      "pass_": true
+    },
+    {
+      "text": "A parkban illegális hulladékot jelentettek tavaly.",
+      "expected": "review",
+      "actual": "review",
+      "reason": "unknown_category",
+      "pass_": true
+    },
+    {
+      "text": "Szemétlerakás a parkban.",
+      "expected": "routed",
+      "actual": "routed",
+      "reason": "new_case",
+      "pass_": true
+    }
+  ]
+}

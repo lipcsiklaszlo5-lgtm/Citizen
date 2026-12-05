@@ -1,0 +1,53 @@
+{
+  "seed": 20261205,
+  "synthetic": true,
+  "stats": {
+    "normal": {
+      "cases": 120,
+      "nominal_stress_budget_violations": 14,
+      "robust_stress_budget_violations": 0,
+      "nominal_feasible": 120,
+      "robust_feasible": 119,
+      "robust_no_feasible": 1,
+      "paired_feasible": 106,
+      "nominal_worst_net_on_pairs": 18658,
+      "robust_worst_net_on_pairs": 41349,
+      "evaluated": 15360,
+      "nominal_unsafe_selected": 0,
+      "robust_unsafe_selected": 0,
+      "robust_interventions": 165
+    },
+    "tight": {
+      "cases": 120,
+      "nominal_stress_budget_violations": 95,
+      "robust_stress_budget_violations": 0,
+      "nominal_feasible": 120,
+      "robust_feasible": 110,
+      "robust_no_feasible": 10,
+      "paired_feasible": 25,
+      "nominal_worst_net_on_pairs": 7275,
+      "robust_worst_net_on_pairs": 9256,
+      "evaluated": 15360,
+      "nominal_unsafe_selected": 0,
+      "robust_unsafe_selected": 0,
+      "robust_interventions": 89
+    },
+    "impossible": {
+      "cases": 120,
+      "nominal_stress_budget_violations": 120,
+      "robust_stress_budget_violations": 0,
+      "nominal_feasible": 120,
+      "robust_feasible": 0,
+      "robust_no_feasible": 120,
+      "paired_feasible": 0,
+      "nominal_worst_net_on_pairs": 0,
+      "robust_worst_net_on_pairs": 0,
+      "evaluated": 15360,
+      "nominal_unsafe_selected": 0,
+      "robust_unsafe_selected": 0,
+      "robust_interventions": 0
+    }
+  },
+  "elapsed_seconds": 1.163,
+  "llm_calls": 0
+}

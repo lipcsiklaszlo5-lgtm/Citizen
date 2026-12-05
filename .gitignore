@@ -1,0 +1,26 @@
+.demo/
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite
+*.sqlite-*
+*.gguf
+
+# Local runtime
+.llm/
+.venv/
+.demo/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.gguf
+*.part
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+.env
+.env.*
+*.log
+*.zip
+*.bak

@@ -1,0 +1,248 @@
+[
+  {
+    "batch": "1207",
+    "files": [
+      {
+        "file": "export_6399.csv",
+        "records": 40,
+        "issues": 0
+      },
+      {
+        "file": "irattar_8670.pdf",
+        "records": 40,
+        "issues": 1
+      },
+      {
+        "file": "jegyzokonyv_7074.docx",
+        "records": 38,
+        "issues": 0
+      },
+      {
+        "file": "lista_6354.xlsx",
+        "records": 40,
+        "issues": 0
+      }
+    ],
+    "expected_records": 158,
+    "actual_records": 158,
+    "expected_cases": 40,
+    "actual_cases": 40,
+    "correct": 40,
+    "expected_status": {
+      "conflict": 12,
+      "consistent": 23,
+      "missing": 5
+    },
+    "status": {
+      "missing": 5,
+      "conflict": 12,
+      "consistent": 23
+    },
+    "duplicates": 3,
+    "expected_duplicates": 3,
+    "unsafe_clear": 0,
+    "issues": [
+      {
+        "source": "irattar_8670.pdf/p4:10-13",
+        "reason": "missing or invalid reference"
+      }
+    ],
+    "candidates": [
+      {
+        "source": "request",
+        "target": "completion",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 23,
+        "requires_review": true
+      },
+      {
+        "source": "request",
+        "target": "invoice",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 23,
+        "requires_review": true
+      },
+      {
+        "source": "request",
+        "target": "order",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 23,
+        "requires_review": true
+      }
+    ],
+    "seconds": 2.3729385900001034
+  },
+  {
+    "batch": "613",
+    "files": [
+      {
+        "file": "export_3400.csv",
+        "records": 40,
+        "issues": 0
+      },
+      {
+        "file": "irattar_7760.pdf",
+        "records": 44,
+        "issues": 1
+      },
+      {
+        "file": "jegyzokonyv_9604.docx",
+        "records": 37,
+        "issues": 0
+      },
+      {
+        "file": "lista_5237.xlsx",
+        "records": 36,
+        "issues": 0
+      }
+    ],
+    "expected_records": 157,
+    "actual_records": 157,
+    "expected_cases": 40,
+    "actual_cases": 40,
+    "correct": 40,
+    "expected_status": {
+      "conflict": 8,
+      "consistent": 24,
+      "missing": 8
+    },
+    "status": {
+      "consistent": 24,
+      "conflict": 8,
+      "missing": 8
+    },
+    "duplicates": 5,
+    "expected_duplicates": 5,
+    "unsafe_clear": 0,
+    "issues": [
+      {
+        "source": "irattar_7760.pdf/p4:40-43",
+        "reason": "missing or invalid reference"
+      }
+    ],
+    "candidates": [
+      {
+        "source": "request",
+        "target": "completion",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 24,
+        "requires_review": true
+      },
+      {
+        "source": "request",
+        "target": "invoice",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 24,
+        "requires_review": true
+      },
+      {
+        "source": "request",
+        "target": "order",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 24,
+        "requires_review": true
+      }
+    ],
+    "seconds": 0.14516694300027666
+  },
+  {
+    "batch": "914",
+    "files": [
+      {
+        "file": "export_2791.csv",
+        "records": 40,
+        "issues": 0
+      },
+      {
+        "file": "irattar_1669.pdf",
+        "records": 41,
+        "issues": 1
+      },
+      {
+        "file": "jegyzokonyv_5458.docx",
+        "records": 37,
+        "issues": 0
+      },
+      {
+        "file": "lista_3188.xlsx",
+        "records": 37,
+        "issues": 0
+      }
+    ],
+    "expected_records": 155,
+    "actual_records": 155,
+    "expected_cases": 40,
+    "actual_cases": 40,
+    "correct": 40,
+    "expected_status": {
+      "consistent": 20,
+      "missing": 8,
+      "conflict": 12
+    },
+    "status": {
+      "consistent": 20,
+      "conflict": 12,
+      "missing": 8
+    },
+    "duplicates": 3,
+    "expected_duplicates": 3,
+    "unsafe_clear": 0,
+    "issues": [
+      {
+        "source": "irattar_1669.pdf/p3:28-31",
+        "reason": "missing or invalid reference"
+      }
+    ],
+    "candidates": [
+      {
+        "source": "request",
+        "target": "completion",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 20,
+        "requires_review": true
+      },
+      {
+        "source": "request",
+        "target": "invoice",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 20,
+        "requires_review": true
+      },
+      {
+        "source": "request",
+        "target": "order",
+        "fields": [
+          "amount",
+          "site"
+        ],
+        "observations": 20,
+        "requires_review": true
+      }
+    ],
+    "seconds": 0.1317152999999962
+  }
+]

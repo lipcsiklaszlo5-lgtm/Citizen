@@ -1,0 +1,22 @@
+{
+  "mode": "synthetic",
+  "primary_workspace": "tourism",
+  "secondary_workspace": "maintenance",
+  "active_workspaces_after_expiry": [
+    "tourism"
+  ],
+  "watch_reports_before_expiry": 2,
+  "watch_reports_after_expiry": 1,
+  "expired_watch_total_runs": 1,
+  "city_report_scope": [
+    "dispatch",
+    "maintenance",
+    "public_safety",
+    "security_provider",
+    "tourism"
+  ],
+  "city_open_jobs": 3,
+  "city_report_visible_after_revocation": false,
+  "direct_read_denied_after_revocation": true,
+  "audit_chain_valid": true
+}

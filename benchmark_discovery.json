@@ -1,0 +1,142 @@
+{
+  "1731": {
+    "files": 4,
+    "expected_records": 224,
+    "extracted": 224,
+    "unexpected_records": 0,
+    "correct_fields": 1568,
+    "total_fields": 1568,
+    "cases_correct": 56,
+    "cases_total": 56,
+    "links": 131,
+    "wrong_links": 0,
+    "eligible_links": 119,
+    "eligible_links_found": 119,
+    "wrong_consistent": 0,
+    "statuses": {
+      "ambiguous": 14,
+      "conflict": 14,
+      "consistent": 21,
+      "missing": 7
+    },
+    "unlinked": 37,
+    "issue_reasons": {
+      "missing_or_ambiguous_org": 2,
+      "image_only_or_empty_page": 1
+    },
+    "errors": [],
+    "seconds": 2.239
+  },
+  "2909": {
+    "files": 4,
+    "expected_records": 224,
+    "extracted": 224,
+    "unexpected_records": 0,
+    "correct_fields": 1568,
+    "total_fields": 1568,
+    "cases_correct": 56,
+    "cases_total": 56,
+    "links": 131,
+    "wrong_links": 0,
+    "eligible_links": 119,
+    "eligible_links_found": 119,
+    "wrong_consistent": 0,
+    "statuses": {
+      "ambiguous": 14,
+      "consistent": 21,
+      "conflict": 14,
+      "missing": 7
+    },
+    "unlinked": 37,
+    "issue_reasons": {
+      "image_only_or_empty_page": 1,
+      "missing_or_ambiguous_org": 2
+    },
+    "errors": [],
+    "seconds": 0.287
+  },
+  "4817": {
+    "files": 4,
+    "expected_records": 224,
+    "extracted": 224,
+    "unexpected_records": 0,
+    "correct_fields": 1568,
+    "total_fields": 1568,
+    "cases_correct": 56,
+    "cases_total": 56,
+    "links": 131,
+    "wrong_links": 0,
+    "eligible_links": 119,
+    "eligible_links_found": 119,
+    "wrong_consistent": 0,
+    "statuses": {
+      "ambiguous": 14,
+      "consistent": 21,
+      "conflict": 14,
+      "missing": 7
+    },
+    "unlinked": 37,
+    "issue_reasons": {
+      "image_only_or_empty_page": 1,
+      "missing_or_ambiguous_org": 2
+    },
+    "errors": [],
+    "seconds": 0.297
+  },
+  "6011": {
+    "files": 4,
+    "expected_records": 224,
+    "extracted": 224,
+    "unexpected_records": 0,
+    "correct_fields": 1568,
+    "total_fields": 1568,
+    "cases_correct": 56,
+    "cases_total": 56,
+    "links": 131,
+    "wrong_links": 0,
+    "eligible_links": 119,
+    "eligible_links_found": 119,
+    "wrong_consistent": 0,
+    "statuses": {
+      "missing": 7,
+      "consistent": 21,
+      "conflict": 14,
+      "ambiguous": 14
+    },
+    "unlinked": 37,
+    "issue_reasons": {
+      "missing_or_ambiguous_org": 2,
+      "image_only_or_empty_page": 1
+    },
+    "errors": [],
+    "seconds": 0.263
+  },
+  "7927": {
+    "files": 4,
+    "expected_records": 224,
+    "extracted": 224,
+    "unexpected_records": 0,
+    "correct_fields": 1568,
+    "total_fields": 1568,
+    "cases_correct": 56,
+    "cases_total": 56,
+    "links": 131,
+    "wrong_links": 0,
+    "eligible_links": 119,
+    "eligible_links_found": 119,
+    "wrong_consistent": 0,
+    "statuses": {
+      "consistent": 21,
+      "conflict": 14,
+      "ambiguous": 14,
+      "missing": 7
+    },
+    "unlinked": 37,
+    "issue_reasons": {
+      "image_only_or_empty_page": 1,
+      "missing_or_ambiguous_org": 2
+    },
+    "errors": [],
+    "seconds": 0.278
+  }
+}

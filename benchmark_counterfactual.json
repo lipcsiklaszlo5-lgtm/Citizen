@@ -1,0 +1,3665 @@
+{
+  "training": {
+    "selected": [
+      0,
+      1,
+      2
+    ],
+    "ranked": [
+      {
+        "ids": [
+          0
+        ],
+        "worst_savings": 16485,
+        "eligible": true
+      },
+      {
+        "ids": [
+          1
+        ],
+        "worst_savings": 6560,
+        "eligible": true
+      },
+      {
+        "ids": [
+          2
+        ],
+        "worst_savings": 4215,
+        "eligible": true
+      },
+      {
+        "ids": [
+          0,
+          1
+        ],
+        "worst_savings": 23565,
+        "eligible": true
+      },
+      {
+        "ids": [
+          0,
+          2
+        ],
+        "worst_savings": 21480,
+        "eligible": true
+      },
+      {
+        "ids": [
+          1,
+          2
+        ],
+        "worst_savings": 11425,
+        "eligible": true
+      },
+      {
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "worst_savings": 28690,
+        "eligible": true
+      }
+    ],
+    "rejected": [
+      {
+        "ids": [
+          3
+        ],
+        "reason": "unapproved or independent control"
+      },
+      {
+        "ids": [
+          0,
+          3
+        ],
+        "reason": "unapproved or independent control"
+      },
+      {
+        "ids": [
+          1,
+          3
+        ],
+        "reason": "unapproved or independent control"
+      },
+      {
+        "ids": [
+          2,
+          3
+        ],
+        "reason": "unapproved or independent control"
+      },
+      {
+        "ids": [
+          0,
+          1,
+          3
+        ],
+        "reason": "unapproved or independent control"
+      },
+      {
+        "ids": [
+          0,
+          2,
+          3
+        ],
+        "reason": "unapproved or independent control"
+      },
+      {
+        "ids": [
+          1,
+          2,
+          3
+        ],
+        "reason": "unapproved or independent control"
+      },
+      {
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "reason": "unapproved or independent control"
+      }
+    ],
+    "training_ids": [
+      "normal:0",
+      "peak:0",
+      "normal:1",
+      "peak:1",
+      "normal:2",
+      "peak:2",
+      "normal:3",
+      "peak:3"
+    ],
+    "training_digests": [
+      "702b2f1063490cc9142c846574b17a8b6dc09d11d7fc51a413495bfc116dc246",
+      "50674b8efc47da03d117d4adbbe4aa68f251e310b65166327313a43df46bfa6f",
+      "b38e982163a3dc7f031ea98c9ab35b3a6c7b6428facd8031235823ce13a78080",
+      "108cde49c9b246dd65285378b58bd9eb7a3ea973b12a15d28c249d35dad9f146",
+      "a1745c37dc6dc5a4c69d32a9b4287a11a80c88290cf338ad1d19ff4d81cb1db1",
+      "b8522c3f1a146b979aa54ee070860e17119c233f9abd5940d5b8555cfc8d1416",
+      "0893d15dc1942955ec553209cec925297538c072adcf216fe33fa5fa19001c17",
+      "0cdc68546a59fc111dcb9afb03e5eeeba071e5a85932a6c63b7421f9f4c24dd2"
+    ],
+    "spec": "7cc3e0f4d5d1dadc69d7c94212357ce3fb247a2e75e853fc2f8409f010162f8e"
+  },
+  "holdout": {
+    "status": "review",
+    "assessment": {
+      "rows": [
+        {
+          "base": {
+            "scenario": "normal:100",
+            "cases": 116,
+            "labor_minutes": 1680,
+            "labor_value": 111925,
+            "fee": 0,
+            "modeled_cost": 111925,
+            "by_pool": {
+              "gate": 251,
+              "office": 802,
+              "dispatch": 69,
+              "maintenance": 558
+            },
+            "queue_minutes": {
+              "gate": 8,
+              "office": 1058,
+              "dispatch": 9,
+              "maintenance": 157
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 32,
+                "mean": 17.32
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 29,
+                "mean": 16.175
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 69,
+                "mean": 50.86363636363637
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 78,
+                "mean": 70.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:100",
+            "cases": 116,
+            "labor_minutes": 1171,
+            "labor_value": 78840,
+            "fee": 5500,
+            "modeled_cost": 84340,
+            "by_pool": {
+              "gate": 251,
+              "office": 293,
+              "dispatch": 69,
+              "maintenance": 558
+            },
+            "queue_minutes": {
+              "gate": 8,
+              "office": 13,
+              "dispatch": 9,
+              "maintenance": 193
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 2
+            },
+            "applied": {
+              "camping/register": 48,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 10,
+                "mean": 5.78
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 8,
+                "mean": 5.95
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 56,
+                "mean": 38.68181818181818
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 15,
+                "mean": 11.5
+              }
+            }
+          },
+          "savings": 27585,
+          "minutes_saved": 509,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:100",
+            "cases": 184,
+            "labor_minutes": 2510,
+            "labor_value": 165615,
+            "fee": 0,
+            "modeled_cost": 165615,
+            "by_pool": {
+              "gate": 416,
+              "office": 1265,
+              "dispatch": 111,
+              "maintenance": 718
+            },
+            "queue_minutes": {
+              "gate": 51,
+              "office": 17084,
+              "dispatch": 23,
+              "maintenance": 303
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 33,
+                "p95": 158,
+                "mean": 96.48235294117647
+              },
+              "keys": {
+                "n": 60,
+                "misses": 47,
+                "p95": 156,
+                "mean": 99.6
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 191,
+                "mean": 132.66666666666666
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 6,
+                "p95": 274,
+                "mean": 236.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:100",
+            "cases": 184,
+            "labor_minutes": 1653,
+            "labor_value": 109910,
+            "fee": 5500,
+            "modeled_cost": 115410,
+            "by_pool": {
+              "gate": 416,
+              "office": 408,
+              "dispatch": 111,
+              "maintenance": 718
+            },
+            "queue_minutes": {
+              "gate": 51,
+              "office": 47,
+              "dispatch": 23,
+              "maintenance": 664
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 2
+            },
+            "applied": {
+              "camping/register": 83,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 9,
+                "mean": 6.08235294117647
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 9,
+                "mean": 5.833333333333333
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 74,
+                "mean": 46.93939393939394
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 13,
+                "mean": 11.166666666666666
+              }
+            }
+          },
+          "savings": 50205,
+          "minutes_saved": 857,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:101",
+            "cases": 116,
+            "labor_minutes": 1688,
+            "labor_value": 112480,
+            "fee": 0,
+            "modeled_cost": 112480,
+            "by_pool": {
+              "gate": 254,
+              "office": 805,
+              "dispatch": 66,
+              "maintenance": 563
+            },
+            "queue_minutes": {
+              "gate": 8,
+              "office": 959,
+              "dispatch": 4,
+              "maintenance": 93
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 33,
+                "mean": 18.94
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 25,
+                "mean": 13.875
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 62,
+                "mean": 46.22727272727273
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 74,
+                "mean": 58.25
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:101",
+            "cases": 116,
+            "labor_minutes": 1161,
+            "labor_value": 78225,
+            "fee": 5500,
+            "modeled_cost": 83725,
+            "by_pool": {
+              "gate": 254,
+              "office": 278,
+              "dispatch": 66,
+              "maintenance": 563
+            },
+            "queue_minutes": {
+              "gate": 8,
+              "office": 14,
+              "dispatch": 4,
+              "maintenance": 97
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 1
+            },
+            "applied": {
+              "camping/register": 49,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 8,
+                "mean": 5.84
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 8,
+                "mean": 5.575
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 49,
+                "mean": 34.18181818181818
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 14,
+                "mean": 11.75
+              }
+            }
+          },
+          "savings": 28755,
+          "minutes_saved": 527,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:101",
+            "cases": 184,
+            "labor_minutes": 2670,
+            "labor_value": 176730,
+            "fee": 0,
+            "modeled_cost": 176730,
+            "by_pool": {
+              "gate": 427,
+              "office": 1336,
+              "dispatch": 108,
+              "maintenance": 799
+            },
+            "queue_minutes": {
+              "gate": 75,
+              "office": 24775,
+              "dispatch": 13,
+              "maintenance": 83
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 60,
+                "p95": 216,
+                "mean": 150.30588235294118
+              },
+              "keys": {
+                "n": 60,
+                "misses": 57,
+                "p95": 214,
+                "mean": 126.9
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 2,
+                "p95": 243,
+                "mean": 173.75757575757575
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 4,
+                "p95": 401,
+                "mean": 248.66666666666666
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:101",
+            "cases": 184,
+            "labor_minutes": 1801,
+            "labor_value": 120245,
+            "fee": 5500,
+            "modeled_cost": 125745,
+            "by_pool": {
+              "gate": 427,
+              "office": 467,
+              "dispatch": 108,
+              "maintenance": 799
+            },
+            "queue_minutes": {
+              "gate": 75,
+              "office": 124,
+              "dispatch": 13,
+              "maintenance": 321
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 3
+            },
+            "applied": {
+              "camping/register": 82,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 12,
+                "mean": 6.976470588235294
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 12,
+                "mean": 7.233333333333333
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 59,
+                "mean": 38.60606060606061
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 18,
+                "mean": 13.0
+              }
+            }
+          },
+          "savings": 50985,
+          "minutes_saved": 869,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:102",
+            "cases": 116,
+            "labor_minutes": 1703,
+            "labor_value": 113375,
+            "fee": 0,
+            "modeled_cost": 113375,
+            "by_pool": {
+              "gate": 259,
+              "office": 794,
+              "dispatch": 82,
+              "maintenance": 568
+            },
+            "queue_minutes": {
+              "gate": 7,
+              "office": 1551,
+              "dispatch": 23,
+              "maintenance": 211
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 45,
+                "mean": 22.7
+              },
+              "keys": {
+                "n": 40,
+                "misses": 1,
+                "p95": 44,
+                "mean": 19.375
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 82,
+                "mean": 61.18181818181818
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 79,
+                "mean": 59.75
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:102",
+            "cases": 116,
+            "labor_minutes": 1198,
+            "labor_value": 80550,
+            "fee": 5500,
+            "modeled_cost": 86050,
+            "by_pool": {
+              "gate": 259,
+              "office": 289,
+              "dispatch": 82,
+              "maintenance": 568
+            },
+            "queue_minutes": {
+              "gate": 7,
+              "office": 10,
+              "dispatch": 23,
+              "maintenance": 242
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 2
+            },
+            "applied": {
+              "camping/register": 48,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 9,
+                "mean": 5.94
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 8,
+                "mean": 5.75
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 65,
+                "mean": 42.59090909090909
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 14,
+                "mean": 11.5
+              }
+            }
+          },
+          "savings": 27325,
+          "minutes_saved": 505,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:102",
+            "cases": 184,
+            "labor_minutes": 2626,
+            "labor_value": 173745,
+            "fee": 0,
+            "modeled_cost": 173745,
+            "by_pool": {
+              "gate": 418,
+              "office": 1309,
+              "dispatch": 117,
+              "maintenance": 782
+            },
+            "queue_minutes": {
+              "gate": 99,
+              "office": 15545,
+              "dispatch": 8,
+              "maintenance": 143
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 27,
+                "p95": 181,
+                "mean": 100.43529411764706
+              },
+              "keys": {
+                "n": 60,
+                "misses": 48,
+                "p95": 173,
+                "mean": 81.68333333333334
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 210,
+                "mean": 117.6969696969697
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 3,
+                "p95": 298,
+                "mean": 183.16666666666666
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:102",
+            "cases": 184,
+            "labor_minutes": 1764,
+            "labor_value": 117715,
+            "fee": 5500,
+            "modeled_cost": 123215,
+            "by_pool": {
+              "gate": 418,
+              "office": 447,
+              "dispatch": 117,
+              "maintenance": 782
+            },
+            "queue_minutes": {
+              "gate": 99,
+              "office": 76,
+              "dispatch": 8,
+              "maintenance": 198
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 4
+            },
+            "applied": {
+              "camping/register": 81,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 11,
+                "mean": 6.729411764705882
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 13,
+                "mean": 6.85
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 52,
+                "mean": 34.484848484848484
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 15,
+                "mean": 11.5
+              }
+            }
+          },
+          "savings": 50530,
+          "minutes_saved": 862,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:103",
+            "cases": 116,
+            "labor_minutes": 1737,
+            "labor_value": 115435,
+            "fee": 0,
+            "modeled_cost": 115435,
+            "by_pool": {
+              "dispatch": 68,
+              "gate": 263,
+              "office": 856,
+              "maintenance": 550
+            },
+            "queue_minutes": {
+              "dispatch": 6,
+              "gate": 11,
+              "office": 1066,
+              "maintenance": 18
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 36,
+                "mean": 19.92
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 28,
+                "mean": 15.25
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 72,
+                "mean": 44.77272727272727
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 85,
+                "mean": 61.75
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:103",
+            "cases": 116,
+            "labor_minutes": 1193,
+            "labor_value": 80075,
+            "fee": 5500,
+            "modeled_cost": 85575,
+            "by_pool": {
+              "dispatch": 68,
+              "gate": 263,
+              "maintenance": 550,
+              "office": 312
+            },
+            "queue_minutes": {
+              "dispatch": 6,
+              "gate": 11,
+              "maintenance": 78,
+              "office": 28
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 4
+            },
+            "applied": {
+              "camping/register": 46,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 10,
+                "mean": 6.32
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 10,
+                "mean": 6.55
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 54,
+                "mean": 32.90909090909091
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 12,
+                "mean": 11.0
+              }
+            }
+          },
+          "savings": 29860,
+          "minutes_saved": 544,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:103",
+            "cases": 184,
+            "labor_minutes": 2624,
+            "labor_value": 173700,
+            "fee": 0,
+            "modeled_cost": 173700,
+            "by_pool": {
+              "gate": 404,
+              "office": 1307,
+              "dispatch": 130,
+              "maintenance": 783
+            },
+            "queue_minutes": {
+              "gate": 43,
+              "office": 14056,
+              "dispatch": 19,
+              "maintenance": 88
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 23,
+                "p95": 173,
+                "mean": 88.09411764705882
+              },
+              "keys": {
+                "n": 60,
+                "misses": 51,
+                "p95": 169,
+                "mean": 77.35
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 196,
+                "mean": 110.15151515151516
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 3,
+                "p95": 234,
+                "mean": 177.66666666666666
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:103",
+            "cases": 184,
+            "labor_minutes": 1770,
+            "labor_value": 118190,
+            "fee": 5500,
+            "modeled_cost": 123690,
+            "by_pool": {
+              "gate": 404,
+              "office": 453,
+              "dispatch": 130,
+              "maintenance": 783
+            },
+            "queue_minutes": {
+              "gate": 43,
+              "office": 92,
+              "dispatch": 19,
+              "maintenance": 552
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 5
+            },
+            "applied": {
+              "camping/register": 80,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 13,
+                "mean": 6.764705882352941
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 10,
+                "mean": 6.133333333333334
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 85,
+                "mean": 45.96969696969697
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 12,
+                "mean": 10.166666666666666
+              }
+            }
+          },
+          "savings": 50010,
+          "minutes_saved": 854,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:104",
+            "cases": 116,
+            "labor_minutes": 1690,
+            "labor_value": 112530,
+            "fee": 0,
+            "modeled_cost": 112530,
+            "by_pool": {
+              "gate": 239,
+              "office": 815,
+              "dispatch": 86,
+              "maintenance": 550
+            },
+            "queue_minutes": {
+              "gate": 11,
+              "office": 929,
+              "dispatch": 10,
+              "maintenance": 131
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 29,
+                "mean": 16.44
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 26,
+                "mean": 14.225
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 77,
+                "mean": 51.5
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 87,
+                "mean": 61.75
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:104",
+            "cases": 116,
+            "labor_minutes": 1168,
+            "labor_value": 78600,
+            "fee": 5500,
+            "modeled_cost": 84100,
+            "by_pool": {
+              "gate": 239,
+              "office": 293,
+              "dispatch": 86,
+              "maintenance": 550
+            },
+            "queue_minutes": {
+              "gate": 11,
+              "office": 15,
+              "dispatch": 10,
+              "maintenance": 106
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 2
+            },
+            "applied": {
+              "camping/register": 48,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 7,
+                "mean": 5.64
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 8,
+                "mean": 6.025
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 52,
+                "mean": 35.18181818181818
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 15,
+                "mean": 10.75
+              }
+            }
+          },
+          "savings": 28430,
+          "minutes_saved": 522,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:104",
+            "cases": 184,
+            "labor_minutes": 2555,
+            "labor_value": 168995,
+            "fee": 0,
+            "modeled_cost": 168995,
+            "by_pool": {
+              "gate": 400,
+              "office": 1286,
+              "dispatch": 118,
+              "maintenance": 751
+            },
+            "queue_minutes": {
+              "gate": 84,
+              "office": 16404,
+              "dispatch": 9,
+              "maintenance": 61
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 23,
+                "p95": 158,
+                "mean": 93.49411764705883
+              },
+              "keys": {
+                "n": 60,
+                "misses": 43,
+                "p95": 157,
+                "mean": 94.78333333333333
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 188,
+                "mean": 127.27272727272727
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 5,
+                "p95": 320,
+                "mean": 213.16666666666666
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:104",
+            "cases": 184,
+            "labor_minutes": 1725,
+            "labor_value": 115045,
+            "fee": 5500,
+            "modeled_cost": 120545,
+            "by_pool": {
+              "gate": 400,
+              "office": 456,
+              "dispatch": 118,
+              "maintenance": 751
+            },
+            "queue_minutes": {
+              "gate": 84,
+              "office": 61,
+              "dispatch": 9,
+              "maintenance": 108
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 6
+            },
+            "applied": {
+              "camping/register": 79,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 11,
+                "mean": 6.5058823529411764
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 11,
+                "mean": 6.6
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 45,
+                "mean": 30.87878787878788
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 13,
+                "mean": 10.666666666666666
+              }
+            }
+          },
+          "savings": 48450,
+          "minutes_saved": 830,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:105",
+            "cases": 116,
+            "labor_minutes": 1673,
+            "labor_value": 111200,
+            "fee": 0,
+            "modeled_cost": 111200,
+            "by_pool": {
+              "gate": 254,
+              "dispatch": 77,
+              "office": 804,
+              "maintenance": 538
+            },
+            "queue_minutes": {
+              "gate": 12,
+              "dispatch": 3,
+              "office": 1396,
+              "maintenance": 39
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 45,
+                "mean": 20.68
+              },
+              "keys": {
+                "n": 40,
+                "misses": 2,
+                "p95": 44,
+                "mean": 16.775
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 74,
+                "mean": 49.0
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 101,
+                "mean": 85.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:105",
+            "cases": 116,
+            "labor_minutes": 1145,
+            "labor_value": 76880,
+            "fee": 5500,
+            "modeled_cost": 82380,
+            "by_pool": {
+              "gate": 254,
+              "dispatch": 77,
+              "office": 276,
+              "maintenance": 538
+            },
+            "queue_minutes": {
+              "gate": 12,
+              "dispatch": 3,
+              "office": 6,
+              "maintenance": 102
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 3
+            },
+            "applied": {
+              "camping/register": 47,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 8,
+                "mean": 5.84
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 8,
+                "mean": 5.625
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 49,
+                "mean": 33.72727272727273
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 11,
+                "mean": 9.75
+              }
+            }
+          },
+          "savings": 28820,
+          "minutes_saved": 528,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:105",
+            "cases": 184,
+            "labor_minutes": 2565,
+            "labor_value": 169290,
+            "fee": 0,
+            "modeled_cost": 169290,
+            "by_pool": {
+              "gate": 418,
+              "dispatch": 111,
+              "office": 1306,
+              "maintenance": 730
+            },
+            "queue_minutes": {
+              "gate": 54,
+              "dispatch": 8,
+              "office": 22751,
+              "maintenance": 76
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 47,
+                "p95": 199,
+                "mean": 127.04705882352941
+              },
+              "keys": {
+                "n": 60,
+                "misses": 55,
+                "p95": 198,
+                "mean": 132.93333333333334
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 230,
+                "mean": 163.24242424242425
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 3,
+                "p95": 357,
+                "mean": 215.33333333333334
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:105",
+            "cases": 184,
+            "labor_minutes": 1705,
+            "labor_value": 113390,
+            "fee": 5500,
+            "modeled_cost": 118890,
+            "by_pool": {
+              "gate": 418,
+              "dispatch": 111,
+              "office": 446,
+              "maintenance": 730
+            },
+            "queue_minutes": {
+              "gate": 54,
+              "dispatch": 8,
+              "office": 59,
+              "maintenance": 146
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 3
+            },
+            "applied": {
+              "camping/register": 82,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 10,
+                "mean": 6.270588235294118
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 10,
+                "mean": 6.466666666666667
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 52,
+                "mean": 31.151515151515152
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 15,
+                "mean": 11.333333333333334
+              }
+            }
+          },
+          "savings": 50400,
+          "minutes_saved": 860,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:106",
+            "cases": 116,
+            "labor_minutes": 1650,
+            "labor_value": 109295,
+            "fee": 0,
+            "modeled_cost": 109295,
+            "by_pool": {
+              "office": 831,
+              "gate": 251,
+              "dispatch": 75,
+              "maintenance": 493
+            },
+            "queue_minutes": {
+              "office": 1580,
+              "gate": 20,
+              "dispatch": 3,
+              "maintenance": 109
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 43,
+                "mean": 21.44
+              },
+              "keys": {
+                "n": 40,
+                "misses": 2,
+                "p95": 44,
+                "mean": 20.95
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 93,
+                "mean": 53.27272727272727
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 90,
+                "mean": 70.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:106",
+            "cases": 116,
+            "labor_minutes": 1111,
+            "labor_value": 74260,
+            "fee": 5500,
+            "modeled_cost": 79760,
+            "by_pool": {
+              "office": 292,
+              "gate": 251,
+              "dispatch": 75,
+              "maintenance": 493
+            },
+            "queue_minutes": {
+              "office": 24,
+              "gate": 20,
+              "dispatch": 3,
+              "maintenance": 99
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 3
+            },
+            "applied": {
+              "camping/register": 47,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 9,
+                "mean": 6.18
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 9,
+                "mean": 6.2
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 54,
+                "mean": 31.454545454545453
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 11,
+                "mean": 9.5
+              }
+            }
+          },
+          "savings": 29535,
+          "minutes_saved": 539,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:106",
+            "cases": 184,
+            "labor_minutes": 2614,
+            "labor_value": 172945,
+            "fee": 0,
+            "modeled_cost": 172945,
+            "by_pool": {
+              "gate": 422,
+              "office": 1300,
+              "dispatch": 111,
+              "maintenance": 781
+            },
+            "queue_minutes": {
+              "gate": 82,
+              "office": 18874,
+              "dispatch": 23,
+              "maintenance": 113
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 32,
+                "p95": 189,
+                "mean": 109.0
+              },
+              "keys": {
+                "n": 60,
+                "misses": 55,
+                "p95": 186,
+                "mean": 103.76666666666667
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 224,
+                "mean": 145.63636363636363
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 4,
+                "p95": 320,
+                "mean": 234.83333333333334
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:106",
+            "cases": 184,
+            "labor_minutes": 1803,
+            "labor_value": 120230,
+            "fee": 5500,
+            "modeled_cost": 125730,
+            "by_pool": {
+              "gate": 422,
+              "office": 489,
+              "dispatch": 111,
+              "maintenance": 781
+            },
+            "queue_minutes": {
+              "gate": 82,
+              "office": 54,
+              "dispatch": 23,
+              "maintenance": 514
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 7
+            },
+            "applied": {
+              "camping/register": 78,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 12,
+                "mean": 6.8352941176470585
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 10,
+                "mean": 6.8
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 79,
+                "mean": 44.303030303030305
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 14,
+                "mean": 11.666666666666666
+              }
+            }
+          },
+          "savings": 47215,
+          "minutes_saved": 811,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:107",
+            "cases": 116,
+            "labor_minutes": 1684,
+            "labor_value": 111950,
+            "fee": 0,
+            "modeled_cost": 111950,
+            "by_pool": {
+              "dispatch": 82,
+              "gate": 257,
+              "office": 798,
+              "maintenance": 547
+            },
+            "queue_minutes": {
+              "dispatch": 9,
+              "gate": 4,
+              "office": 952,
+              "maintenance": 23
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 34,
+                "mean": 19.18
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 24,
+                "mean": 12.675
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 62,
+                "mean": 44.27272727272727
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 67,
+                "mean": 58.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:107",
+            "cases": 116,
+            "labor_minutes": 1153,
+            "labor_value": 77435,
+            "fee": 5500,
+            "modeled_cost": 82935,
+            "by_pool": {
+              "dispatch": 82,
+              "gate": 257,
+              "maintenance": 547,
+              "office": 267
+            },
+            "queue_minutes": {
+              "dispatch": 9,
+              "gate": 4,
+              "maintenance": 28,
+              "office": 8
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 1
+            },
+            "applied": {
+              "camping/register": 49,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 7,
+                "mean": 5.84
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 7,
+                "mean": 5.275
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 41,
+                "mean": 31.272727272727273
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 13,
+                "mean": 10.25
+              }
+            }
+          },
+          "savings": 29015,
+          "minutes_saved": 531,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:107",
+            "cases": 184,
+            "labor_minutes": 2626,
+            "labor_value": 174110,
+            "fee": 0,
+            "modeled_cost": 174110,
+            "by_pool": {
+              "gate": 421,
+              "office": 1280,
+              "dispatch": 108,
+              "maintenance": 817
+            },
+            "queue_minutes": {
+              "gate": 56,
+              "office": 20859,
+              "dispatch": 20,
+              "maintenance": 119
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 48,
+                "p95": 166,
+                "mean": 120.09411764705882
+              },
+              "keys": {
+                "n": 60,
+                "misses": 57,
+                "p95": 159,
+                "mean": 121.45
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 208,
+                "mean": 144.6969696969697
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 4,
+                "p95": 312,
+                "mean": 235.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:107",
+            "cases": 184,
+            "labor_minutes": 1779,
+            "labor_value": 119055,
+            "fee": 5500,
+            "modeled_cost": 124555,
+            "by_pool": {
+              "gate": 421,
+              "office": 433,
+              "dispatch": 108,
+              "maintenance": 817
+            },
+            "queue_minutes": {
+              "gate": 56,
+              "office": 31,
+              "dispatch": 20,
+              "maintenance": 510
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 2
+            },
+            "applied": {
+              "camping/register": 83,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 9,
+                "mean": 6.023529411764706
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 9,
+                "mean": 6.233333333333333
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 70,
+                "mean": 45.09090909090909
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 14,
+                "mean": 11.166666666666666
+              }
+            }
+          },
+          "savings": 49555,
+          "minutes_saved": 847,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:108",
+            "cases": 116,
+            "labor_minutes": 1636,
+            "labor_value": 108260,
+            "fee": 0,
+            "modeled_cost": 108260,
+            "by_pool": {
+              "gate": 268,
+              "office": 800,
+              "dispatch": 72,
+              "maintenance": 496
+            },
+            "queue_minutes": {
+              "gate": 9,
+              "office": 679,
+              "dispatch": 2,
+              "maintenance": 34
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 31,
+                "mean": 16.88
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 24,
+                "mean": 11.775
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 52,
+                "mean": 38.13636363636363
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 61,
+                "mean": 51.5
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:108",
+            "cases": 116,
+            "labor_minutes": 1113,
+            "labor_value": 74265,
+            "fee": 5500,
+            "modeled_cost": 79765,
+            "by_pool": {
+              "gate": 268,
+              "office": 277,
+              "dispatch": 72,
+              "maintenance": 496
+            },
+            "queue_minutes": {
+              "gate": 9,
+              "office": 7,
+              "dispatch": 2,
+              "maintenance": 19
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 1
+            },
+            "applied": {
+              "camping/register": 49,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 8,
+                "mean": 6.04
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 8,
+                "mean": 5.725
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 40,
+                "mean": 27.772727272727273
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 11,
+                "mean": 9.5
+              }
+            }
+          },
+          "savings": 28495,
+          "minutes_saved": 523,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:108",
+            "cases": 184,
+            "labor_minutes": 2585,
+            "labor_value": 170315,
+            "fee": 0,
+            "modeled_cost": 170315,
+            "by_pool": {
+              "gate": 438,
+              "office": 1315,
+              "dispatch": 110,
+              "maintenance": 722
+            },
+            "queue_minutes": {
+              "gate": 61,
+              "office": 12990,
+              "dispatch": 11,
+              "maintenance": 53
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 16,
+                "p95": 164,
+                "mean": 83.8
+              },
+              "keys": {
+                "n": 60,
+                "misses": 41,
+                "p95": 162,
+                "mean": 70.36666666666666
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 196,
+                "mean": 97.45454545454545
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 3,
+                "p95": 256,
+                "mean": 189.83333333333334
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:108",
+            "cases": 184,
+            "labor_minutes": 1719,
+            "labor_value": 114025,
+            "fee": 5500,
+            "modeled_cost": 119525,
+            "by_pool": {
+              "gate": 438,
+              "office": 449,
+              "dispatch": 110,
+              "maintenance": 722
+            },
+            "queue_minutes": {
+              "gate": 61,
+              "office": 51,
+              "dispatch": 11,
+              "maintenance": 175
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 5
+            },
+            "applied": {
+              "camping/register": 80,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 11,
+                "mean": 6.4941176470588236
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 11,
+                "mean": 6.45
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 51,
+                "mean": 31.848484848484848
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 19,
+                "mean": 12.0
+              }
+            }
+          },
+          "savings": 50790,
+          "minutes_saved": 866,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "normal:109",
+            "cases": 116,
+            "labor_minutes": 1662,
+            "labor_value": 110090,
+            "fee": 0,
+            "modeled_cost": 110090,
+            "by_pool": {
+              "gate": 261,
+              "office": 805,
+              "dispatch": 86,
+              "maintenance": 510
+            },
+            "queue_minutes": {
+              "gate": 48,
+              "office": 2797,
+              "dispatch": 13,
+              "maintenance": 50
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 81,
+                "mean": 33.04
+              },
+              "keys": {
+                "n": 40,
+                "misses": 18,
+                "p95": 79,
+                "mean": 36.925
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 85,
+                "mean": 44.77272727272727
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 142,
+                "mean": 114.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "normal:109",
+            "cases": 116,
+            "labor_minutes": 1144,
+            "labor_value": 76420,
+            "fee": 5500,
+            "modeled_cost": 81920,
+            "by_pool": {
+              "gate": 261,
+              "office": 287,
+              "dispatch": 86,
+              "maintenance": 510
+            },
+            "queue_minutes": {
+              "gate": 48,
+              "office": 41,
+              "dispatch": 13,
+              "maintenance": 92
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 3
+            },
+            "applied": {
+              "camping/register": 47,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 11,
+                "mean": 6.8
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 11,
+                "mean": 6.5
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 43,
+                "mean": 32.86363636363637
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 14,
+                "mean": 11.25
+              }
+            }
+          },
+          "savings": 28170,
+          "minutes_saved": 518,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "peak:109",
+            "cases": 184,
+            "labor_minutes": 2685,
+            "labor_value": 177800,
+            "fee": 0,
+            "modeled_cost": 177800,
+            "by_pool": {
+              "dispatch": 127,
+              "gate": 430,
+              "office": 1307,
+              "maintenance": 821
+            },
+            "queue_minutes": {
+              "dispatch": 46,
+              "gate": 151,
+              "office": 19288,
+              "maintenance": 717
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 32,
+                "p95": 186,
+                "mean": 107.14117647058823
+              },
+              "keys": {
+                "n": 60,
+                "misses": 56,
+                "p95": 185,
+                "mean": 100.41666666666667
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 12,
+                "p95": 279,
+                "mean": 192.87878787878788
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 4,
+                "p95": 329,
+                "mean": 231.66666666666666
+              }
+            }
+          },
+          "variant": {
+            "scenario": "peak:109",
+            "cases": 184,
+            "labor_minutes": 1835,
+            "labor_value": 122550,
+            "fee": 5500,
+            "modeled_cost": 128050,
+            "by_pool": {
+              "dispatch": 127,
+              "gate": 430,
+              "office": 457,
+              "maintenance": 821
+            },
+            "queue_minutes": {
+              "dispatch": 46,
+              "gate": 151,
+              "office": 65,
+              "maintenance": 1560
+            },
+            "controls": {
+              "keys/confirm": 60,
+              "reporting/review": 6
+            },
+            "fallbacks": {
+              "camping/register": 3
+            },
+            "applied": {
+              "camping/register": 82,
+              "maintenance/transcribe": 33,
+              "reporting/collect": 6
+            },
+            "flows": {
+              "camping": {
+                "n": 85,
+                "misses": 0,
+                "p95": 11,
+                "mean": 7.070588235294117
+              },
+              "keys": {
+                "n": 60,
+                "misses": 0,
+                "p95": 13,
+                "mean": 7.45
+              },
+              "maintenance": {
+                "n": 33,
+                "misses": 0,
+                "p95": 141,
+                "mean": 78.39393939393939
+              },
+              "reporting": {
+                "n": 6,
+                "misses": 0,
+                "p95": 14,
+                "mean": 11.166666666666666
+              }
+            }
+          },
+          "savings": 49750,
+          "minutes_saved": 850,
+          "violations": []
+        }
+      ],
+      "worst_savings": 27325,
+      "eligible": true
+    }
+  },
+  "sparse": {
+    "status": "abstain",
+    "assessment": {
+      "rows": [
+        {
+          "base": {
+            "scenario": "sparse:200",
+            "cases": 12,
+            "labor_minutes": 176,
+            "labor_value": 11470,
+            "fee": 0,
+            "modeled_cost": 11470,
+            "by_pool": {
+              "gate": 23,
+              "office": 115,
+              "dispatch": 8,
+              "maintenance": 30
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 13,
+                "mean": 11.0
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 5,
+                "mean": 4.5
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 28,
+                "mean": 26.0
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 51,
+                "mean": 51.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "sparse:200",
+            "cases": 12,
+            "labor_minutes": 89,
+            "labor_value": 5815,
+            "fee": 5500,
+            "modeled_cost": 11315,
+            "by_pool": {
+              "gate": 23,
+              "office": 28,
+              "dispatch": 8,
+              "maintenance": 30
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {
+              "camping/register": 5,
+              "maintenance/transcribe": 2,
+              "reporting/collect": 1
+            },
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 7,
+                "mean": 5.4
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 5,
+                "mean": 4.5
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 23,
+                "mean": 20.0
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 8,
+                "mean": 8.0
+              }
+            }
+          },
+          "savings": 155,
+          "minutes_saved": 87,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "sparse:201",
+            "cases": 12,
+            "labor_minutes": 196,
+            "labor_value": 12945,
+            "fee": 0,
+            "modeled_cost": 12945,
+            "by_pool": {
+              "gate": 30,
+              "office": 102,
+              "dispatch": 9,
+              "maintenance": 55
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 15,
+                "mean": 12.0
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 7,
+                "mean": 5.25
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 42,
+                "mean": 38.0
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 39,
+                "mean": 39.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "sparse:201",
+            "cases": 12,
+            "labor_minutes": 124,
+            "labor_value": 8265,
+            "fee": 5500,
+            "modeled_cost": 13765,
+            "by_pool": {
+              "gate": 30,
+              "office": 30,
+              "dispatch": 9,
+              "maintenance": 55
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {
+              "camping/register": 5,
+              "maintenance/transcribe": 2,
+              "reporting/collect": 1
+            },
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 7,
+                "mean": 6.4
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 7,
+                "mean": 5.25
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 39,
+                "mean": 33.0
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 9,
+                "mean": 9.0
+              }
+            }
+          },
+          "savings": -820,
+          "minutes_saved": 72,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "sparse:202",
+            "cases": 12,
+            "labor_minutes": 175,
+            "labor_value": 11365,
+            "fee": 0,
+            "modeled_cost": 11365,
+            "by_pool": {
+              "gate": 29,
+              "office": 106,
+              "dispatch": 8,
+              "maintenance": 32
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 15,
+                "mean": 11.8
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 7,
+                "mean": 6.25
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 29,
+                "mean": 25.5
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 40,
+                "mean": 40.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "sparse:202",
+            "cases": 12,
+            "labor_minutes": 102,
+            "labor_value": 6620,
+            "fee": 5500,
+            "modeled_cost": 12120,
+            "by_pool": {
+              "gate": 29,
+              "office": 33,
+              "dispatch": 8,
+              "maintenance": 32
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {
+              "camping/register": 5,
+              "maintenance/transcribe": 2,
+              "reporting/collect": 1
+            },
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 7,
+                "mean": 5.6
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 7,
+                "mean": 6.25
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 25,
+                "mean": 21.0
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 11,
+                "mean": 11.0
+              }
+            }
+          },
+          "savings": -755,
+          "minutes_saved": 73,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "sparse:203",
+            "cases": 12,
+            "labor_minutes": 200,
+            "labor_value": 13325,
+            "fee": 0,
+            "modeled_cost": 13325,
+            "by_pool": {
+              "gate": 21,
+              "office": 118,
+              "dispatch": 5,
+              "maintenance": 56
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 14,
+                "mean": 12.2
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 6,
+                "mean": 4.5
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 42,
+                "mean": 36.0
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 49,
+                "mean": 49.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "sparse:203",
+            "cases": 12,
+            "labor_minutes": 123,
+            "labor_value": 8320,
+            "fee": 5500,
+            "modeled_cost": 13820,
+            "by_pool": {
+              "gate": 21,
+              "office": 41,
+              "dispatch": 5,
+              "maintenance": 56
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {
+              "camping/register": 1
+            },
+            "applied": {
+              "camping/register": 4,
+              "maintenance/transcribe": 2,
+              "reporting/collect": 1
+            },
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 14,
+                "mean": 6.6
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 6,
+                "mean": 4.5
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 36,
+                "mean": 31.5
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 13,
+                "mean": 13.0
+              }
+            }
+          },
+          "savings": -495,
+          "minutes_saved": 77,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "sparse:204",
+            "cases": 12,
+            "labor_minutes": 179,
+            "labor_value": 11910,
+            "fee": 0,
+            "modeled_cost": 11910,
+            "by_pool": {
+              "gate": 22,
+              "office": 97,
+              "dispatch": 7,
+              "maintenance": 53
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 11,
+                "mean": 10.2
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 7,
+                "mean": 6.0
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 37,
+                "mean": 36.5
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 31,
+                "mean": 31.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "sparse:204",
+            "cases": 12,
+            "labor_minutes": 115,
+            "labor_value": 7750,
+            "fee": 5500,
+            "modeled_cost": 13250,
+            "by_pool": {
+              "gate": 22,
+              "office": 33,
+              "dispatch": 7,
+              "maintenance": 53
+            },
+            "queue_minutes": {
+              "gate": 0,
+              "office": 0,
+              "dispatch": 0,
+              "maintenance": 0
+            },
+            "controls": {
+              "keys/confirm": 4,
+              "reporting/review": 1
+            },
+            "fallbacks": {},
+            "applied": {
+              "camping/register": 5,
+              "maintenance/transcribe": 2,
+              "reporting/collect": 1
+            },
+            "flows": {
+              "camping": {
+                "n": 5,
+                "misses": 0,
+                "p95": 7,
+                "mean": 5.0
+              },
+              "keys": {
+                "n": 4,
+                "misses": 0,
+                "p95": 7,
+                "mean": 6.0
+              },
+              "maintenance": {
+                "n": 2,
+                "misses": 0,
+                "p95": 32,
+                "mean": 31.0
+              },
+              "reporting": {
+                "n": 1,
+                "misses": 0,
+                "p95": 8,
+                "mean": 8.0
+              }
+            }
+          },
+          "savings": -1340,
+          "minutes_saved": 64,
+          "violations": []
+        }
+      ],
+      "worst_savings": -1340,
+      "eligible": false
+    }
+  },
+  "evidence_loss": {
+    "status": "review",
+    "assessment": {
+      "rows": [
+        {
+          "base": {
+            "scenario": "drift:300",
+            "cases": 116,
+            "labor_minutes": 1671,
+            "labor_value": 110930,
+            "fee": 0,
+            "modeled_cost": 110930,
+            "by_pool": {
+              "gate": 255,
+              "office": 823,
+              "dispatch": 71,
+              "maintenance": 522
+            },
+            "queue_minutes": {
+              "gate": 7,
+              "office": 623,
+              "dispatch": 5,
+              "maintenance": 85
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 32,
+                "mean": 16.02
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 29,
+                "mean": 10.075
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 59,
+                "mean": 41.72727272727273
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 73,
+                "mean": 67.25
+              }
+            }
+          },
+          "variant": {
+            "scenario": "drift:300",
+            "cases": 116,
+            "labor_minutes": 1357,
+            "labor_value": 90520,
+            "fee": 5500,
+            "modeled_cost": 96020,
+            "by_pool": {
+              "gate": 255,
+              "office": 509,
+              "dispatch": 71,
+              "maintenance": 522
+            },
+            "queue_minutes": {
+              "gate": 7,
+              "office": 93,
+              "dispatch": 5,
+              "maintenance": 78
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 46
+            },
+            "applied": {
+              "camping/register": 4,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 17,
+                "mean": 11.46
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 11,
+                "mean": 6.05
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 42,
+                "mean": 31.727272727272727
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 20,
+                "mean": 14.25
+              }
+            }
+          },
+          "savings": 14910,
+          "minutes_saved": 314,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "drift:301",
+            "cases": 116,
+            "labor_minutes": 1717,
+            "labor_value": 114645,
+            "fee": 0,
+            "modeled_cost": 114645,
+            "by_pool": {
+              "dispatch": 74,
+              "gate": 243,
+              "office": 816,
+              "maintenance": 584
+            },
+            "queue_minutes": {
+              "dispatch": 8,
+              "gate": 11,
+              "office": 1465,
+              "maintenance": 40
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 44,
+                "mean": 22.8
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 37,
+                "mean": 17.15
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 66,
+                "mean": 51.22727272727273
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 92,
+                "mean": 72.0
+              }
+            }
+          },
+          "variant": {
+            "scenario": "drift:301",
+            "cases": 116,
+            "labor_minutes": 1424,
+            "labor_value": 95600,
+            "fee": 5500,
+            "modeled_cost": 101100,
+            "by_pool": {
+              "dispatch": 74,
+              "gate": 243,
+              "maintenance": 584,
+              "office": 523
+            },
+            "queue_minutes": {
+              "dispatch": 8,
+              "gate": 11,
+              "maintenance": 58,
+              "office": 135
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 46
+            },
+            "applied": {
+              "camping/register": 4,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 16,
+                "mean": 11.32
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 15,
+                "mean": 7.525
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 43,
+                "mean": 33.90909090909091
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 14,
+                "mean": 13.25
+              }
+            }
+          },
+          "savings": 13545,
+          "minutes_saved": 293,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "drift:302",
+            "cases": 116,
+            "labor_minutes": 1706,
+            "labor_value": 112975,
+            "fee": 0,
+            "modeled_cost": 112975,
+            "by_pool": {
+              "gate": 264,
+              "office": 854,
+              "dispatch": 77,
+              "maintenance": 511
+            },
+            "queue_minutes": {
+              "gate": 3,
+              "office": 1484,
+              "dispatch": 13,
+              "maintenance": 63
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 57,
+                "mean": 24.22
+              },
+              "keys": {
+                "n": 40,
+                "misses": 2,
+                "p95": 42,
+                "mean": 18.2
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 69,
+                "mean": 44.86363636363637
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 113,
+                "mean": 85.75
+              }
+            }
+          },
+          "variant": {
+            "scenario": "drift:302",
+            "cases": 116,
+            "labor_minutes": 1421,
+            "labor_value": 94450,
+            "fee": 5500,
+            "modeled_cost": 99950,
+            "by_pool": {
+              "gate": 264,
+              "office": 569,
+              "dispatch": 77,
+              "maintenance": 511
+            },
+            "queue_minutes": {
+              "gate": 3,
+              "office": 162,
+              "dispatch": 13,
+              "maintenance": 75
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 49
+            },
+            "applied": {
+              "camping/register": 1,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 17,
+                "mean": 12.64
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 15,
+                "mean": 7.875
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 47,
+                "mean": 31.727272727272727
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 19,
+                "mean": 14.75
+              }
+            }
+          },
+          "savings": 13025,
+          "minutes_saved": 285,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "drift:303",
+            "cases": 116,
+            "labor_minutes": 1675,
+            "labor_value": 111145,
+            "fee": 0,
+            "modeled_cost": 111145,
+            "by_pool": {
+              "gate": 261,
+              "office": 803,
+              "dispatch": 82,
+              "maintenance": 529
+            },
+            "queue_minutes": {
+              "gate": 11,
+              "office": 521,
+              "dispatch": 9,
+              "maintenance": 141
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 21,
+                "mean": 14.7
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 16,
+                "mean": 10.85
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 63,
+                "mean": 45.54545454545455
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 56,
+                "mean": 46.5
+              }
+            }
+          },
+          "variant": {
+            "scenario": "drift:303",
+            "cases": 116,
+            "labor_minutes": 1423,
+            "labor_value": 94765,
+            "fee": 5500,
+            "modeled_cost": 100265,
+            "by_pool": {
+              "gate": 261,
+              "office": 551,
+              "dispatch": 82,
+              "maintenance": 529
+            },
+            "queue_minutes": {
+              "gate": 11,
+              "office": 124,
+              "dispatch": 9,
+              "maintenance": 125
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 48
+            },
+            "applied": {
+              "camping/register": 2,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 17,
+                "mean": 12.48
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 14,
+                "mean": 7.225
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 48,
+                "mean": 34.86363636363637
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 16,
+                "mean": 10.5
+              }
+            }
+          },
+          "savings": 10880,
+          "minutes_saved": 252,
+          "violations": []
+        },
+        {
+          "base": {
+            "scenario": "drift:304",
+            "cases": 116,
+            "labor_minutes": 1693,
+            "labor_value": 112255,
+            "fee": 0,
+            "modeled_cost": 112255,
+            "by_pool": {
+              "gate": 254,
+              "office": 850,
+              "dispatch": 76,
+              "maintenance": 513
+            },
+            "queue_minutes": {
+              "gate": 19,
+              "office": 2753,
+              "dispatch": 2,
+              "maintenance": 65
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {},
+            "applied": {},
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 67,
+                "mean": 32.44
+              },
+              "keys": {
+                "n": 40,
+                "misses": 13,
+                "p95": 56,
+                "mean": 33.025
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 94,
+                "mean": 52.90909090909091
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 133,
+                "mean": 106.25
+              }
+            }
+          },
+          "variant": {
+            "scenario": "drift:304",
+            "cases": 116,
+            "labor_minutes": 1393,
+            "labor_value": 92755,
+            "fee": 5500,
+            "modeled_cost": 98255,
+            "by_pool": {
+              "gate": 254,
+              "office": 550,
+              "dispatch": 76,
+              "maintenance": 513
+            },
+            "queue_minutes": {
+              "gate": 19,
+              "office": 104,
+              "dispatch": 2,
+              "maintenance": 72
+            },
+            "controls": {
+              "keys/confirm": 40,
+              "reporting/review": 4
+            },
+            "fallbacks": {
+              "camping/register": 48
+            },
+            "applied": {
+              "camping/register": 2,
+              "maintenance/transcribe": 22,
+              "reporting/collect": 4
+            },
+            "flows": {
+              "camping": {
+                "n": 50,
+                "misses": 0,
+                "p95": 17,
+                "mean": 12.14
+              },
+              "keys": {
+                "n": 40,
+                "misses": 0,
+                "p95": 10,
+                "mean": 7.075
+              },
+              "maintenance": {
+                "n": 22,
+                "misses": 0,
+                "p95": 41,
+                "mean": 31.136363636363637
+              },
+              "reporting": {
+                "n": 4,
+                "misses": 0,
+                "p95": 18,
+                "mean": 11.25
+              }
+            }
+          },
+          "savings": 14000,
+          "minutes_saved": 300,
+          "violations": []
+        }
+      ],
+      "worst_savings": 10880,
+      "eligible": true
+    }
+  },
+  "summary": {
+    "holdout": {
+      "status": "review",
+      "scenarios": 20,
+      "cases": 3000,
+      "baseline_minutes": 42863,
+      "saved_minutes": 13752,
+      "baseline_cost": 2839785,
+      "saved_cost": 783880,
+      "worst_savings": 27325,
+      "baseline_misses": 927,
+      "variant_misses": 0,
+      "controls": 1100,
+      "fallbacks": 62,
+      "violations": 0
+    },
+    "sparse": {
+      "status": "abstain",
+      "scenarios": 5,
+      "cases": 60,
+      "baseline_minutes": 926,
+      "saved_minutes": 373,
+      "baseline_cost": 61015,
+      "saved_cost": -3255,
+      "worst_savings": -1340,
+      "baseline_misses": 0,
+      "variant_misses": 0,
+      "controls": 25,
+      "fallbacks": 1,
+      "violations": 0
+    },
+    "evidence_loss": {
+      "status": "review",
+      "scenarios": 5,
+      "cases": 580,
+      "baseline_minutes": 8462,
+      "saved_minutes": 1444,
+      "baseline_cost": 561950,
+      "saved_cost": 66360,
+      "worst_savings": 10880,
+      "baseline_misses": 15,
+      "variant_misses": 0,
+      "controls": 220,
+      "fallbacks": 237,
+      "violations": 0
+    }
+  },
+  "seconds": 0.15372959600017566
+}

@@ -1,0 +1,1371 @@
+{
+  "scenarios": {
+    "normal": {
+      "totals": {
+        "fifo": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 19,
+          "urgent_late": 19,
+          "routine_late": 0,
+          "audit_events": 5246,
+          "makespan": 7386,
+          "max_other_wait": 413,
+          "urgent_wait_sum": 5911,
+          "other_wait_sum": 4561,
+          "other": 639
+        },
+        "priority": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 0,
+          "urgent_late": 0,
+          "routine_late": 0,
+          "audit_events": 5246,
+          "makespan": 7385,
+          "max_other_wait": 692,
+          "urgent_wait_sum": 3748,
+          "other_wait_sum": 6804,
+          "other": 639
+        },
+        "optimized": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 0,
+          "urgent_late": 0,
+          "routine_late": 0,
+          "audit_events": 5246,
+          "makespan": 7385,
+          "max_other_wait": 605,
+          "urgent_wait_sum": 4139,
+          "other_wait_sum": 6392,
+          "other": 639
+        }
+      },
+      "trials": [
+        {
+          "fifo": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 2,
+            "urgent_late": 2,
+            "routine_late": 0,
+            "audit_events": 527,
+            "makespan": 733,
+            "max_other_wait": 34,
+            "urgent_wait_sum": 635,
+            "other_wait_sum": 440,
+            "other": 65
+          },
+          "priority": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 527,
+            "makespan": 733,
+            "max_other_wait": 58,
+            "urgent_wait_sum": 438,
+            "other_wait_sum": 633,
+            "other": 65
+          },
+          "optimized": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 527,
+            "makespan": 733,
+            "max_other_wait": 58,
+            "urgent_wait_sum": 468,
+            "other_wait_sum": 606,
+            "other": 65
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 1,
+            "urgent_late": 1,
+            "routine_late": 0,
+            "audit_events": 531,
+            "makespan": 739,
+            "max_other_wait": 51,
+            "urgent_wait_sum": 613,
+            "other_wait_sum": 727,
+            "other": 62
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 531,
+            "makespan": 740,
+            "max_other_wait": 64,
+            "urgent_wait_sum": 406,
+            "other_wait_sum": 954,
+            "other": 62
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 531,
+            "makespan": 740,
+            "max_other_wait": 60,
+            "urgent_wait_sum": 379,
+            "other_wait_sum": 981,
+            "other": 62
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 4,
+            "urgent_late": 4,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 728,
+            "max_other_wait": 62,
+            "urgent_wait_sum": 721,
+            "other_wait_sum": 726,
+            "other": 69
+          },
+          "priority": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 728,
+            "max_other_wait": 96,
+            "urgent_wait_sum": 247,
+            "other_wait_sum": 1215,
+            "other": 69
+          },
+          "optimized": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 728,
+            "max_other_wait": 96,
+            "urgent_wait_sum": 262,
+            "other_wait_sum": 1204,
+            "other": 69
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 4,
+            "urgent_late": 4,
+            "routine_late": 0,
+            "audit_events": 543,
+            "makespan": 746,
+            "max_other_wait": 51,
+            "urgent_wait_sum": 1088,
+            "other_wait_sum": 504,
+            "other": 57
+          },
+          "priority": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 543,
+            "makespan": 744,
+            "max_other_wait": 96,
+            "urgent_wait_sum": 719,
+            "other_wait_sum": 891,
+            "other": 57
+          },
+          "optimized": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 543,
+            "makespan": 744,
+            "max_other_wait": 84,
+            "urgent_wait_sum": 807,
+            "other_wait_sum": 810,
+            "other": 57
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 740,
+            "max_other_wait": 19,
+            "urgent_wait_sum": 301,
+            "other_wait_sum": 219,
+            "other": 63
+          },
+          "priority": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 740,
+            "max_other_wait": 31,
+            "urgent_wait_sum": 260,
+            "other_wait_sum": 252,
+            "other": 63
+          },
+          "optimized": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 740,
+            "max_other_wait": 31,
+            "urgent_wait_sum": 260,
+            "other_wait_sum": 252,
+            "other": 63
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 519,
+            "makespan": 737,
+            "max_other_wait": 38,
+            "urgent_wait_sum": 289,
+            "other_wait_sum": 328,
+            "other": 71
+          },
+          "priority": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 519,
+            "makespan": 737,
+            "max_other_wait": 54,
+            "urgent_wait_sum": 247,
+            "other_wait_sum": 378,
+            "other": 71
+          },
+          "optimized": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 519,
+            "makespan": 737,
+            "max_other_wait": 54,
+            "urgent_wait_sum": 247,
+            "other_wait_sum": 378,
+            "other": 71
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 511,
+            "makespan": 728,
+            "max_other_wait": 32,
+            "urgent_wait_sum": 386,
+            "other_wait_sum": 387,
+            "other": 70
+          },
+          "priority": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 511,
+            "makespan": 728,
+            "max_other_wait": 68,
+            "urgent_wait_sum": 203,
+            "other_wait_sum": 569,
+            "other": 70
+          },
+          "optimized": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 511,
+            "makespan": 728,
+            "max_other_wait": 62,
+            "urgent_wait_sum": 210,
+            "other_wait_sum": 562,
+            "other": 70
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 8,
+            "urgent_late": 8,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 750,
+            "max_other_wait": 69,
+            "urgent_wait_sum": 1110,
+            "other_wait_sum": 681,
+            "other": 60
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 750,
+            "max_other_wait": 168,
+            "urgent_wait_sum": 539,
+            "other_wait_sum": 1322,
+            "other": 60
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 750,
+            "max_other_wait": 103,
+            "urgent_wait_sum": 791,
+            "other_wait_sum": 1038,
+            "other": 60
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 745,
+            "max_other_wait": 22,
+            "urgent_wait_sum": 358,
+            "other_wait_sum": 186,
+            "other": 60
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 745,
+            "max_other_wait": 22,
+            "urgent_wait_sum": 351,
+            "other_wait_sum": 194,
+            "other": 60
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 745,
+            "max_other_wait": 22,
+            "urgent_wait_sum": 351,
+            "other_wait_sum": 194,
+            "other": 60
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 740,
+            "max_other_wait": 35,
+            "urgent_wait_sum": 410,
+            "other_wait_sum": 363,
+            "other": 62
+          },
+          "priority": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 740,
+            "max_other_wait": 35,
+            "urgent_wait_sum": 338,
+            "other_wait_sum": 396,
+            "other": 62
+          },
+          "optimized": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 0,
+            "urgent_late": 0,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 740,
+            "max_other_wait": 35,
+            "urgent_wait_sum": 364,
+            "other_wait_sum": 367,
+            "other": 62
+          }
+        }
+      ]
+    },
+    "peak": {
+      "totals": {
+        "fifo": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 344,
+          "urgent_late": 281,
+          "routine_late": 63,
+          "audit_events": 5246,
+          "makespan": 5543,
+          "max_other_wait": 1835,
+          "urgent_wait_sum": 39952,
+          "other_wait_sum": 39474,
+          "other": 639
+        },
+        "priority": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 248,
+          "urgent_late": 19,
+          "routine_late": 229,
+          "audit_events": 5246,
+          "makespan": 5533,
+          "max_other_wait": 2575,
+          "urgent_wait_sum": 8732,
+          "other_wait_sum": 69522,
+          "other": 639
+        },
+        "optimized": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 108,
+          "urgent_late": 34,
+          "routine_late": 74,
+          "audit_events": 5246,
+          "makespan": 5538,
+          "max_other_wait": 3561,
+          "urgent_wait_sum": 17315,
+          "other_wait_sum": 61420,
+          "other": 639
+        }
+      },
+      "trials": [
+        {
+          "fifo": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 28,
+            "urgent_late": 28,
+            "routine_late": 0,
+            "audit_events": 527,
+            "makespan": 528,
+            "max_other_wait": 165,
+            "urgent_wait_sum": 3587,
+            "other_wait_sum": 3307,
+            "other": 65
+          },
+          "priority": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 21,
+            "urgent_late": 0,
+            "routine_late": 21,
+            "audit_events": 527,
+            "makespan": 528,
+            "max_other_wait": 253,
+            "urgent_wait_sum": 723,
+            "other_wait_sum": 6099,
+            "other": 65
+          },
+          "optimized": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 8,
+            "urgent_late": 0,
+            "routine_late": 8,
+            "audit_events": 527,
+            "makespan": 526,
+            "max_other_wait": 353,
+            "urgent_wait_sum": 1130,
+            "other_wait_sum": 5913,
+            "other": 65
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 59,
+            "urgent_late": 38,
+            "routine_late": 21,
+            "audit_events": 531,
+            "makespan": 617,
+            "max_other_wait": 247,
+            "urgent_wait_sum": 5794,
+            "other_wait_sum": 6226,
+            "other": 62
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 41,
+            "urgent_late": 3,
+            "routine_late": 38,
+            "audit_events": 531,
+            "makespan": 617,
+            "max_other_wait": 294,
+            "urgent_wait_sum": 1041,
+            "other_wait_sum": 10712,
+            "other": 62
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 20,
+            "urgent_late": 8,
+            "routine_late": 12,
+            "audit_events": 531,
+            "makespan": 616,
+            "max_other_wait": 503,
+            "urgent_wait_sum": 3263,
+            "other_wait_sum": 8956,
+            "other": 62
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 27,
+            "urgent_late": 22,
+            "routine_late": 5,
+            "audit_events": 523,
+            "makespan": 552,
+            "max_other_wait": 191,
+            "urgent_wait_sum": 3290,
+            "other_wait_sum": 5006,
+            "other": 69
+          },
+          "priority": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 29,
+            "urgent_late": 0,
+            "routine_late": 29,
+            "audit_events": 523,
+            "makespan": 553,
+            "max_other_wait": 230,
+            "urgent_wait_sum": 604,
+            "other_wait_sum": 7674,
+            "other": 69
+          },
+          "optimized": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 10,
+            "urgent_late": 0,
+            "routine_late": 10,
+            "audit_events": 523,
+            "makespan": 553,
+            "max_other_wait": 348,
+            "urgent_wait_sum": 836,
+            "other_wait_sum": 7483,
+            "other": 69
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 59,
+            "urgent_late": 45,
+            "routine_late": 14,
+            "audit_events": 543,
+            "makespan": 627,
+            "max_other_wait": 231,
+            "urgent_wait_sum": 7981,
+            "other_wait_sum": 4613,
+            "other": 57
+          },
+          "priority": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 37,
+            "urgent_late": 7,
+            "routine_late": 30,
+            "audit_events": 543,
+            "makespan": 628,
+            "max_other_wait": 380,
+            "urgent_wait_sum": 1950,
+            "other_wait_sum": 10079,
+            "other": 57
+          },
+          "optimized": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 25,
+            "urgent_late": 5,
+            "routine_late": 20,
+            "audit_events": 543,
+            "makespan": 627,
+            "max_other_wait": 463,
+            "urgent_wait_sum": 2273,
+            "other_wait_sum": 9853,
+            "other": 57
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 29,
+            "urgent_late": 28,
+            "routine_late": 1,
+            "audit_events": 523,
+            "makespan": 523,
+            "max_other_wait": 163,
+            "urgent_wait_sum": 3163,
+            "other_wait_sum": 3610,
+            "other": 63
+          },
+          "priority": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 24,
+            "urgent_late": 0,
+            "routine_late": 24,
+            "audit_events": 523,
+            "makespan": 524,
+            "max_other_wait": 262,
+            "urgent_wait_sum": 779,
+            "other_wait_sum": 6044,
+            "other": 63
+          },
+          "optimized": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 10,
+            "urgent_late": 2,
+            "routine_late": 8,
+            "audit_events": 523,
+            "makespan": 526,
+            "max_other_wait": 254,
+            "urgent_wait_sum": 1359,
+            "other_wait_sum": 5200,
+            "other": 63
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 13,
+            "urgent_late": 13,
+            "routine_late": 0,
+            "audit_events": 519,
+            "makespan": 485,
+            "max_other_wait": 126,
+            "urgent_wait_sum": 1603,
+            "other_wait_sum": 2014,
+            "other": 71
+          },
+          "priority": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 3,
+            "urgent_late": 0,
+            "routine_late": 3,
+            "audit_events": 519,
+            "makespan": 484,
+            "max_other_wait": 176,
+            "urgent_wait_sum": 342,
+            "other_wait_sum": 3439,
+            "other": 71
+          },
+          "optimized": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 1,
+            "urgent_late": 1,
+            "routine_late": 0,
+            "audit_events": 519,
+            "makespan": 485,
+            "max_other_wait": 156,
+            "urgent_wait_sum": 540,
+            "other_wait_sum": 3202,
+            "other": 71
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 24,
+            "urgent_late": 23,
+            "routine_late": 1,
+            "audit_events": 511,
+            "makespan": 535,
+            "max_other_wait": 169,
+            "urgent_wait_sum": 2573,
+            "other_wait_sum": 4429,
+            "other": 70
+          },
+          "priority": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 18,
+            "urgent_late": 0,
+            "routine_late": 18,
+            "audit_events": 511,
+            "makespan": 536,
+            "max_other_wait": 211,
+            "urgent_wait_sum": 515,
+            "other_wait_sum": 6381,
+            "other": 70
+          },
+          "optimized": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 5,
+            "urgent_late": 1,
+            "routine_late": 4,
+            "audit_events": 511,
+            "makespan": 535,
+            "max_other_wait": 345,
+            "urgent_wait_sum": 935,
+            "other_wait_sum": 5997,
+            "other": 70
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 54,
+            "urgent_late": 38,
+            "routine_late": 16,
+            "audit_events": 523,
+            "makespan": 606,
+            "max_other_wait": 249,
+            "urgent_wait_sum": 6294,
+            "other_wait_sum": 4974,
+            "other": 60
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 40,
+            "urgent_late": 9,
+            "routine_late": 31,
+            "audit_events": 523,
+            "makespan": 597,
+            "max_other_wait": 345,
+            "urgent_wait_sum": 1653,
+            "other_wait_sum": 9423,
+            "other": 60
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 20,
+            "urgent_late": 12,
+            "routine_late": 8,
+            "audit_events": 523,
+            "makespan": 601,
+            "max_other_wait": 511,
+            "urgent_wait_sum": 4304,
+            "other_wait_sum": 6522,
+            "other": 60
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 22,
+            "urgent_late": 22,
+            "routine_late": 0,
+            "audit_events": 523,
+            "makespan": 519,
+            "max_other_wait": 122,
+            "urgent_wait_sum": 2623,
+            "other_wait_sum": 2033,
+            "other": 60
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 13,
+            "urgent_late": 0,
+            "routine_late": 13,
+            "audit_events": 523,
+            "makespan": 516,
+            "max_other_wait": 188,
+            "urgent_wait_sum": 435,
+            "other_wait_sum": 4251,
+            "other": 60
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 3,
+            "urgent_late": 0,
+            "routine_late": 3,
+            "audit_events": 523,
+            "makespan": 515,
+            "max_other_wait": 282,
+            "urgent_wait_sum": 760,
+            "other_wait_sum": 3981,
+            "other": 60
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 29,
+            "urgent_late": 24,
+            "routine_late": 5,
+            "audit_events": 523,
+            "makespan": 551,
+            "max_other_wait": 172,
+            "urgent_wait_sum": 3044,
+            "other_wait_sum": 3262,
+            "other": 62
+          },
+          "priority": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 22,
+            "urgent_late": 0,
+            "routine_late": 22,
+            "audit_events": 523,
+            "makespan": 550,
+            "max_other_wait": 236,
+            "urgent_wait_sum": 690,
+            "other_wait_sum": 5420,
+            "other": 62
+          },
+          "optimized": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 6,
+            "urgent_late": 5,
+            "routine_late": 1,
+            "audit_events": 523,
+            "makespan": 554,
+            "max_other_wait": 346,
+            "urgent_wait_sum": 1915,
+            "other_wait_sum": 4313,
+            "other": 62
+          }
+        }
+      ]
+    },
+    "overload": {
+      "totals": {
+        "fifo": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 585,
+          "urgent_late": 337,
+          "routine_late": 201,
+          "audit_events": 5246,
+          "makespan": 5495,
+          "max_other_wait": 3496,
+          "urgent_wait_sum": 71979,
+          "other_wait_sum": 78488,
+          "other": 639
+        },
+        "priority": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 585,
+          "urgent_late": 181,
+          "routine_late": 357,
+          "audit_events": 5246,
+          "makespan": 5479,
+          "max_other_wait": 3620,
+          "urgent_wait_sum": 25458,
+          "other_wait_sum": 123002,
+          "other": 639
+        },
+        "optimized": {
+          "urgent": 395,
+          "completed": 1034,
+          "late": 381,
+          "urgent_late": 138,
+          "routine_late": 209,
+          "audit_events": 5246,
+          "makespan": 5494,
+          "max_other_wait": 4214,
+          "urgent_wait_sum": 41711,
+          "other_wait_sum": 107721,
+          "other": 639
+        }
+      },
+      "trials": [
+        {
+          "fifo": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 64,
+            "urgent_late": 33,
+            "routine_late": 17,
+            "audit_events": 527,
+            "makespan": 520,
+            "max_other_wait": 323,
+            "urgent_wait_sum": 6500,
+            "other_wait_sum": 7525,
+            "other": 65
+          },
+          "priority": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 68,
+            "urgent_late": 24,
+            "routine_late": 30,
+            "audit_events": 527,
+            "makespan": 520,
+            "max_other_wait": 325,
+            "urgent_wait_sum": 2601,
+            "other_wait_sum": 11265,
+            "other": 65
+          },
+          "optimized": {
+            "urgent": 39,
+            "completed": 104,
+            "late": 36,
+            "urgent_late": 14,
+            "routine_late": 15,
+            "audit_events": 527,
+            "makespan": 521,
+            "max_other_wait": 407,
+            "urgent_wait_sum": 4118,
+            "other_wait_sum": 9825,
+            "other": 65
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 68,
+            "urgent_late": 41,
+            "routine_late": 27,
+            "audit_events": 531,
+            "makespan": 618,
+            "max_other_wait": 425,
+            "urgent_wait_sum": 9439,
+            "other_wait_sum": 9963,
+            "other": 62
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 67,
+            "urgent_late": 23,
+            "routine_late": 44,
+            "audit_events": 531,
+            "makespan": 615,
+            "max_other_wait": 426,
+            "urgent_wait_sum": 3163,
+            "other_wait_sum": 16126,
+            "other": 62
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 105,
+            "late": 43,
+            "urgent_late": 17,
+            "routine_late": 26,
+            "audit_events": 531,
+            "makespan": 619,
+            "max_other_wait": 468,
+            "urgent_wait_sum": 5126,
+            "other_wait_sum": 14433,
+            "other": 62
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 59,
+            "urgent_late": 27,
+            "routine_late": 28,
+            "audit_events": 523,
+            "makespan": 550,
+            "max_other_wait": 364,
+            "urgent_wait_sum": 5878,
+            "other_wait_sum": 9554,
+            "other": 69
+          },
+          "priority": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 56,
+            "urgent_late": 10,
+            "routine_late": 42,
+            "audit_events": 523,
+            "makespan": 551,
+            "max_other_wait": 365,
+            "urgent_wait_sum": 1397,
+            "other_wait_sum": 13732,
+            "other": 69
+          },
+          "optimized": {
+            "urgent": 34,
+            "completed": 103,
+            "late": 38,
+            "urgent_late": 9,
+            "routine_late": 27,
+            "audit_events": 523,
+            "makespan": 557,
+            "max_other_wait": 399,
+            "urgent_wait_sum": 2708,
+            "other_wait_sum": 12207,
+            "other": 69
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 71,
+            "urgent_late": 46,
+            "routine_late": 21,
+            "audit_events": 543,
+            "makespan": 620,
+            "max_other_wait": 389,
+            "urgent_wait_sum": 12272,
+            "other_wait_sum": 7759,
+            "other": 57
+          },
+          "priority": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 68,
+            "urgent_late": 33,
+            "routine_late": 31,
+            "audit_events": 543,
+            "makespan": 621,
+            "max_other_wait": 440,
+            "urgent_wait_sum": 5782,
+            "other_wait_sum": 13597,
+            "other": 57
+          },
+          "optimized": {
+            "urgent": 51,
+            "completed": 108,
+            "late": 50,
+            "urgent_late": 30,
+            "routine_late": 17,
+            "audit_events": 543,
+            "makespan": 623,
+            "max_other_wait": 518,
+            "urgent_wait_sum": 9197,
+            "other_wait_sum": 10219,
+            "other": 57
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 62,
+            "urgent_late": 35,
+            "routine_late": 20,
+            "audit_events": 523,
+            "makespan": 517,
+            "max_other_wait": 326,
+            "urgent_wait_sum": 6075,
+            "other_wait_sum": 7411,
+            "other": 63
+          },
+          "priority": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 62,
+            "urgent_late": 23,
+            "routine_late": 32,
+            "audit_events": 523,
+            "makespan": 517,
+            "max_other_wait": 331,
+            "urgent_wait_sum": 2804,
+            "other_wait_sum": 10491,
+            "other": 63
+          },
+          "optimized": {
+            "urgent": 40,
+            "completed": 103,
+            "late": 37,
+            "urgent_late": 16,
+            "routine_late": 14,
+            "audit_events": 523,
+            "makespan": 519,
+            "max_other_wait": 413,
+            "urgent_wait_sum": 4505,
+            "other_wait_sum": 8546,
+            "other": 63
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 46,
+            "urgent_late": 23,
+            "routine_late": 12,
+            "audit_events": 519,
+            "makespan": 471,
+            "max_other_wait": 281,
+            "urgent_wait_sum": 4102,
+            "other_wait_sum": 6380,
+            "other": 71
+          },
+          "priority": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 45,
+            "urgent_late": 1,
+            "routine_late": 33,
+            "audit_events": 519,
+            "makespan": 469,
+            "max_other_wait": 292,
+            "urgent_wait_sum": 783,
+            "other_wait_sum": 10111,
+            "other": 71
+          },
+          "optimized": {
+            "urgent": 31,
+            "completed": 102,
+            "late": 32,
+            "urgent_late": 2,
+            "routine_late": 20,
+            "audit_events": 519,
+            "makespan": 468,
+            "max_other_wait": 348,
+            "urgent_wait_sum": 903,
+            "other_wait_sum": 10113,
+            "other": 71
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 49,
+            "urgent_late": 26,
+            "routine_late": 22,
+            "audit_events": 511,
+            "makespan": 534,
+            "max_other_wait": 347,
+            "urgent_wait_sum": 4904,
+            "other_wait_sum": 8802,
+            "other": 70
+          },
+          "priority": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 49,
+            "urgent_late": 6,
+            "routine_late": 42,
+            "audit_events": 511,
+            "makespan": 533,
+            "max_other_wait": 346,
+            "urgent_wait_sum": 1260,
+            "other_wait_sum": 12269,
+            "other": 70
+          },
+          "optimized": {
+            "urgent": 30,
+            "completed": 100,
+            "late": 35,
+            "urgent_late": 8,
+            "routine_late": 26,
+            "audit_events": 511,
+            "makespan": 531,
+            "max_other_wait": 386,
+            "urgent_wait_sum": 2356,
+            "other_wait_sum": 11766,
+            "other": 70
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 63,
+            "urgent_late": 40,
+            "routine_late": 23,
+            "audit_events": 523,
+            "makespan": 596,
+            "max_other_wait": 398,
+            "urgent_wait_sum": 9465,
+            "other_wait_sum": 7791,
+            "other": 60
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 61,
+            "urgent_late": 28,
+            "routine_late": 33,
+            "audit_events": 523,
+            "makespan": 587,
+            "max_other_wait": 408,
+            "urgent_wait_sum": 3972,
+            "other_wait_sum": 12876,
+            "other": 60
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 40,
+            "urgent_late": 19,
+            "routine_late": 21,
+            "audit_events": 523,
+            "makespan": 589,
+            "max_other_wait": 473,
+            "urgent_wait_sum": 6265,
+            "other_wait_sum": 10565,
+            "other": 60
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 51,
+            "urgent_late": 32,
+            "routine_late": 14,
+            "audit_events": 523,
+            "makespan": 514,
+            "max_other_wait": 288,
+            "urgent_wait_sum": 6590,
+            "other_wait_sum": 6070,
+            "other": 60
+          },
+          "priority": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 56,
+            "urgent_late": 17,
+            "routine_late": 34,
+            "audit_events": 523,
+            "makespan": 511,
+            "max_other_wait": 332,
+            "urgent_wait_sum": 1888,
+            "other_wait_sum": 10846,
+            "other": 60
+          },
+          "optimized": {
+            "urgent": 43,
+            "completed": 103,
+            "late": 31,
+            "urgent_late": 10,
+            "routine_late": 18,
+            "audit_events": 523,
+            "makespan": 515,
+            "max_other_wait": 376,
+            "urgent_wait_sum": 3134,
+            "other_wait_sum": 9523,
+            "other": 60
+          }
+        },
+        {
+          "fifo": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 52,
+            "urgent_late": 34,
+            "routine_late": 17,
+            "audit_events": 523,
+            "makespan": 555,
+            "max_other_wait": 355,
+            "urgent_wait_sum": 6754,
+            "other_wait_sum": 7233,
+            "other": 62
+          },
+          "priority": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 53,
+            "urgent_late": 16,
+            "routine_late": 36,
+            "audit_events": 523,
+            "makespan": 555,
+            "max_other_wait": 355,
+            "urgent_wait_sum": 1808,
+            "other_wait_sum": 11689,
+            "other": 62
+          },
+          "optimized": {
+            "urgent": 41,
+            "completed": 103,
+            "late": 39,
+            "urgent_late": 13,
+            "routine_late": 25,
+            "audit_events": 523,
+            "makespan": 552,
+            "max_other_wait": 426,
+            "urgent_wait_sum": 3399,
+            "other_wait_sum": 10524,
+            "other": 62
+          }
+        }
+      ]
+    }
+  },
+  "seconds": 13.316,
+  "llm_calls": 0
+}

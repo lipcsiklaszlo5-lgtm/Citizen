@@ -1,0 +1,142 @@
+{
+  "seed": 19017,
+  "synthetic": true,
+  "metrics": {
+    "files": 390,
+    "correct": 180,
+    "false_findings": 0,
+    "missed_findings": 0,
+    "cases": 180,
+    "auto_payments": 0,
+    "audit_valid": 180,
+    "closed_reviews": 60
+  },
+  "correct_by_case_type": {
+    "0": 30,
+    "1": 30,
+    "2": 30,
+    "3": 30,
+    "4": 30,
+    "5": 30
+  },
+  "examples": [
+    {
+      "case": 0,
+      "org": "tourism",
+      "expected": [
+        "budget_review"
+      ],
+      "findings": [
+        {
+          "kind": "budget_review",
+          "review_only": true,
+          "difference_huf": 10000,
+          "confidence": "unverified_inputs"
+        }
+      ],
+      "missing": [
+        "maintenance_cost",
+        "receivables"
+      ]
+    },
+    {
+      "case": 1,
+      "org": "public_safety",
+      "expected": [
+        "increase_review"
+      ],
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "waste_cases",
+          "current": 70,
+          "previous": 35,
+          "delta": 35,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        }
+      ],
+      "missing": [
+        "maintenance_cost",
+        "receivables"
+      ]
+    },
+    {
+      "case": 2,
+      "org": "tourism",
+      "expected": [
+        "data_quality_review"
+      ],
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 0,
+          "current_conflicts": [
+            "energy_cost"
+          ],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        }
+      ],
+      "missing": [
+        "maintenance_cost",
+        "receivables"
+      ]
+    },
+    {
+      "case": 3,
+      "org": "tourism",
+      "expected": [],
+      "findings": [],
+      "missing": [
+        "maintenance_cost",
+        "receivables",
+        "security_verified"
+      ]
+    },
+    {
+      "case": 4,
+      "org": "tourism",
+      "expected": [
+        "security_coverage_review"
+      ],
+      "findings": [
+        {
+          "kind": "security_coverage_review",
+          "review_only": true,
+          "difference_minutes": 100,
+          "confidence": "unverified_inputs"
+        }
+      ],
+      "missing": [
+        "maintenance_cost",
+        "receivables"
+      ]
+    },
+    {
+      "case": 5,
+      "org": "tourism",
+      "expected": [
+        "data_quality_review"
+      ],
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 1,
+          "current_conflicts": [],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        }
+      ],
+      "missing": [
+        "maintenance_cost",
+        "receivables"
+      ]
+    }
+  ],
+  "elapsed_seconds": 1.181,
+  "llm_calls": 0
+}

@@ -1,0 +1,262 @@
+{
+  "fixture_seed": "23119",
+  "cases": [
+    {
+      "kind": "clean",
+      "initial": "review_candidate",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": false,
+      "restored": false,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 57,
+      "correct": true
+    },
+    {
+      "kind": "duplicate",
+      "initial": "review_candidate",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": false,
+      "restored": false,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 57,
+      "correct": true
+    },
+    {
+      "kind": "conflict",
+      "initial": "blocked",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 60,
+      "correct": true
+    },
+    {
+      "kind": "missing",
+      "initial": "blocked",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 60,
+      "correct": true
+    },
+    {
+      "kind": "wrong_unit",
+      "initial": "blocked",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 60,
+      "correct": true
+    },
+    {
+      "kind": "foreign_scope",
+      "initial": "blocked",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 60,
+      "correct": true
+    },
+    {
+      "kind": "broken_pdf",
+      "initial": "blocked",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 60,
+      "correct": true
+    },
+    {
+      "kind": "formula",
+      "initial": "blocked",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 60,
+      "correct": true
+    },
+    {
+      "kind": "no_budget",
+      "initial": "no_feasible_plan",
+      "final": "blocked",
+      "expected": "blocked",
+      "corrected": false,
+      "restored": false,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 51,
+      "correct": true
+    },
+    {
+      "kind": "stale",
+      "initial": "review_candidate",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": true,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 61,
+      "correct": true
+    },
+    {
+      "kind": "wrong_period",
+      "initial": "blocked",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 60,
+      "correct": true
+    },
+    {
+      "kind": "bad_value",
+      "initial": "blocked",
+      "final": "review_queued",
+      "expected": "review_queued",
+      "corrected": true,
+      "restored": true,
+      "historical": true,
+      "pending_inert": true,
+      "archive_ok": true,
+      "stale_blocked": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "chain_valid": true,
+      "audit_events": 60,
+      "correct": true
+    }
+  ],
+  "correct": 12,
+  "corrected": 9,
+  "restored": 9,
+  "closed": 47,
+  "audit_events": 706,
+  "live_actions": 0
+}

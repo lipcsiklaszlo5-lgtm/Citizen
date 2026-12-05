@@ -1,0 +1,190 @@
+{
+  "seed": 34071,
+  "cases": [
+    {
+      "site": "bath",
+      "scenario": "normal",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": 82423,
+      "delta_actual_huf": 82423,
+      "audit_events": 39,
+      "pass": true
+    },
+    {
+      "site": "bath",
+      "scenario": "missing_prior",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 38,
+      "pass": true
+    },
+    {
+      "site": "bath",
+      "scenario": "conflict",
+      "status": "needs_input",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 40,
+      "pass": true
+    },
+    {
+      "site": "bath",
+      "scenario": "wrong_scope",
+      "status": "blocked",
+      "automatic_reports": 0,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 34,
+      "pass": true
+    },
+    {
+      "site": "bath",
+      "scenario": "missing_current",
+      "status": "needs_input",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 38,
+      "pass": true
+    },
+    {
+      "site": "bath",
+      "scenario": "unrelated_site",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": 20082,
+      "delta_actual_huf": 20082,
+      "audit_events": 40,
+      "pass": true
+    },
+    {
+      "site": "camp",
+      "scenario": "normal",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": 79571,
+      "delta_actual_huf": 79571,
+      "audit_events": 39,
+      "pass": true
+    },
+    {
+      "site": "camp",
+      "scenario": "missing_prior",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 38,
+      "pass": true
+    },
+    {
+      "site": "camp",
+      "scenario": "conflict",
+      "status": "needs_input",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 40,
+      "pass": true
+    },
+    {
+      "site": "camp",
+      "scenario": "wrong_scope",
+      "status": "blocked",
+      "automatic_reports": 0,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 34,
+      "pass": true
+    },
+    {
+      "site": "camp",
+      "scenario": "missing_current",
+      "status": "needs_input",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 38,
+      "pass": true
+    },
+    {
+      "site": "camp",
+      "scenario": "unrelated_site",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": 76458,
+      "delta_actual_huf": 76458,
+      "audit_events": 40,
+      "pass": true
+    },
+    {
+      "site": "incubator",
+      "scenario": "normal",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": 67049,
+      "delta_actual_huf": 67049,
+      "audit_events": 39,
+      "pass": true
+    },
+    {
+      "site": "incubator",
+      "scenario": "missing_prior",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 38,
+      "pass": true
+    },
+    {
+      "site": "incubator",
+      "scenario": "conflict",
+      "status": "needs_input",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 40,
+      "pass": true
+    },
+    {
+      "site": "incubator",
+      "scenario": "wrong_scope",
+      "status": "blocked",
+      "automatic_reports": 0,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 34,
+      "pass": true
+    },
+    {
+      "site": "incubator",
+      "scenario": "missing_current",
+      "status": "needs_input",
+      "automatic_reports": 1,
+      "delta_expected_huf": null,
+      "delta_actual_huf": null,
+      "audit_events": 38,
+      "pass": true
+    },
+    {
+      "site": "incubator",
+      "scenario": "unrelated_site",
+      "status": "complete",
+      "automatic_reports": 1,
+      "delta_expected_huf": 37162,
+      "delta_actual_huf": 37162,
+      "audit_events": 40,
+      "pass": true
+    }
+  ],
+  "passed": 18,
+  "automatic_reports": 15,
+  "audit_events": 687,
+  "elapsed_seconds": 0.3,
+  "llm_calls": 0
+}

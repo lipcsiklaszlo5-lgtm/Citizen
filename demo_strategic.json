@@ -1,0 +1,208 @@
+{
+  "synthetic": true,
+  "proposal": "bb77a29d64c2c3d5688c3f641270261a129bfe69ecef2fea0acf908bed93a575",
+  "review_incident": "a84fb8d2c6a441273b1fb412a7a7db9090f8b51048c4ed742b4dbbc209623054",
+  "findings": [
+    {
+      "kind": "increase_review",
+      "review_only": true,
+      "metric": "energy_cost",
+      "current": 140000,
+      "previous": 100000,
+      "delta": 40000,
+      "threshold_pct": 20,
+      "confidence": "unverified_inputs"
+    },
+    {
+      "kind": "contract_reconciliation_review",
+      "review_only": true,
+      "count": 1,
+      "reserve_huf": 840000
+    }
+  ],
+  "contract_reserve": 840000,
+  "model": {
+    "mode": "sandbox",
+    "budgets": [
+      1500000,
+      1500000
+    ],
+    "capacity": [
+      24,
+      24
+    ],
+    "protected": {
+      "normal": [
+        900000,
+        900000
+      ],
+      "stress": [
+        990000,
+        990000
+      ]
+    },
+    "flexible": {
+      "normal": {
+        "energy": [
+          140000,
+          140000
+        ],
+        "maintenance": [
+          160000,
+          160000
+        ]
+      },
+      "stress": {
+        "energy": [
+          154000,
+          154000
+        ],
+        "maintenance": [
+          176000,
+          176000
+        ]
+      }
+    },
+    "receivables": 1600000,
+    "options": [
+      {
+        "id": "energy-efficiency",
+        "bucket": "energy",
+        "cost": [
+          30000,
+          0
+        ],
+        "hours": [
+          6,
+          0
+        ],
+        "savings": {
+          "normal": [
+            0,
+            80000
+          ],
+          "stress": [
+            0,
+            60000
+          ]
+        },
+        "group": "",
+        "approved_candidate": true,
+        "service_unchanged": true
+      },
+      {
+        "id": "preventive-maintenance",
+        "bucket": "maintenance",
+        "cost": [
+          40000,
+          0
+        ],
+        "hours": [
+          10,
+          0
+        ],
+        "savings": {
+          "normal": [
+            0,
+            110000
+          ],
+          "stress": [
+            0,
+            85000
+          ]
+        },
+        "group": "",
+        "approved_candidate": true,
+        "service_unchanged": true
+      },
+      {
+        "id": "protected-service-cut",
+        "bucket": "maintenance",
+        "cost": [
+          1000,
+          0
+        ],
+        "hours": [
+          1,
+          0
+        ],
+        "savings": {
+          "normal": [
+            0,
+            100000
+          ],
+          "stress": [
+            0,
+            100000
+          ]
+        },
+        "group": "",
+        "approved_candidate": true,
+        "service_unchanged": false
+      }
+    ]
+  },
+  "plan": {
+    "status": "review_candidate",
+    "model_hash": "893ab641234042a9267c1593661f932b3a6699808600f8b556467b554b957ca3",
+    "evaluated": 8,
+    "result": {
+      "selected": [
+        "energy-efficiency",
+        "preventive-maintenance"
+      ],
+      "issues": [],
+      "cost": {
+        "normal": [
+          1270000,
+          1010000
+        ],
+        "stress": [
+          1390000,
+          1175000
+        ]
+      },
+      "baseline": {
+        "normal": [
+          1200000,
+          1200000
+        ],
+        "stress": [
+          1320000,
+          1320000
+        ]
+      },
+      "deficits": {
+        "normal": [
+          0,
+          0
+        ],
+        "stress": [
+          0,
+          0
+        ]
+      },
+      "net_savings": {
+        "normal": 120000,
+        "stress": 75000
+      },
+      "hours": [
+        16,
+        0
+      ],
+      "receivables_excluded": 1600000
+    },
+    "payment_authorized": false
+  },
+  "closed_task_categories": [
+    "municipal_review",
+    "security_maintenance",
+    "contract_review",
+    "municipal_cleanup",
+    "contract_review"
+  ],
+  "receipts": 4,
+  "audit_events": 67,
+  "chain_valid": true,
+  "live_actions": 0
+}

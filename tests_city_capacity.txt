@@ -1,0 +1,38 @@
+...................................................F.                    [100%]
+=================================== FAILURES ===================================
+_________________________ test_mixed_work_attachments __________________________
+
+    def test_mixed_work_attachments():
+     from pathlib import Path
+     from nyirbator_security import demo
+     from analyst import prior
+     k,u,*_=demo(contract_review=True);w=Work(u);root=Path(__file__).parent/'fixtures_mixed'/'23119'/'clean'
+     files=[{'name':p.name,'period':prior(P) if p.suffix=='.csv' else P,'raw':p.read_bytes()} for p in sorted(root.iterdir())]
+>    t=w.submit(O,'c',EXAMPLES[0],2,files=files);r=w.run(O,'c',t,2);assert r['status']=='complete' and len(r['steps'][0]['sources'])==4 and not r['data']['report']['current']['issues'] and not r['data']['report']['current']['conflicts'] and k.verify()
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    AssertionError: assert ('complete' == 'complete'
+E      
+E        complete and 4 == 4 and not [{'locator': '.xlsx', 'reason': 'RPC connection closed by peer', 'row': 0, 'source': '249ff5dbcf3ecde9d5f924c0345daea3...'reason': 'no usable records', 'row': 0, 'source': '249ff5dbcf3ecde9d5f924c0345daea301304e739c5257bb6a040ac1cb4cbf42'}])
+E     +  where 4 = len([{'batch': 'c046aa906195803f3ff4e190651455af2c8e27d66a8036a6bf1cf23ee38aa313', 'name': 'budget.docx', 'period': '2026-...e': 'security.pdf', 'period': '2026-11', 'sha256': '5832fa9a1a119fffcd459839f923555021a2c98a98efd763a360794c407004fc'}])
+
+test_work.py:93: AssertionError
+----------------------------- Captured stderr call -----------------------------
+MONO_WASM: mono_wasm_load_runtime () failed RuntimeError: access to a null reference (evaluating 'o.mono_wasm_load_runtime(t)')
+MONO_WASM: access to a null reference (evaluating 'o.mono_wasm_load_runtime(t)')
+RuntimeError: access to a null reference (evaluating 'o.mono_wasm_load_runtime(t)')
+    at unknown
+    at unknown
+    at unknown
+    at unknown
+    at unknown
+    at unknown
+    at unknown
+    at unknown
+    at unknown
+    at <anonymous> (/opt/pyvenv/lib/python3.13/site-packages/artifact_tool/bin/node_modules/@oai/walnut/wasm/dotnet.runtime.8ha609180a.js:3:184839)
+=========================== short test summary info ============================
+FAILED test_work.py::test_mixed_work_attachments - AssertionError: assert ('complete' == 'complete'
+  
+    complete and 4 == 4 and not [{'locator': '.xlsx', 'reason': 'RPC connection closed by peer', 'row': 0, 'source': '249ff5dbcf3ecde9d5f924c0345daea3...'reason': 'no usable records', 'row': 0, 'source': '249ff5dbcf3ecde9d5f924c0345daea301304e739c5257bb6a040ac1cb4cbf42'}])
+ +  where 4 = len([{'batch': 'c046aa906195803f3ff4e190651455af2c8e27d66a8036a6bf1cf23ee38aa313', 'name': 'budget.docx', 'period': '2026-...e': 'security.pdf', 'period': '2026-11', 'sha256': '5832fa9a1a119fffcd459839f923555021a2c98a98efd763a360794c407004fc'}])
+1 failed, 52 passed in 5.98s

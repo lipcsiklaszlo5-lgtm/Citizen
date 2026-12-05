@@ -1,0 +1,240 @@
+{
+  "synthetic": true,
+  "invoice": {
+    "status": "review_required",
+    "issues": [
+      "coverage_gap",
+      "invoice_minutes_mismatch",
+      "invoice_amount_mismatch"
+    ],
+    "required_minutes": 14400,
+    "claimed_minutes": 13800,
+    "confirmed_coverage_minutes": 13800,
+    "missing_minutes": 600,
+    "duplicate_confirmed_minutes": 0,
+    "worker_overlap_pairs": 0,
+    "unconfirmed_claims": 0,
+    "candidate_amount_huf": 805000,
+    "invoice_amount_huf": 840000,
+    "difference_huf": 35000,
+    "snapshot_hash": "0de482a8866cb19968ccd1771934e44c428d04a41b729b0f3a1e60efd78dad76",
+    "payment_authorized": false,
+    "incident": "82119c39a3d21f366f625a118435c37a8c5fd20ca578e644a38c679289672d0c"
+  },
+  "contract_snapshot": [
+    {
+      "id": "synthetic-guarding",
+      "contract_hash": "d50afe1efd53468f4c984abf83eefcd889054a3158259f9fa6f8567737daf16e",
+      "invoice_hash": "bf020658c32b04ad2f236d3f519cca0c02854e1ed74a8b743d51146e8b17b39b",
+      "reserve_huf": 840000,
+      "review_required": true
+    }
+  ],
+  "meter": {
+    "meter": "synthetic-meter",
+    "reading_hash": "4fe375f8bdef0c3d3ee7c7632841be53035e315a0d467935ad617e7665f804cb",
+    "tariff": 100,
+    "normal_week_huf": 110000,
+    "stress_week_huf": 150000
+  },
+  "model": {
+    "mode": "sandbox",
+    "budgets": [
+      1350000,
+      1350000
+    ],
+    "capacity": [
+      24,
+      24
+    ],
+    "protected": {
+      "normal": [
+        840000,
+        850000
+      ],
+      "stress": [
+        840000,
+        850000
+      ]
+    },
+    "flexible": {
+      "normal": {
+        "energy": [
+          110000,
+          400000
+        ],
+        "maintenance": [
+          150000,
+          150000
+        ]
+      },
+      "stress": {
+        "energy": [
+          150000,
+          480000
+        ],
+        "maintenance": [
+          150000,
+          170000
+        ]
+      }
+    },
+    "receivables": 1600000,
+    "options": [
+      {
+        "id": "energy-efficiency",
+        "bucket": "energy",
+        "cost": [
+          80000,
+          0
+        ],
+        "hours": [
+          8,
+          0
+        ],
+        "savings": {
+          "normal": [
+            0,
+            180000
+          ],
+          "stress": [
+            0,
+            140000
+          ]
+        },
+        "group": "",
+        "approved_candidate": true,
+        "service_unchanged": true
+      },
+      {
+        "id": "preventive-maintenance",
+        "bucket": "maintenance",
+        "cost": [
+          60000,
+          0
+        ],
+        "hours": [
+          12,
+          0
+        ],
+        "savings": {
+          "normal": [
+            0,
+            100000
+          ],
+          "stress": [
+            0,
+            85000
+          ]
+        },
+        "group": "",
+        "approved_candidate": true,
+        "service_unchanged": true
+      },
+      {
+        "id": "unsafe-service-reduction",
+        "bucket": "maintenance",
+        "cost": [
+          10000,
+          0
+        ],
+        "hours": [
+          1,
+          0
+        ],
+        "savings": {
+          "normal": [
+            0,
+            140000
+          ],
+          "stress": [
+            0,
+            140000
+          ]
+        },
+        "group": "",
+        "approved_candidate": true,
+        "service_unchanged": false
+      }
+    ]
+  },
+  "plan": {
+    "status": "review_candidate",
+    "model_hash": "94ef5a0d43be702e3b864af02969260ce1f75659884e08a20eddcc62b35061cd",
+    "evaluated": 8,
+    "result": {
+      "selected": [
+        "energy-efficiency",
+        "preventive-maintenance"
+      ],
+      "issues": [],
+      "cost": {
+        "normal": [
+          1240000,
+          1120000
+        ],
+        "stress": [
+          1280000,
+          1275000
+        ]
+      },
+      "baseline": {
+        "normal": [
+          1100000,
+          1400000
+        ],
+        "stress": [
+          1140000,
+          1500000
+        ]
+      },
+      "deficits": {
+        "normal": [
+          0,
+          0
+        ],
+        "stress": [
+          0,
+          0
+        ]
+      },
+      "net_savings": {
+        "normal": 140000,
+        "stress": 85000
+      },
+      "hours": [
+        20,
+        0
+      ],
+      "receivables_excluded": 1600000
+    },
+    "payment_authorized": false
+  },
+  "review_incident": "7036aa8b8c5b997547229ac4cae8991526ceb137bdb0f5e0d3fefb8ebbc6228d",
+  "closed_review_tasks": 2,
+  "receipts": [
+    {
+      "incident": "7036aa8b8c5b997547229ac4cae8991526ceb137bdb0f5e0d3fefb8ebbc6228d",
+      "origin": "economic_plan_review",
+      "source_current_at_receipt": true,
+      "operation": "work_completed",
+      "upstream_resolution": "not_certified",
+      "jobs": 1,
+      "completed_at": 40322,
+      "evidence_digest": "81d7ed0969eb4df8c84f519bfdfa741a7653403d6befd00d28514a16a2a5fd20"
+    },
+    {
+      "incident": "82119c39a3d21f366f625a118435c37a8c5fd20ca578e644a38c679289672d0c",
+      "origin": "contract_reconciliation",
+      "source_current_at_receipt": true,
+      "operation": "work_completed",
+      "upstream_resolution": "not_certified",
+      "jobs": 1,
+      "completed_at": 40321,
+      "evidence_digest": "d39747c0136970c16354c502a5e35b3f52ec5a717031cd04074b3000130b051e"
+    }
+  ],
+  "audit_events": 52,
+  "chain_valid": true,
+  "live_actions": 0
+}

@@ -1,0 +1,15 @@
+{
+ "name":"Nyirbator synthetic reference","version":1,
+ "types":{"key":["available","held","overdue"],"work":["open","assigned","closed"],"obligation":["pending","due","done"],"visit":["expected","inside","departed"]},
+ "actions":{
+ "issue":{"type":"key","from":["available"],"to":"held","roles":["guard"],"required":["recipient","evidence"],"custody":"take"},
+ "return":{"type":"key","from":["held","overdue"],"to":"available","roles":["guard"],"required":["recipient","evidence"],"custody":"return"},
+ "flag_key":{"type":"key","from":["held"],"to":"overdue","roles":["system"]},
+ "assign":{"type":"work","from":["open"],"to":"assigned","roles":["manager"],"required":["assignee"]},
+ "complete":{"type":"work","from":["assigned"],"to":"closed","roles":["maintenance"],"required":["evidence"]},
+ "flag_due":{"type":"obligation","from":["pending"],"to":"due","roles":["system"]},
+ "fulfill":{"type":"obligation","from":["pending","due"],"to":"done","roles":["manager"],"required":["evidence"]},
+ "arrive":{"type":"visit","from":["expected"],"to":"inside","roles":["guard"],"required":["note"]},
+ "depart":{"type":"visit","from":["inside"],"to":"departed","roles":["guard"]}},
+ "rules":[{"type":"key","state":"held","after_seconds":3600,"action":"flag_key"},{"type":"obligation","state":"pending","after_seconds":86400,"action":"flag_due"}]
+}

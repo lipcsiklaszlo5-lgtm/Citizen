@@ -1,0 +1,16 @@
+# Citizen V0.18 — Urban Economic Intelligence
+Data Daynamic · Nyírbátor reference implementation · Python/SQLite research prototype
+
+## Reproduce
+- `python -m pytest -q`: 401 passed (31 new, 370 inherited), 7.06 s in the recorded run.
+- `python benchmark_economic.py`: 360 synthetic scenarios, 46,080 option subsets examined by robust planner. 229 feasible recommendations, 131 no feasible plan. Nominal-only comparator violated stress budgets in 230 cases. Robust recommended plans had zero modeled stress budget violations.
+- `python benchmark_economic.py 20261205`: separate random seed, same generator, 360 scenarios; 229 feasible, 131 infeasible; nominal 229 stress violations, robust zero among recommended plans.
+- `python demo_economic.py`: integration with actual V0.17 contract/invoice records and V0.13 weekly meter records in same SQLite database. Two administrative review tasks completed, no payments or spending approvals. All values synthetic.
+
+## Features
+`economic.py`: bounded exhaustive subset planning (max 12 options), 2–12 independently budgeted periods, integer HUF, normal/stress scenarios, per-period capacity, mutually exclusive alternatives, capped savings per cost bucket, no savings during implementation, mandatory service costs not reducible, policy and service-preservation flags required. Maximize minimum modeled net savings among feasible candidates. Receivables are never treated as cash. No feasible plan is explicit. Recompute plan ledger and hash before routing administrative review. The checker shares calculation logic with the planner and is not independent formal verification.
+
+`EconomicOps`: reads client-scoped V0.17 contract and invoice tables, reserves max(full modeled contractual cost, claimed invoice amount), rejects omitted client contracts and changed snapshots. Optional scoped meter snapshots calculate lower median and maximum of four contiguous weekly deltas at a supplied HUF/unit tariff; missing/reset/stale meter history blocked. Source binding checks initial period's budgeted amounts and creates a restricted finance review in the existing UrbanOps transaction and hash chain. It does not execute selected actions. The prior public reference configuration and security/rendészet engines are retained.
+
+## Limitations
+Both scenarios, intervention effects, budgets, service-preservation flags and capacities are externally supplied synthetic inputs, not learned causal effects or confirmed Nyírbátor budget data. No guarantee of real-world savings, service preservation or risks outside the modeled scenarios. No automatic extraction of complete costs, date-aligned multi-period contracts or fiscal/legal approvals, no tax/accounting ledger, and no integration with real treasury or bank systems. Full listed contract costs conservatively reserved in first period; optional meters bind only initial period and do not enforce full meter inventory coverage. Model provenance and policy provisioning remain trusted. Source history is not a general as-of accounting system. No formal independent proof or production authentication. Nominal comparator uses identical constraints except stress assumptions, and is not an external product comparison. Benchmark generators share scenario structure across both seeds. No LLM, external API or live actions.

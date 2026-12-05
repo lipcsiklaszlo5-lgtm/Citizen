@@ -1,0 +1,183 @@
+{
+  "public": {
+    "organizations": 17,
+    "facilities": 13,
+    "processes": 14,
+    "metrics": 19,
+    "source_urls": 11,
+    "arrears_increase_huf": 7728013,
+    "arrears_increase_pct": 91.15,
+    "budget_total_huf": 11522671823,
+    "live_balance": null,
+    "live_jobs_authorized": 0
+  },
+  "demo": {
+    "synthetic": true,
+    "jobs_closed": 9,
+    "receipts": 8,
+    "audit_events": 144,
+    "chain_valid": true,
+    "origins": {
+      "dispatch": 1,
+      "facility": 2,
+      "manual": 4,
+      "prediction": 1
+    },
+    "overview": {
+      "asset_admin": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "authority": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "cabinet": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "city": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "city_management": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "culture": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {
+          "manual": {
+            "jobs": 1,
+            "closed": 1,
+            "late_closed": 0
+          }
+        },
+        "work_receipts": 1
+      },
+      "development": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "dispatch": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {
+          "dispatch": {
+            "jobs": 2,
+            "closed": 2,
+            "late_closed": 0
+          }
+        },
+        "work_receipts": 1
+      },
+      "finance": {
+        "states": {
+          "closed": 1
+        },
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "kindergarten": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "maintenance": {
+        "states": {
+          "closed": 7
+        },
+        "overdue": 0,
+        "source_origins": {
+          "facility": {
+            "jobs": 2,
+            "closed": 2,
+            "late_closed": 0
+          },
+          "manual": {
+            "jobs": 1,
+            "closed": 1,
+            "late_closed": 0
+          },
+          "prediction": {
+            "jobs": 1,
+            "closed": 1,
+            "late_closed": 0
+          }
+        },
+        "work_receipts": 4
+      },
+      "municipal_office": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "office": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "social": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {
+          "manual": {
+            "jobs": 1,
+            "closed": 1,
+            "late_closed": 0
+          }
+        },
+        "work_receipts": 1
+      },
+      "social_admin": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "tax": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      },
+      "tourism": {
+        "states": {
+          "closed": 1
+        },
+        "overdue": 0,
+        "source_origins": {
+          "manual": {
+            "jobs": 1,
+            "closed": 1,
+            "late_closed": 0
+          }
+        },
+        "work_receipts": 1
+      },
+      "vfm": {
+        "states": {},
+        "overdue": 0,
+        "source_origins": {},
+        "work_receipts": 0
+      }
+    }
+  }
+}

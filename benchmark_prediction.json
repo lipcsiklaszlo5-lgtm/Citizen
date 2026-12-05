@@ -1,0 +1,291 @@
+{
+  "results": {
+    "stable": {
+      "energy": {
+        "forecast_values": 672,
+        "mae": 10.581108712010426,
+        "weekly_mae": 15.117083333333332,
+        "last_mae": 39.43916666666667,
+        "improvement_weekly_pct": 30.005620272801114,
+        "band_coverage_pct": 88.39285714285714,
+        "models": {
+          "ridge": 12
+        },
+        "anomaly_clean_flags": 1,
+        "injected_anomalies_detected": 10,
+        "anomaly_trials": 12,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "usable": 72,
+          "suspended": 12
+        },
+        "accepted_coverage_pct": 88.88888888888889,
+        "drift_detection_days": []
+      },
+      "maintenance": {
+        "forecast_values": 672,
+        "mae": 2.0404117248542395,
+        "weekly_mae": 2.7787351190476173,
+        "last_mae": 4.868898809523811,
+        "improvement_weekly_pct": 26.570484863142717,
+        "band_coverage_pct": 89.28571428571429,
+        "models": {
+          "ridge": 12
+        },
+        "anomaly_clean_flags": 0,
+        "injected_anomalies_detected": 11,
+        "anomaly_trials": 12,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "usable": 79,
+          "suspended": 5
+        },
+        "accepted_coverage_pct": 89.87341772151899,
+        "drift_detection_days": []
+      },
+      "expense": {
+        "forecast_values": 672,
+        "mae": 7324.485755233867,
+        "weekly_mae": 10145.902529761903,
+        "last_mae": 21253.696651785718,
+        "improvement_weekly_pct": 27.80843563450088,
+        "band_coverage_pct": 88.39285714285714,
+        "models": {
+          "ridge": 12
+        },
+        "anomaly_clean_flags": 0,
+        "injected_anomalies_detected": 10,
+        "anomaly_trials": 12,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "usable": 72,
+          "suspended": 12
+        },
+        "accepted_coverage_pct": 88.88888888888889,
+        "drift_detection_days": []
+      }
+    },
+    "drift": {
+      "energy": {
+        "forecast_values": 672,
+        "mae": 96.69749612201015,
+        "weekly_mae": 53.08461309523806,
+        "last_mae": 90.6486011904762,
+        "improvement_weekly_pct": -82.15729659464046,
+        "band_coverage_pct": 13.69047619047619,
+        "models": {
+          "ridge": 12
+        },
+        "anomaly_clean_flags": 0,
+        "injected_anomalies_detected": 0,
+        "anomaly_trials": 0,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "suspended": 84
+        },
+        "accepted_coverage_pct": null,
+        "drift_detection_days": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "maintenance": {
+        "forecast_values": 672,
+        "mae": 6.5530556712308385,
+        "weekly_mae": 5.769985119047621,
+        "last_mae": 9.11403273809524,
+        "improvement_weekly_pct": -13.571448383777973,
+        "band_coverage_pct": 40.17857142857143,
+        "models": {
+          "ridge": 12
+        },
+        "anomaly_clean_flags": 0,
+        "injected_anomalies_detected": 0,
+        "anomaly_trials": 0,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "suspended": 84
+        },
+        "accepted_coverage_pct": null,
+        "drift_detection_days": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "expense": {
+        "forecast_values": 672,
+        "mae": 50008.18424524238,
+        "weekly_mae": 30455.243035714288,
+        "last_mae": 47834.088690476194,
+        "improvement_weekly_pct": -64.2022169601429,
+        "band_coverage_pct": 19.94047619047619,
+        "models": {
+          "ridge": 12
+        },
+        "anomaly_clean_flags": 0,
+        "injected_anomalies_detected": 0,
+        "anomaly_trials": 0,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "suspended": 84
+        },
+        "accepted_coverage_pct": null,
+        "drift_detection_days": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "noise": {
+      "energy": {
+        "forecast_values": 672,
+        "mae": 46.92524018500751,
+        "weekly_mae": 61.771919642857156,
+        "last_mae": 60.48912202380953,
+        "improvement_weekly_pct": 24.03467391605727,
+        "band_coverage_pct": 90.47619047619048,
+        "models": {
+          "ridge": 11,
+          "median_week": 1
+        },
+        "anomaly_clean_flags": 0,
+        "injected_anomalies_detected": 0,
+        "anomaly_trials": 0,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "usable": 84
+        },
+        "accepted_coverage_pct": 91.15646258503402,
+        "drift_detection_days": []
+      },
+      "maintenance": {
+        "forecast_values": 672,
+        "mae": 5.117878916765867,
+        "weekly_mae": 6.7361755952380955,
+        "last_mae": 6.597633928571428,
+        "improvement_weekly_pct": 24.023968134325756,
+        "band_coverage_pct": 90.47619047619048,
+        "models": {
+          "ridge": 11,
+          "median_week": 1
+        },
+        "anomaly_clean_flags": 0,
+        "injected_anomalies_detected": 0,
+        "anomaly_trials": 0,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "usable": 84
+        },
+        "accepted_coverage_pct": 91.15646258503402,
+        "drift_detection_days": []
+      },
+      "expense": {
+        "forecast_values": 672,
+        "mae": 35833.8850093783,
+        "weekly_mae": 47171.23194940474,
+        "last_mae": 46191.6288095238,
+        "improvement_weekly_pct": 24.03445165940702,
+        "band_coverage_pct": 90.47619047619048,
+        "models": {
+          "ridge": 11,
+          "median_week": 1
+        },
+        "anomaly_clean_flags": 0,
+        "injected_anomalies_detected": 0,
+        "anomaly_trials": 0,
+        "gate_counts": {
+          "insufficient_monitoring": 12,
+          "usable": 84
+        },
+        "accepted_coverage_pct": 91.15646258503402,
+        "drift_detection_days": []
+      }
+    }
+  },
+  "sample": [
+    {
+      "date": "2026-06-11",
+      "actual": 417.58,
+      "prediction": 411.88339398562124,
+      "weekly": 415.05
+    },
+    {
+      "date": "2026-06-18",
+      "actual": 402.82,
+      "prediction": 418.565198802732,
+      "weekly": 417.58
+    },
+    {
+      "date": "2026-06-25",
+      "actual": 445.23,
+      "prediction": 424.12037193576055,
+      "weekly": 402.82
+    },
+    {
+      "date": "2026-07-02",
+      "actual": 433.36,
+      "prediction": 428.5585022503494,
+      "weekly": 445.23
+    },
+    {
+      "date": "2026-07-09",
+      "actual": 446.78,
+      "prediction": 437.5601515130589,
+      "weekly": 433.36
+    },
+    {
+      "date": "2026-07-16",
+      "actual": 459.71,
+      "prediction": 446.8819062404716,
+      "weekly": 446.78
+    },
+    {
+      "date": "2026-07-23",
+      "actual": 433.35,
+      "prediction": 456.22602694480094,
+      "weekly": 459.71
+    },
+    {
+      "date": "2026-07-30",
+      "actual": 463.06,
+      "prediction": 461.9619226887258,
+      "weekly": 433.35
+    }
+  ],
+  "operations": {
+    "tasks": 3,
+    "tourism_inbox": 1,
+    "operations_inbox": 2
+  },
+  "seconds": 9.617415363999498
+}

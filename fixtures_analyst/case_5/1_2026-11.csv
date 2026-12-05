@@ -1,0 +1,8 @@
+﻿unit	metric	org	period	value
+HUF	energy_cost	tourism	2026-11	22575
+count	waste_cases	tourism	2026-11	63
+HUF	operating_budget	tourism	2026-11	1054973
+HUF	operating_cost	tourism	2026-11	1053973
+minute	security_required	tourism	2026-11	4992
+minute	security_verified	tourism	2026-11	4992
+EUR	energy_cost	tourism	2026-11	22575

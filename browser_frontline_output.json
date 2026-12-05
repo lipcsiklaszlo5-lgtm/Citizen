@@ -1,0 +1,6 @@
+{
+  "status": "blocked",
+  "stage": "navigation",
+  "error": "net::ERR_BLOCKED_BY_ADMINISTRATOR",
+  "browser_interaction_verified": false
+}

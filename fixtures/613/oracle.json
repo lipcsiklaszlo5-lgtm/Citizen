@@ -1,0 +1,166 @@
+{
+  "cases": {
+    "NB-390706": {
+      "status": "conflict",
+      "duplicates": 0
+    },
+    "NB-232207": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-926461": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-230275": {
+      "status": "conflict",
+      "duplicates": 0
+    },
+    "NB-914903": {
+      "status": "missing",
+      "duplicates": 0
+    },
+    "NB-652672": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-579969": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-588574": {
+      "status": "missing",
+      "duplicates": 0
+    },
+    "NB-592987": {
+      "status": "missing",
+      "duplicates": 0
+    },
+    "NB-108547": {
+      "status": "consistent",
+      "duplicates": 1
+    },
+    "NB-972195": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-199493": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-701688": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-883760": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-916900": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-628196": {
+      "status": "conflict",
+      "duplicates": 0
+    },
+    "NB-498377": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-591819": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-449115": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-970482": {
+      "status": "missing",
+      "duplicates": 0
+    },
+    "NB-216064": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-715535": {
+      "status": "missing",
+      "duplicates": 0
+    },
+    "NB-912937": {
+      "status": "consistent",
+      "duplicates": 1
+    },
+    "NB-880431": {
+      "status": "conflict",
+      "duplicates": 0
+    },
+    "NB-542838": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-719852": {
+      "status": "conflict",
+      "duplicates": 0
+    },
+    "NB-632644": {
+      "status": "missing",
+      "duplicates": 0
+    },
+    "NB-115495": {
+      "status": "consistent",
+      "duplicates": 1
+    },
+    "NB-544592": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-720472": {
+      "status": "missing",
+      "duplicates": 0
+    },
+    "NB-756539": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-530479": {
+      "status": "missing",
+      "duplicates": 0
+    },
+    "NB-674136": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-778899": {
+      "status": "consistent",
+      "duplicates": 1
+    },
+    "NB-447888": {
+      "status": "consistent",
+      "duplicates": 1
+    },
+    "NB-132404": {
+      "status": "conflict",
+      "duplicates": 0
+    },
+    "NB-500367": {
+      "status": "conflict",
+      "duplicates": 0
+    },
+    "NB-965794": {
+      "status": "consistent",
+      "duplicates": 0
+    },
+    "NB-606861": {
+      "status": "conflict",
+      "duplicates": 0
+    },
+    "NB-872543": {
+      "status": "consistent",
+      "duplicates": 0
+    }
+  },
+  "invalid": 1,
+  "records": 157
+}

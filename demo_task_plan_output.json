@@ -1,0 +1,833 @@
+{
+  "mode": "synthetic",
+  "http": true,
+  "resume_requests": 0,
+  "first": {
+    "approval": null,
+    "id": "d6a14c1fab0ed08b5e4eec58757d6286e8333cb806e1e34f117db5b1e05f0197",
+    "owner": "c",
+    "planned_steps": [
+      "analyze",
+      "reconcile_existing_snapshots"
+    ],
+    "progress": [
+      {
+        "at": 29941345,
+        "status": "running",
+        "step": "analyze"
+      },
+      {
+        "at": 29941345,
+        "status": "complete",
+        "step": "reconcile_existing_snapshots"
+      }
+    ],
+    "request": {
+      "assumptions": null,
+      "at": 29941345,
+      "files": [],
+      "goals": [
+        "analysis",
+        "contracts"
+      ],
+      "intent": "mission",
+      "parent": null,
+      "period": "2026-11",
+      "planned_steps": [
+        "analyze",
+        "reconcile_existing_snapshots"
+      ],
+      "resolution": "composed",
+      "suggestion": null,
+      "text": "Elemezd a kiadásokat és ellenőrizd a vagyonvédelmi szerződéseket 2026-11"
+    },
+    "result": {
+      "as_of": 29941345,
+      "data": {
+        "contracts": [
+          {
+            "contract_hash": "27d39894ee48d6d6cb85a665177fb352f0535e1f91338cabd071a84a2e4b759a",
+            "id": "demo-guarding",
+            "invoice_hash": null,
+            "reserve_huf": 3500,
+            "review_required": true
+          }
+        ],
+        "report": {
+          "as_of": 29941345,
+          "current": {
+            "batches": [
+              "96777e2afcd69209702e34cc0a37fba1721f5f09a68d9abf0bde31227e8a3c3e"
+            ],
+            "conflicts": {},
+            "duplicates": 0,
+            "facts": {
+              "energy_cost": {
+                "sources": [
+                  {
+                    "row": 3,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 2500
+              },
+              "maintenance_cost": {
+                "sources": [
+                  {
+                    "row": 4,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 1000
+              },
+              "operating_budget": {
+                "sources": [
+                  {
+                    "row": 5,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 15000
+              },
+              "operating_cost": {
+                "sources": [
+                  {
+                    "row": 2,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 11000
+              },
+              "receivables": {
+                "sources": [
+                  {
+                    "row": 6,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 1000000
+              }
+            },
+            "issues": [],
+            "missing": [
+              "security_required",
+              "security_verified",
+              "waste_cases"
+            ],
+            "org": "tourism",
+            "period": "2026-11"
+          },
+          "current_ops": {
+            "contract_count": 1,
+            "jobs": 0,
+            "open_overdue": 0,
+            "reserve_huf": 3500
+          },
+          "findings": [
+            {
+              "confidence": "unverified_inputs",
+              "current": 2500,
+              "delta": 500,
+              "kind": "increase_review",
+              "metric": "energy_cost",
+              "previous": 2000,
+              "review_only": true,
+              "threshold_pct": 20
+            },
+            {
+              "count": 1,
+              "kind": "contract_reconciliation_review",
+              "reserve_huf": 3500,
+              "review_only": true
+            }
+          ],
+          "mode": "sandbox",
+          "org": "tourism",
+          "payment_authorized": false,
+          "period": "2026-11",
+          "previous": {
+            "batches": [
+              "1be4b027ebdd0124a458ab107feaa8b04d5aa64351ecb83a83afc37290976b43"
+            ],
+            "conflicts": {},
+            "duplicates": 0,
+            "facts": {
+              "energy_cost": {
+                "sources": [
+                  {
+                    "row": 3,
+                    "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 2000
+              },
+              "maintenance_cost": {
+                "sources": [
+                  {
+                    "row": 4,
+                    "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 1000
+              },
+              "operating_cost": {
+                "sources": [
+                  {
+                    "row": 2,
+                    "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 10000
+              }
+            },
+            "issues": [],
+            "missing": [
+              "operating_budget",
+              "receivables",
+              "security_required",
+              "security_verified",
+              "waste_cases"
+            ],
+            "org": "tourism",
+            "period": "2026-10"
+          }
+        }
+      },
+      "intent": "mission",
+      "mode": "sandbox",
+      "payment_authorized": false,
+      "status": "complete",
+      "steps": [
+        {
+          "at": 29941345,
+          "hash": "c1350e199c5f95d470bc27fb13da2b0a74e424f38bd2753f6145b0b7bdc46db7",
+          "status": "running",
+          "step": "analyze"
+        },
+        {
+          "at": 29941345,
+          "status": "complete",
+          "step": "reconcile_existing_snapshots"
+        }
+      ]
+    }
+  },
+  "second": {
+    "approval": null,
+    "id": "351dca487387ce1cc096bd29b47d7179624d561134e9016d83e72b456a4e0e57",
+    "owner": "c",
+    "planned_steps": [
+      "analyze",
+      "reconcile_existing_snapshots",
+      "plan_and_check"
+    ],
+    "progress": [
+      {
+        "at": 29941345,
+        "status": "running",
+        "step": "analyze"
+      },
+      {
+        "at": 29941345,
+        "status": "running",
+        "step": "reconcile_existing_snapshots"
+      },
+      {
+        "at": 29941345,
+        "status": "awaiting_review",
+        "step": "plan_and_check"
+      }
+    ],
+    "request": {
+      "assumptions": {
+        "basis": "Kifejezetten mesterséges demófeltételezés, nem valós intézményi adat",
+        "capacity": [
+          10,
+          10
+        ],
+        "future_budgets": [
+          15000,
+          15000
+        ],
+        "options": [
+          {
+            "approved_candidate": true,
+            "bucket": "energy",
+            "cost": [
+              100,
+              0
+            ],
+            "group": "",
+            "hours": [
+              2,
+              0
+            ],
+            "id": "demo-efficiency",
+            "savings": {
+              "normal": [
+                0,
+                250
+              ],
+              "stress": [
+                0,
+                200
+              ]
+            },
+            "service_unchanged": true
+          }
+        ],
+        "stress_pct": 10
+      },
+      "at": 29941345,
+      "files": [],
+      "goals": [
+        "strategy"
+      ],
+      "intent": "mission",
+      "parent": "d6a14c1fab0ed08b5e4eec58757d6286e8333cb806e1e34f117db5b1e05f0197",
+      "period": "2026-11",
+      "planned_steps": [
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "resolution": "composed",
+      "suggestion": null,
+      "text": "2026-11: készíts intézkedési tervet"
+    },
+    "result": {
+      "as_of": 29941345,
+      "data": {
+        "contracts": [
+          {
+            "contract_hash": "27d39894ee48d6d6cb85a665177fb352f0535e1f91338cabd071a84a2e4b759a",
+            "id": "demo-guarding",
+            "invoice_hash": null,
+            "reserve_huf": 3500,
+            "review_required": true
+          }
+        ],
+        "dossier": {
+          "assumptions": {
+            "basis": "Kifejezetten mesterséges demófeltételezés, nem valós intézményi adat",
+            "capacity": [
+              10,
+              10
+            ],
+            "future_budgets": [
+              15000,
+              15000
+            ],
+            "options": [
+              {
+                "approved_candidate": true,
+                "bucket": "energy",
+                "cost": [
+                  100,
+                  0
+                ],
+                "group": "",
+                "hours": [
+                  2,
+                  0
+                ],
+                "id": "demo-efficiency",
+                "savings": {
+                  "normal": [
+                    0,
+                    250
+                  ],
+                  "stress": [
+                    0,
+                    200
+                  ]
+                },
+                "service_unchanged": true
+              }
+            ],
+            "stress_pct": 10
+          },
+          "findings": [
+            {
+              "confidence": "unverified_inputs",
+              "current": 2500,
+              "delta": 500,
+              "kind": "increase_review",
+              "metric": "energy_cost",
+              "previous": 2000,
+              "review_only": true,
+              "threshold_pct": 20
+            },
+            {
+              "count": 1,
+              "kind": "contract_reconciliation_review",
+              "reserve_huf": 3500,
+              "review_only": true
+            }
+          ],
+          "input_status": "unverified_import",
+          "inputs": {
+            "contracts": [
+              {
+                "contract_hash": "27d39894ee48d6d6cb85a665177fb352f0535e1f91338cabd071a84a2e4b759a",
+                "id": "demo-guarding",
+                "invoice_hash": null,
+                "reserve_huf": 3500,
+                "review_required": true
+              }
+            ],
+            "current": {
+              "batches": [
+                "96777e2afcd69209702e34cc0a37fba1721f5f09a68d9abf0bde31227e8a3c3e"
+              ],
+              "conflicts": {},
+              "duplicates": 0,
+              "facts": {
+                "energy_cost": {
+                  "sources": [
+                    {
+                      "row": 3,
+                      "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                    }
+                  ],
+                  "status": "unverified_import",
+                  "unit": "HUF",
+                  "value": 2500
+                },
+                "maintenance_cost": {
+                  "sources": [
+                    {
+                      "row": 4,
+                      "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                    }
+                  ],
+                  "status": "unverified_import",
+                  "unit": "HUF",
+                  "value": 1000
+                },
+                "operating_budget": {
+                  "sources": [
+                    {
+                      "row": 5,
+                      "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                    }
+                  ],
+                  "status": "unverified_import",
+                  "unit": "HUF",
+                  "value": 15000
+                },
+                "operating_cost": {
+                  "sources": [
+                    {
+                      "row": 2,
+                      "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                    }
+                  ],
+                  "status": "unverified_import",
+                  "unit": "HUF",
+                  "value": 11000
+                },
+                "receivables": {
+                  "sources": [
+                    {
+                      "row": 6,
+                      "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                    }
+                  ],
+                  "status": "unverified_import",
+                  "unit": "HUF",
+                  "value": 1000000
+                }
+              },
+              "issues": [],
+              "missing": [
+                "security_required",
+                "security_verified",
+                "waste_cases"
+              ],
+              "org": "tourism",
+              "period": "2026-11"
+            },
+            "previous": {
+              "batches": [
+                "1be4b027ebdd0124a458ab107feaa8b04d5aa64351ecb83a83afc37290976b43"
+              ],
+              "conflicts": {},
+              "duplicates": 0,
+              "facts": {
+                "energy_cost": {
+                  "sources": [
+                    {
+                      "row": 3,
+                      "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                    }
+                  ],
+                  "status": "unverified_import",
+                  "unit": "HUF",
+                  "value": 2000
+                },
+                "maintenance_cost": {
+                  "sources": [
+                    {
+                      "row": 4,
+                      "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                    }
+                  ],
+                  "status": "unverified_import",
+                  "unit": "HUF",
+                  "value": 1000
+                },
+                "operating_cost": {
+                  "sources": [
+                    {
+                      "row": 2,
+                      "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                    }
+                  ],
+                  "status": "unverified_import",
+                  "unit": "HUF",
+                  "value": 10000
+                }
+              },
+              "issues": [],
+              "missing": [
+                "operating_budget",
+                "receivables",
+                "security_required",
+                "security_verified",
+                "waste_cases"
+              ],
+              "org": "tourism",
+              "period": "2026-10"
+            }
+          },
+          "mode": "sandbox",
+          "model": {
+            "budgets": [
+              15000,
+              15000
+            ],
+            "capacity": [
+              10,
+              10
+            ],
+            "flexible": {
+              "normal": {
+                "energy": [
+                  2500,
+                  2500
+                ],
+                "maintenance": [
+                  1000,
+                  1000
+                ]
+              },
+              "stress": {
+                "energy": [
+                  2750,
+                  2750
+                ],
+                "maintenance": [
+                  1100,
+                  1100
+                ]
+              }
+            },
+            "mode": "sandbox",
+            "options": [
+              {
+                "approved_candidate": true,
+                "bucket": "energy",
+                "cost": [
+                  100,
+                  0
+                ],
+                "group": "",
+                "hours": [
+                  2,
+                  0
+                ],
+                "id": "demo-efficiency",
+                "savings": {
+                  "normal": [
+                    0,
+                    250
+                  ],
+                  "stress": [
+                    0,
+                    200
+                  ]
+                },
+                "service_unchanged": true
+              }
+            ],
+            "protected": {
+              "normal": [
+                7500,
+                7500
+              ],
+              "stress": [
+                8250,
+                8250
+              ]
+            },
+            "receivables": 1000000
+          },
+          "org": "tourism",
+          "payment_authorized": false,
+          "period": "2026-11",
+          "plan": {
+            "evaluated": 2,
+            "model_hash": "41bb088c0a5025119ded3d4f2fe2b840c8af1dc37ee5973a4bcdd95bd8f1de99",
+            "payment_authorized": false,
+            "result": {
+              "baseline": {
+                "normal": [
+                  11000,
+                  11000
+                ],
+                "stress": [
+                  12100,
+                  12100
+                ]
+              },
+              "cost": {
+                "normal": [
+                  11100,
+                  10750
+                ],
+                "stress": [
+                  12200,
+                  11900
+                ]
+              },
+              "deficits": {
+                "normal": [
+                  0,
+                  0
+                ],
+                "stress": [
+                  0,
+                  0
+                ]
+              },
+              "hours": [
+                2,
+                0
+              ],
+              "issues": [],
+              "net_savings": {
+                "normal": 150,
+                "stress": 100
+              },
+              "receivables_excluded": 1000000,
+              "selected": [
+                "demo-efficiency"
+              ]
+            },
+            "status": "review_candidate"
+          }
+        },
+        "proposal": "2217f3109060f4f223f62cfc0d5327a0431b652fb0b08c4acd6edc0c8b74ba61",
+        "report": {
+          "as_of": 29941345,
+          "current": {
+            "batches": [
+              "96777e2afcd69209702e34cc0a37fba1721f5f09a68d9abf0bde31227e8a3c3e"
+            ],
+            "conflicts": {},
+            "duplicates": 0,
+            "facts": {
+              "energy_cost": {
+                "sources": [
+                  {
+                    "row": 3,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 2500
+              },
+              "maintenance_cost": {
+                "sources": [
+                  {
+                    "row": 4,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 1000
+              },
+              "operating_budget": {
+                "sources": [
+                  {
+                    "row": 5,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 15000
+              },
+              "operating_cost": {
+                "sources": [
+                  {
+                    "row": 2,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 11000
+              },
+              "receivables": {
+                "sources": [
+                  {
+                    "row": 6,
+                    "sha256": "d5cb5cb5c0dfed4ee5b8f9d288e83ac07c732629529dc14297d1199675dcc222"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 1000000
+              }
+            },
+            "issues": [],
+            "missing": [
+              "security_required",
+              "security_verified",
+              "waste_cases"
+            ],
+            "org": "tourism",
+            "period": "2026-11"
+          },
+          "current_ops": {
+            "contract_count": 1,
+            "jobs": 0,
+            "open_overdue": 0,
+            "reserve_huf": 3500
+          },
+          "findings": [
+            {
+              "confidence": "unverified_inputs",
+              "current": 2500,
+              "delta": 500,
+              "kind": "increase_review",
+              "metric": "energy_cost",
+              "previous": 2000,
+              "review_only": true,
+              "threshold_pct": 20
+            },
+            {
+              "count": 1,
+              "kind": "contract_reconciliation_review",
+              "reserve_huf": 3500,
+              "review_only": true
+            }
+          ],
+          "mode": "sandbox",
+          "org": "tourism",
+          "payment_authorized": false,
+          "period": "2026-11",
+          "previous": {
+            "batches": [
+              "1be4b027ebdd0124a458ab107feaa8b04d5aa64351ecb83a83afc37290976b43"
+            ],
+            "conflicts": {},
+            "duplicates": 0,
+            "facts": {
+              "energy_cost": {
+                "sources": [
+                  {
+                    "row": 3,
+                    "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 2000
+              },
+              "maintenance_cost": {
+                "sources": [
+                  {
+                    "row": 4,
+                    "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 1000
+              },
+              "operating_cost": {
+                "sources": [
+                  {
+                    "row": 2,
+                    "sha256": "b4b532a71f44c12f56138b93500734475906415c5d2f728d72e2100d8669bedc"
+                  }
+                ],
+                "status": "unverified_import",
+                "unit": "HUF",
+                "value": 10000
+              }
+            },
+            "issues": [],
+            "missing": [
+              "operating_budget",
+              "receivables",
+              "security_required",
+              "security_verified",
+              "waste_cases"
+            ],
+            "org": "tourism",
+            "period": "2026-10"
+          }
+        }
+      },
+      "intent": "mission",
+      "mode": "sandbox",
+      "payment_authorized": false,
+      "status": "awaiting_review",
+      "steps": [
+        {
+          "at": 29941345,
+          "hash": "c1350e199c5f95d470bc27fb13da2b0a74e424f38bd2753f6145b0b7bdc46db7",
+          "status": "running",
+          "step": "analyze"
+        },
+        {
+          "at": 29941345,
+          "status": "running",
+          "step": "reconcile_existing_snapshots"
+        },
+        {
+          "at": 29941345,
+          "hash": "2217f3109060f4f223f62cfc0d5327a0431b652fb0b08c4acd6edc0c8b74ba61",
+          "status": "awaiting_review",
+          "step": "plan_and_check"
+        }
+      ]
+    }
+  },
+  "approval": {
+    "incident": "66f4ea469f53a9340f4af69ff78a24e09bc8c9f1b859224b2de22e38ee975584",
+    "reviewer": "r"
+  }
+}

@@ -1,0 +1,12 @@
+# Citizen V0.17 — Security & Economic Intelligence
+Data Daynamic · Nyírbátor reference implementation · Python/SQLite research prototype
+
+## Run
+- `python -m pytest -q` — 370 passed in 7.35 s, 24 new tests, 346 inherited.
+- `python benchmark_contract.py` — seed 1709, 120 independent synthetic cases, 260 claims, 120 correct review classifications, 100 review tasks completed with receipts, 20 consistent but not approved, zero false-clear and false-flag in generated cases. 4,420 audit events counted before task processing; hash chains checked before and after review. 0.816 s. No LLM or live actions.
+
+## New functionality
+`contract_ops.py`: sandbox-only contract periods with one required post per site per non-overlapping interval, integer minutes and flat hourly HUF rate with explicit half-up rounding. Provider coordinator submits claims for registered guards, client reviewer attests separately, client coordinator reconciles invoice against union of confirmed intervals. Checks coverage gaps, duplicate coverage, worker overlaps across provider contracts, missing attestation, claimed invoice minutes and invoice amount. Consistency never authorizes payment. Invoice snapshots are frozen; duplicate invoice reference within client/provider scope and later conflicting claims against frozen reconciliations are blocked (manual exception process not implemented). Discrepancies generate real administrative review tasks through UrbanOps in the same SQLite transaction and audit log. Closing review is not certification of underlying performance. The financial review route is enabled only in the synthetic demo; ordinary V0.16 policy remains unchanged. Prior public reference profiles and engines retained.
+
+## Limits
+No current Nyírbátor contract, real shift schedule, invoices or prices used. The existing public reference documents do not provide authorization or verified current terms. All identities, windows, rates and evidence references are synthetic. Service claims are not automatically derived from V0.16 security handover logs; physical presence and truth of evidence are not established. Trusted identity, time, provisioning and direct database access remain production security concerns. No multi-post capacity per site, premiums, VAT, payroll, corrections workflow, partial invoices, verified source document extraction, or actual settlement. No deployment, enforcement, surveillance, or payment. The benchmark generator covers six known scenario families; it is not an independent external validation, and no real savings are claimed.

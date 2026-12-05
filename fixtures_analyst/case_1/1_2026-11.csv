@@ -1,0 +1,7 @@
+﻿unit,value,period,metric,org
+HUF,69906,2026-11,energy_cost,public_safety
+count,70,2026-11,waste_cases,public_safety
+HUF,1046698,2026-11,operating_budget,public_safety
+HUF,1045698,2026-11,operating_cost,public_safety
+minute,4320,2026-11,security_required,public_safety
+minute,4320,2026-11,security_verified,public_safety

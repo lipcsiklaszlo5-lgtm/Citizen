@@ -1,0 +1,22 @@
+{
+  "seed": 20061,
+  "cases": 180,
+  "ready": 62,
+  "no_feasible": 28,
+  "source_blocked": 90,
+  "normal_only_unsafe": 28,
+  "normal_only_plans": 86,
+  "independent_checks": 62,
+  "review_tasks": 52,
+  "valid_audit": 180,
+  "unsafe_selected": 0,
+  "stale_rejected": 10,
+  "scenario_counts": {
+    "clean": 90,
+    "missing": 30,
+    "conflict": 30,
+    "overlap": 30
+  },
+  "net_stress_savings_huf": 1993326,
+  "runtime_s": 1.123
+}

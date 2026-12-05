@@ -1,0 +1,7 @@
+period	metric	org	value	unit
+2026-11	energy_cost	tourism	390067	HUF
+2026-11	waste_cases	tourism	61	count
+2026-11	operating_budget	tourism	1107459	HUF
+2026-11	operating_cost	tourism	1117459	HUF
+2026-11	security_required	tourism	1763	minute
+2026-11	security_verified	tourism	1763	minute

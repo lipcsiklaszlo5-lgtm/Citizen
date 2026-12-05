@@ -1,0 +1,2819 @@
+{
+  "synthetic": true,
+  "seed": 1709,
+  "cases": 120,
+  "correct": 120,
+  "false_clear": 0,
+  "false_flag": 0,
+  "flagged": 100,
+  "consistent": 20,
+  "claims": 260,
+  "audit_events": 4420,
+  "valid_chains": 120,
+  "payment_authorized": 0,
+  "review_receipts": 100,
+  "seconds": 0.816,
+  "llm_calls": 0,
+  "details": [
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 376,
+        "claimed_minutes": 376,
+        "confirmed_coverage_minutes": 376,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 12583,
+        "invoice_amount_huf": 12583,
+        "difference_huf": 0,
+        "snapshot_hash": "493883c34ffef66bd63902e52348c845830bc22bdfe2cbda12ca3928e30d1996",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 356,
+        "claimed_minutes": 345,
+        "confirmed_coverage_minutes": 345,
+        "missing_minutes": 11,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 30044,
+        "invoice_amount_huf": 30044,
+        "difference_huf": 0,
+        "snapshot_hash": "41a848eb2dfbdb3a62e380a4b4d8be99961134d9f06ea6b8f7b100c315f21a04",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 84,
+        "claimed_minutes": 84,
+        "confirmed_coverage_minutes": 84,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 3727,
+        "invoice_amount_huf": 3727,
+        "difference_huf": 0,
+        "snapshot_hash": "aca0c77027e392d34dd2f4c6ad43f3bb8967c93a9827edbfb3a014522a9d44db",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 320,
+        "claimed_minutes": 480,
+        "confirmed_coverage_minutes": 320,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 160,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 13936,
+        "invoice_amount_huf": 20904,
+        "difference_huf": 6968,
+        "snapshot_hash": "73422f34e30d34cddeb5e33166febb69d5621cadd35b0a88978eb76b985e9cfb",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 466,
+        "claimed_minutes": 466,
+        "confirmed_coverage_minutes": 233,
+        "missing_minutes": 233,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 6287,
+        "invoice_amount_huf": 12574,
+        "difference_huf": 6287,
+        "snapshot_hash": "98b640a188f35227f98cc5a43af29cce341faaa43e167495a8bd6621b78bbf84",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 142,
+        "claimed_minutes": 142,
+        "confirmed_coverage_minutes": 142,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 10598,
+        "invoice_amount_huf": 10637,
+        "difference_huf": 39,
+        "snapshot_hash": "263ff5304fd3176b70d819efa2d3152b061302042a0e437ddda95c1cefa0d4d3",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 478,
+        "claimed_minutes": 478,
+        "confirmed_coverage_minutes": 478,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 20482,
+        "invoice_amount_huf": 20482,
+        "difference_huf": 0,
+        "snapshot_hash": "5306e4dd6cf8724a13a1ad86b5a0c802632363a7159cf6b79cdb5937e4812a01",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 382,
+        "claimed_minutes": 343,
+        "confirmed_coverage_minutes": 343,
+        "missing_minutes": 39,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 25485,
+        "invoice_amount_huf": 25485,
+        "difference_huf": 0,
+        "snapshot_hash": "dc6303a277baa609ae93aa2a20479a2cc1272b35cb1c951505b2c7ac08f037ab",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 292,
+        "claimed_minutes": 292,
+        "confirmed_coverage_minutes": 292,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 23701,
+        "invoice_amount_huf": 23701,
+        "difference_huf": 0,
+        "snapshot_hash": "bece21e6453ee96a7a8eb59ab8479b953b3abdcc6589e44c156641cfac3e37f6",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 132,
+        "claimed_minutes": 198,
+        "confirmed_coverage_minutes": 132,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 66,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 6670,
+        "invoice_amount_huf": 10006,
+        "difference_huf": 3336,
+        "snapshot_hash": "ace227e13b4eefa83a8b91b7366cde01b835c0f1b28ba22d64282c3d1cab4e87",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 416,
+        "claimed_minutes": 416,
+        "confirmed_coverage_minutes": 208,
+        "missing_minutes": 208,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 17725,
+        "invoice_amount_huf": 35450,
+        "difference_huf": 17725,
+        "snapshot_hash": "0a8d58d6d3bc6565529325f3a2299e4705e2532442edc4a2013d2e7ea008a882",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 74,
+        "claimed_minutes": 74,
+        "confirmed_coverage_minutes": 74,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 5515,
+        "invoice_amount_huf": 5875,
+        "difference_huf": 360,
+        "snapshot_hash": "dd5d35c03c234cd428068484a488b2834b91228f21adf9a952150fdd593db92c",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 430,
+        "claimed_minutes": 430,
+        "confirmed_coverage_minutes": 430,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 27233,
+        "invoice_amount_huf": 27233,
+        "difference_huf": 0,
+        "snapshot_hash": "69f00dd42d5ede463634612d0d1ebb4caa6a65cf2be422d5592ae7bc22c51280",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 206,
+        "claimed_minutes": 197,
+        "confirmed_coverage_minutes": 197,
+        "missing_minutes": 9,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 17779,
+        "invoice_amount_huf": 17779,
+        "difference_huf": 0,
+        "snapshot_hash": "dcbea3c72ac73b785f05c098ac153492317ec09fb88256541203bdc2b58c1f7c",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 148,
+        "claimed_minutes": 148,
+        "confirmed_coverage_minutes": 148,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 9489,
+        "invoice_amount_huf": 9489,
+        "difference_huf": 0,
+        "snapshot_hash": "1ede8fab2e9dad64333ba1f0ab1f30e187e9c128e5890f80fd501687616e9a62",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 212,
+        "claimed_minutes": 318,
+        "confirmed_coverage_minutes": 212,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 106,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 8229,
+        "invoice_amount_huf": 12344,
+        "difference_huf": 4115,
+        "snapshot_hash": "cc7f02d1fe9aec9de960bbc8c7bc04cce8fc5bf5dda9e94e22e618b4b65e802d",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 180,
+        "claimed_minutes": 180,
+        "confirmed_coverage_minutes": 90,
+        "missing_minutes": 90,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 7455,
+        "invoice_amount_huf": 14910,
+        "difference_huf": 7455,
+        "snapshot_hash": "86cc146fab273d00cce6389c9e7000693ceca6bd93b880ffc312969b174cc688",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 278,
+        "claimed_minutes": 278,
+        "confirmed_coverage_minutes": 278,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 24459,
+        "invoice_amount_huf": 24549,
+        "difference_huf": 90,
+        "snapshot_hash": "b5acfa0e3ce0505ccefc5a4b98e3de8061e9538954b61ac2b46366d9371fd428",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 368,
+        "claimed_minutes": 368,
+        "confirmed_coverage_minutes": 368,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 16928,
+        "invoice_amount_huf": 16928,
+        "difference_huf": 0,
+        "snapshot_hash": "9e18ce19d2d398f3f686695539446813585c8574eca48c8c52b2e18a40394ef3",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 228,
+        "claimed_minutes": 160,
+        "confirmed_coverage_minutes": 160,
+        "missing_minutes": 68,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 11043,
+        "invoice_amount_huf": 11043,
+        "difference_huf": 0,
+        "snapshot_hash": "1b538bd31fd5501cf29eb7b1aae13d0d264008efb370ba9b9ef38d452a53e5a5",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 360,
+        "claimed_minutes": 360,
+        "confirmed_coverage_minutes": 360,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 33006,
+        "invoice_amount_huf": 33006,
+        "difference_huf": 0,
+        "snapshot_hash": "ee740dbcde5c41fa2601cdd35448e8ed39624de77dd19829a331562ecc5eb60a",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 358,
+        "claimed_minutes": 537,
+        "confirmed_coverage_minutes": 358,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 179,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 27500,
+        "invoice_amount_huf": 41251,
+        "difference_huf": 13751,
+        "snapshot_hash": "b0f7229977b96bf68fc20af5fb3ed9bffe9906c96bb7f7914812585020039d2a",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 406,
+        "claimed_minutes": 406,
+        "confirmed_coverage_minutes": 203,
+        "missing_minutes": 203,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 10316,
+        "invoice_amount_huf": 20632,
+        "difference_huf": 10316,
+        "snapshot_hash": "58b85a3516e3e8593746968af010ebc15dd239e7c75635acb8f7b4669d064ed2",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 140,
+        "claimed_minutes": 140,
+        "confirmed_coverage_minutes": 140,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 11207,
+        "invoice_amount_huf": 11454,
+        "difference_huf": 247,
+        "snapshot_hash": "f4e86c0692f5373ad446f80f6fc7cf6ffbe8b76bd1c9be8f3af7722988c44292",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 148,
+        "claimed_minutes": 148,
+        "confirmed_coverage_minutes": 148,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 11961,
+        "invoice_amount_huf": 11961,
+        "difference_huf": 0,
+        "snapshot_hash": "0956641fe189d5a0d3f9a9889b21a8c4bd658d87afcaa973fa905dccdf282158",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 182,
+        "claimed_minutes": 148,
+        "confirmed_coverage_minutes": 148,
+        "missing_minutes": 34,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 7328,
+        "invoice_amount_huf": 7328,
+        "difference_huf": 0,
+        "snapshot_hash": "1583e08c8bc6693c3c18c170bc1ff6a4aa0f36cab322769802155ee61206a046",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 232,
+        "claimed_minutes": 232,
+        "confirmed_coverage_minutes": 232,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 10718,
+        "invoice_amount_huf": 10718,
+        "difference_huf": 0,
+        "snapshot_hash": "1419902b1cab3b179a0fdb9957ccd5ef710b47a74815539662e797539d5d9ed6",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 90,
+        "claimed_minutes": 135,
+        "confirmed_coverage_minutes": 90,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 45,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 4730,
+        "invoice_amount_huf": 7094,
+        "difference_huf": 2364,
+        "snapshot_hash": "27a2315d393112dd94da36c5ec72ca2c9782b28d7f8d1e9a4d35383c83834f33",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 96,
+        "claimed_minutes": 96,
+        "confirmed_coverage_minutes": 48,
+        "missing_minutes": 48,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 3141,
+        "invoice_amount_huf": 6282,
+        "difference_huf": 3141,
+        "snapshot_hash": "3ee525d619e06a077caa69d0c37f013e3564d40b859cf5cae2d241a0c3f0c805",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 340,
+        "claimed_minutes": 340,
+        "confirmed_coverage_minutes": 340,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 14903,
+        "invoice_amount_huf": 15220,
+        "difference_huf": 317,
+        "snapshot_hash": "b7e1e93e42c76b345e3b4fb08890d27cd8c0b7a5bbd7f5f0cc0a012329090c25",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 236,
+        "claimed_minutes": 236,
+        "confirmed_coverage_minutes": 236,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 14109,
+        "invoice_amount_huf": 14109,
+        "difference_huf": 0,
+        "snapshot_hash": "f657e32b15bdfe960d5f674f5a93d559d60491f7240ec2324e48b421343ee1ff",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 216,
+        "claimed_minutes": 210,
+        "confirmed_coverage_minutes": 210,
+        "missing_minutes": 6,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 15964,
+        "invoice_amount_huf": 15964,
+        "difference_huf": 0,
+        "snapshot_hash": "ede0437a774d7449fbe102891f852c2b6bc6a012a23d130cf962687a233a47e4",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 124,
+        "claimed_minutes": 124,
+        "confirmed_coverage_minutes": 124,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 6739,
+        "invoice_amount_huf": 6739,
+        "difference_huf": 0,
+        "snapshot_hash": "f524d58ea6536623832d889253ffa4ad11899be72d11e5425c96dc5c552345eb",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 72,
+        "claimed_minutes": 108,
+        "confirmed_coverage_minutes": 72,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 36,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 2255,
+        "invoice_amount_huf": 3382,
+        "difference_huf": 1127,
+        "snapshot_hash": "0965ea54251869a7be9a25e79f9e898ec338e20d755d7f80700f4f69c9ae71cf",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 444,
+        "claimed_minutes": 444,
+        "confirmed_coverage_minutes": 222,
+        "missing_minutes": 222,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 14722,
+        "invoice_amount_huf": 29445,
+        "difference_huf": 14723,
+        "snapshot_hash": "ec8b55efb799f06b8be325c2ebd31c5c3492dc6b77a9c0ecd8d78e14cef43927",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 294,
+        "claimed_minutes": 294,
+        "confirmed_coverage_minutes": 294,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 24108,
+        "invoice_amount_huf": 24380,
+        "difference_huf": 272,
+        "snapshot_hash": "129088c2364b15f4f8f2baa74fcbb02c685f19bc80df2e35d0e7210ba9aa8a97",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 76,
+        "claimed_minutes": 76,
+        "confirmed_coverage_minutes": 76,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 5216,
+        "invoice_amount_huf": 5216,
+        "difference_huf": 0,
+        "snapshot_hash": "08a313cdb9c455ab54d570ae433f8aa9fd8fb7a7981564e1169723a1fcb7e843",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 374,
+        "claimed_minutes": 201,
+        "confirmed_coverage_minutes": 201,
+        "missing_minutes": 173,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 18747,
+        "invoice_amount_huf": 18747,
+        "difference_huf": 0,
+        "snapshot_hash": "2e996bee6f4d2df802d254af085b9a9a548b052aba47aae5b3edb5ef4166cee7",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 442,
+        "claimed_minutes": 442,
+        "confirmed_coverage_minutes": 442,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 41305,
+        "invoice_amount_huf": 41305,
+        "difference_huf": 0,
+        "snapshot_hash": "0dbb69d2f144f04ef5b797117df3bb3817d9bfc46fc443c90b26205538a038cd",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 160,
+        "claimed_minutes": 240,
+        "confirmed_coverage_minutes": 160,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 80,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 14395,
+        "invoice_amount_huf": 21592,
+        "difference_huf": 7197,
+        "snapshot_hash": "15deaff78a3cbf7a781a5fb2dcba834baa7f41331fee87412c33dc5766e5fad6",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 478,
+        "claimed_minutes": 478,
+        "confirmed_coverage_minutes": 239,
+        "missing_minutes": 239,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 18009,
+        "invoice_amount_huf": 36017,
+        "difference_huf": 18008,
+        "snapshot_hash": "e8a7cad771ac8c6e09c3bf75431d93207e586a1364dd8eaf8c4691bd44e2a796",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 246,
+        "claimed_minutes": 246,
+        "confirmed_coverage_minutes": 246,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 10902,
+        "invoice_amount_huf": 11237,
+        "difference_huf": 335,
+        "snapshot_hash": "aa5fa587162c142d46f33013a261cb90bbde01329e09f6e9f3c4a24598928a66",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 272,
+        "claimed_minutes": 272,
+        "confirmed_coverage_minutes": 272,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 23288,
+        "invoice_amount_huf": 23288,
+        "difference_huf": 0,
+        "snapshot_hash": "1685c246be4d1ea018be3a01cc45b44981140619ee0269f10ad9c919c6d4732a",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 196,
+        "claimed_minutes": 114,
+        "confirmed_coverage_minutes": 114,
+        "missing_minutes": 82,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 4828,
+        "invoice_amount_huf": 4828,
+        "difference_huf": 0,
+        "snapshot_hash": "a65ae96a04f516856948fedf19e7c77684048f02656c6f7656843e4c98908670",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 474,
+        "claimed_minutes": 474,
+        "confirmed_coverage_minutes": 474,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 44706,
+        "invoice_amount_huf": 44706,
+        "difference_huf": 0,
+        "snapshot_hash": "d23c160fd78a363c5dbb81d887910a01d36ea3a22999df6f017e051a0bb2fdd5",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 370,
+        "claimed_minutes": 555,
+        "confirmed_coverage_minutes": 370,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 185,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 25512,
+        "invoice_amount_huf": 38267,
+        "difference_huf": 12755,
+        "snapshot_hash": "6be15e9c749e4f26eb2007c679f0494276da06e7b0aafd21e6305d344780fef3",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 286,
+        "claimed_minutes": 286,
+        "confirmed_coverage_minutes": 143,
+        "missing_minutes": 143,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 6466,
+        "invoice_amount_huf": 12932,
+        "difference_huf": 6466,
+        "snapshot_hash": "8b492df8dc5fdcfbdb4955f1f1e548755740c4c05f09004b9d998d97a64dcef7",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 330,
+        "claimed_minutes": 330,
+        "confirmed_coverage_minutes": 330,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 17336,
+        "invoice_amount_huf": 17698,
+        "difference_huf": 362,
+        "snapshot_hash": "113f18be6ce415f85eaa4a8a47536463919a8237e17a2c524af82323a6c52ee5",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 340,
+        "claimed_minutes": 340,
+        "confirmed_coverage_minutes": 340,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 13368,
+        "invoice_amount_huf": 13368,
+        "difference_huf": 0,
+        "snapshot_hash": "00d7d9ad0c38f3ef1525ee9667a7f64bbde2875c8deba52f9c5ada7cacdaf81b",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 408,
+        "claimed_minutes": 322,
+        "confirmed_coverage_minutes": 322,
+        "missing_minutes": 86,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 9037,
+        "invoice_amount_huf": 9037,
+        "difference_huf": 0,
+        "snapshot_hash": "62189e38363004e8a9596ead843f07f31e516b9699d42987ec5fdd3e94252f61",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 332,
+        "claimed_minutes": 332,
+        "confirmed_coverage_minutes": 332,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 15892,
+        "invoice_amount_huf": 15892,
+        "difference_huf": 0,
+        "snapshot_hash": "1f361237a2a336a7487d008a55f1c81a1d5163a757585dc6fee8df71eb8f4525",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 430,
+        "claimed_minutes": 645,
+        "confirmed_coverage_minutes": 430,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 215,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 18132,
+        "invoice_amount_huf": 27198,
+        "difference_huf": 9066,
+        "snapshot_hash": "a19c88c9f2011c8946ebf68774c848a41fc257e7041c135b62928ed6c943718d",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 144,
+        "claimed_minutes": 144,
+        "confirmed_coverage_minutes": 72,
+        "missing_minutes": 72,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 6007,
+        "invoice_amount_huf": 12014,
+        "difference_huf": 6007,
+        "snapshot_hash": "dff27b608fd8743bd5dfeb146c7c6c449de0b2c756bb04b455d1f4fb216e9996",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 430,
+        "claimed_minutes": 430,
+        "confirmed_coverage_minutes": 430,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 29763,
+        "invoice_amount_huf": 29853,
+        "difference_huf": 90,
+        "snapshot_hash": "fa09839c00d4ad2fea446ba806b4a083672d739637324fee268cb25c1b6f7af8",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 270,
+        "claimed_minutes": 270,
+        "confirmed_coverage_minutes": 270,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 8312,
+        "invoice_amount_huf": 8312,
+        "difference_huf": 0,
+        "snapshot_hash": "b63641952134353fe29f30aaed1496fb7368266777f9ac0e95b2cb3d6bedf0b3",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 438,
+        "claimed_minutes": 231,
+        "confirmed_coverage_minutes": 231,
+        "missing_minutes": 207,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 20532,
+        "invoice_amount_huf": 20532,
+        "difference_huf": 0,
+        "snapshot_hash": "3fa672858c015dfb4a5aa250d5f9b76593c958a0742b011db0ac483a0171f96d",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 84,
+        "claimed_minutes": 84,
+        "confirmed_coverage_minutes": 84,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 5072,
+        "invoice_amount_huf": 5072,
+        "difference_huf": 0,
+        "snapshot_hash": "4b926341784c43d3e893818dbd0e2088eeccfff3d660f58474b683653a04a8ba",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 382,
+        "claimed_minutes": 573,
+        "confirmed_coverage_minutes": 382,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 191,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 37652,
+        "invoice_amount_huf": 56479,
+        "difference_huf": 18827,
+        "snapshot_hash": "5afdae6786199796599e66929d5e9b6c6fc328b6880c2bfce871c80fdcd4e4c9",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 298,
+        "claimed_minutes": 298,
+        "confirmed_coverage_minutes": 149,
+        "missing_minutes": 149,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 9566,
+        "invoice_amount_huf": 19132,
+        "difference_huf": 9566,
+        "snapshot_hash": "0d4b8ed683dd568b52eaf31ea842297cf47c2913912a30fe4a134e5a44f60563",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 268,
+        "claimed_minutes": 268,
+        "confirmed_coverage_minutes": 268,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 16312,
+        "invoice_amount_huf": 16621,
+        "difference_huf": 309,
+        "snapshot_hash": "cb857e173f90c87fc7ff72111771c6b2d4cb205b1ce823b2522cd3a0dc373d20",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 416,
+        "claimed_minutes": 416,
+        "confirmed_coverage_minutes": 416,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 10754,
+        "invoice_amount_huf": 10754,
+        "difference_huf": 0,
+        "snapshot_hash": "10b84abbac7342aa5ef20d06625e785cec287dcf11dd79dbb1e8ffcea0ed08a4",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 170,
+        "claimed_minutes": 111,
+        "confirmed_coverage_minutes": 111,
+        "missing_minutes": 59,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 4762,
+        "invoice_amount_huf": 4762,
+        "difference_huf": 0,
+        "snapshot_hash": "e2840a46e2f1ff0e2c63909fd851a3752c8e58371bf8861778212975e275d0ac",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 332,
+        "claimed_minutes": 332,
+        "confirmed_coverage_minutes": 332,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 8405,
+        "invoice_amount_huf": 8405,
+        "difference_huf": 0,
+        "snapshot_hash": "03a18c76762a419ed1da347529947d985024050c1e8bdd84ba3022d292e44264",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 400,
+        "claimed_minutes": 600,
+        "confirmed_coverage_minutes": 400,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 200,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 27367,
+        "invoice_amount_huf": 41050,
+        "difference_huf": 13683,
+        "snapshot_hash": "6711aa610f71d424bc47e8a29031c0db9b227357a70bb20d9836d5daf78a5f85",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 284,
+        "claimed_minutes": 284,
+        "confirmed_coverage_minutes": 142,
+        "missing_minutes": 142,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 6142,
+        "invoice_amount_huf": 12283,
+        "difference_huf": 6141,
+        "snapshot_hash": "28f302c3c82faf063533070c2b0465345324869383a4d6e0f18e736c7227a900",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 460,
+        "claimed_minutes": 460,
+        "confirmed_coverage_minutes": 460,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 21520,
+        "invoice_amount_huf": 21650,
+        "difference_huf": 130,
+        "snapshot_hash": "f2569ceefef7f45af52b1afa4c75719f148105dbf76110056e3293ec98dd21c7",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 330,
+        "claimed_minutes": 330,
+        "confirmed_coverage_minutes": 330,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 15862,
+        "invoice_amount_huf": 15862,
+        "difference_huf": 0,
+        "snapshot_hash": "0221a9932003ec8a5d4428b4d2ac34250a40f8f21fafab347a67483a67c74047",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 390,
+        "claimed_minutes": 269,
+        "confirmed_coverage_minutes": 269,
+        "missing_minutes": 121,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 25546,
+        "invoice_amount_huf": 25546,
+        "difference_huf": 0,
+        "snapshot_hash": "5a6533dfbf6b132d13fc6da32dc729018e2bda544afaed6aa4d6cd7189759c1d",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 126,
+        "claimed_minutes": 126,
+        "confirmed_coverage_minutes": 126,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 11073,
+        "invoice_amount_huf": 11073,
+        "difference_huf": 0,
+        "snapshot_hash": "925246f361a135be6c348c1fe11ca667a959b9a4b01e0dba300414721ea598c2",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 78,
+        "claimed_minutes": 117,
+        "confirmed_coverage_minutes": 78,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 39,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 6932,
+        "invoice_amount_huf": 10397,
+        "difference_huf": 3465,
+        "snapshot_hash": "b74880dbd9b495e32e66beacb0f6b43366e7c51dbdaadbd6c0ea2f1917e2738b",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 78,
+        "claimed_minutes": 78,
+        "confirmed_coverage_minutes": 39,
+        "missing_minutes": 39,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 3822,
+        "invoice_amount_huf": 7644,
+        "difference_huf": 3822,
+        "snapshot_hash": "cadb95e31c66f5baebfa82a590847f59106a1a8cff9b38ad2e9b1223e98bf0ff",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 430,
+        "claimed_minutes": 430,
+        "confirmed_coverage_minutes": 430,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 16197,
+        "invoice_amount_huf": 16431,
+        "difference_huf": 234,
+        "snapshot_hash": "0a7ff8a0de524adf16c1847073e77f2d588d4102aaf51a0897a4f192910e1030",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 186,
+        "claimed_minutes": 186,
+        "confirmed_coverage_minutes": 186,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 17943,
+        "invoice_amount_huf": 17943,
+        "difference_huf": 0,
+        "snapshot_hash": "bd194a356bc6f2587f5342dfd477678d07e675bfadb055f34244365c34686798",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 358,
+        "claimed_minutes": 310,
+        "confirmed_coverage_minutes": 310,
+        "missing_minutes": 48,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 9574,
+        "invoice_amount_huf": 9574,
+        "difference_huf": 0,
+        "snapshot_hash": "997595b3ec211b713b9176926fbd2082334aa30d3ac40f6a1256dec2f91763e3",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 360,
+        "claimed_minutes": 360,
+        "confirmed_coverage_minutes": 360,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 35316,
+        "invoice_amount_huf": 35316,
+        "difference_huf": 0,
+        "snapshot_hash": "3833541a951a9f48cd5ff54ffee2fa4126a3cdbb638d2faa3c46ef0a3d6020cc",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 456,
+        "claimed_minutes": 684,
+        "confirmed_coverage_minutes": 456,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 228,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 11453,
+        "invoice_amount_huf": 17180,
+        "difference_huf": 5727,
+        "snapshot_hash": "bcce0347624cb5c5896eba3331e1181ce1c8dfea697592c2c1c8ab0d286222e6",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 164,
+        "claimed_minutes": 164,
+        "confirmed_coverage_minutes": 82,
+        "missing_minutes": 82,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 6328,
+        "invoice_amount_huf": 12655,
+        "difference_huf": 6327,
+        "snapshot_hash": "cc73c8372c2b9f59918d2e99458e282bbe7cd0fbc58599a17ff09d0a92c30d18",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 162,
+        "claimed_minutes": 162,
+        "confirmed_coverage_minutes": 162,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 7587,
+        "invoice_amount_huf": 8033,
+        "difference_huf": 446,
+        "snapshot_hash": "d6d975317a7ff2613a58c727f7452dfb068f677e3a0e4689f9f2cfc9404be28a",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 440,
+        "claimed_minutes": 440,
+        "confirmed_coverage_minutes": 440,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 37935,
+        "invoice_amount_huf": 37935,
+        "difference_huf": 0,
+        "snapshot_hash": "0c3d202001af93d0ad5be49fb1a1f94da56b46f591fa5eb314d97f9a177765d8",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 192,
+        "claimed_minutes": 122,
+        "confirmed_coverage_minutes": 122,
+        "missing_minutes": 70,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 3158,
+        "invoice_amount_huf": 3158,
+        "difference_huf": 0,
+        "snapshot_hash": "4ab33310bf74e3888a2166d12113b4528efdfaf2517f2e2bb8dcad3c68a1aeb6",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 196,
+        "claimed_minutes": 196,
+        "confirmed_coverage_minutes": 196,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 12012,
+        "invoice_amount_huf": 12012,
+        "difference_huf": 0,
+        "snapshot_hash": "93cfd72c0fde169a74acb7f9bf41526bd063fa6201f710c78f2475ac822d7607",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 322,
+        "claimed_minutes": 483,
+        "confirmed_coverage_minutes": 322,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 161,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 11699,
+        "invoice_amount_huf": 17549,
+        "difference_huf": 5850,
+        "snapshot_hash": "c9308e3c561af4ff669904950e23fe2916728a92ab7b225ac2d34e011f80bedb",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 404,
+        "claimed_minutes": 404,
+        "confirmed_coverage_minutes": 202,
+        "missing_minutes": 202,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 5558,
+        "invoice_amount_huf": 11117,
+        "difference_huf": 5559,
+        "snapshot_hash": "7729ddd70bd69a978225837ae16a0d519336ac8c4afc7f1a132aa93fdcc2435c",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 468,
+        "claimed_minutes": 468,
+        "confirmed_coverage_minutes": 468,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 27776,
+        "invoice_amount_huf": 27799,
+        "difference_huf": 23,
+        "snapshot_hash": "a618bc1e065a06958f6b2d44d763fa3583c136ee66ab5f8ce7462c3cee264a6d",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 370,
+        "claimed_minutes": 370,
+        "confirmed_coverage_minutes": 370,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 21442,
+        "invoice_amount_huf": 21442,
+        "difference_huf": 0,
+        "snapshot_hash": "8c67214e7baeadca14fe8a9b8320ea41af7e488cbc5dde1a03fb621cf8002a5b",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 122,
+        "claimed_minutes": 90,
+        "confirmed_coverage_minutes": 90,
+        "missing_minutes": 32,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 4305,
+        "invoice_amount_huf": 4305,
+        "difference_huf": 0,
+        "snapshot_hash": "b0e4b9b9339b618ba658d8fd82105d930d063db140e6f06df248729bb21d24f7",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 422,
+        "claimed_minutes": 422,
+        "confirmed_coverage_minutes": 422,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 39577,
+        "invoice_amount_huf": 39577,
+        "difference_huf": 0,
+        "snapshot_hash": "061e22bc40fcfdb25308e45610956ac087c58f344012647ba7c0482b3fcf3319",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 170,
+        "claimed_minutes": 255,
+        "confirmed_coverage_minutes": 170,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 85,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 15626,
+        "invoice_amount_huf": 23439,
+        "difference_huf": 7813,
+        "snapshot_hash": "d71c2d4b4bedfd5d05a8f18e58c830e236a5f53575c66e33e3ae6053fb2b7495",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 212,
+        "claimed_minutes": 212,
+        "confirmed_coverage_minutes": 106,
+        "missing_minutes": 106,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 6051,
+        "invoice_amount_huf": 12102,
+        "difference_huf": 6051,
+        "snapshot_hash": "2eb6e2e2e6a7bde8779037b9b03e820a1cdb84c41a105950dcc87d6a5e03eaf1",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 426,
+        "claimed_minutes": 426,
+        "confirmed_coverage_minutes": 426,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 16721,
+        "invoice_amount_huf": 16887,
+        "difference_huf": 166,
+        "snapshot_hash": "815269f003305aec5ea54ca9bc41a040f9b6ceb5fa6d0b7842d3e3d13687a338",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 74,
+        "claimed_minutes": 74,
+        "confirmed_coverage_minutes": 74,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 5761,
+        "invoice_amount_huf": 5761,
+        "difference_huf": 0,
+        "snapshot_hash": "205d9a29c999b4de7aef21b566c7485ea7cf45629b8b00c9f593fb9e0181db1d",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 190,
+        "claimed_minutes": 140,
+        "confirmed_coverage_minutes": 140,
+        "missing_minutes": 50,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 9982,
+        "invoice_amount_huf": 9982,
+        "difference_huf": 0,
+        "snapshot_hash": "846f48db3788754e9c34c20f29943d0eea2de7ea40fab0030f7c0c669f770694",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 100,
+        "claimed_minutes": 100,
+        "confirmed_coverage_minutes": 100,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 9603,
+        "invoice_amount_huf": 9603,
+        "difference_huf": 0,
+        "snapshot_hash": "d4faa8a0318e70f0fe2579d5b29cc9e140714e43cbde8c774241d7185efdad65",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 160,
+        "claimed_minutes": 240,
+        "confirmed_coverage_minutes": 160,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 80,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 14880,
+        "invoice_amount_huf": 22320,
+        "difference_huf": 7440,
+        "snapshot_hash": "eb987d7d77f86c4c3c00c01d284fb72ec02c3b7341b712d619180b024df9a244",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 102,
+        "claimed_minutes": 102,
+        "confirmed_coverage_minutes": 51,
+        "missing_minutes": 51,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 1941,
+        "invoice_amount_huf": 3883,
+        "difference_huf": 1942,
+        "snapshot_hash": "9fcf3070ae891ecae4e8d4cd17b8b3b1a9b16350af6dd411cc14674316f3f990",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 384,
+        "claimed_minutes": 384,
+        "confirmed_coverage_minutes": 384,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 34054,
+        "invoice_amount_huf": 34458,
+        "difference_huf": 404,
+        "snapshot_hash": "10c923118fe03f0e0ff91e4ef7983b6b7cc4a22e1d7270b30ce15d514f21197d",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 80,
+        "claimed_minutes": 80,
+        "confirmed_coverage_minutes": 80,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 7109,
+        "invoice_amount_huf": 7109,
+        "difference_huf": 0,
+        "snapshot_hash": "7347a61211ab3aae81e76373951e0a55606d5b2462e86213a8d6eb04889d8fbf",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 348,
+        "claimed_minutes": 225,
+        "confirmed_coverage_minutes": 225,
+        "missing_minutes": 123,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 16943,
+        "invoice_amount_huf": 16943,
+        "difference_huf": 0,
+        "snapshot_hash": "78f7266c497fccfdc4c4162d38ee5c8709909ca3c93e624d6e24c3a906e07aa9",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 98,
+        "claimed_minutes": 98,
+        "confirmed_coverage_minutes": 98,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 8894,
+        "invoice_amount_huf": 8894,
+        "difference_huf": 0,
+        "snapshot_hash": "0b17f537b93ebc6fa0b3499f9093bd952d16a0223b067188cf1d9267166d4f42",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 122,
+        "claimed_minutes": 183,
+        "confirmed_coverage_minutes": 122,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 61,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 6318,
+        "invoice_amount_huf": 9476,
+        "difference_huf": 3158,
+        "snapshot_hash": "f5b89ba516c073495c40f43f65f174ef45605e8645f3be163681084c751a24c3",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 210,
+        "claimed_minutes": 210,
+        "confirmed_coverage_minutes": 105,
+        "missing_minutes": 105,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 4998,
+        "invoice_amount_huf": 9996,
+        "difference_huf": 4998,
+        "snapshot_hash": "b390470f155d26a05320f695249a168c8aa33f855cb7ffbb900d8aece4f2428e",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 68,
+        "claimed_minutes": 68,
+        "confirmed_coverage_minutes": 68,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 4402,
+        "invoice_amount_huf": 4823,
+        "difference_huf": 421,
+        "snapshot_hash": "947be2f5924f452db13d1552e524bd816ae2557402cc29e6de51e150c085ffb4",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 312,
+        "claimed_minutes": 312,
+        "confirmed_coverage_minutes": 312,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 20930,
+        "invoice_amount_huf": 20930,
+        "difference_huf": 0,
+        "snapshot_hash": "edc73b7c7aa5679c0af4c7814c6290473fb75b6a1c2b27ca63aeb9023f36fd05",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 86,
+        "claimed_minutes": 46,
+        "confirmed_coverage_minutes": 46,
+        "missing_minutes": 40,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 4224,
+        "invoice_amount_huf": 4224,
+        "difference_huf": 0,
+        "snapshot_hash": "a1447c054830edad1b2c25227858f9d671eb8c3c45cb8736e0861dbf1e50eaeb",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 454,
+        "claimed_minutes": 454,
+        "confirmed_coverage_minutes": 454,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 22912,
+        "invoice_amount_huf": 22912,
+        "difference_huf": 0,
+        "snapshot_hash": "10aeea41cb3bd484a06142ef999c3dd13f0b04e995e4a290cb06529a19b46aeb",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 308,
+        "claimed_minutes": 462,
+        "confirmed_coverage_minutes": 308,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 154,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 13850,
+        "invoice_amount_huf": 20775,
+        "difference_huf": 6925,
+        "snapshot_hash": "782efacd2214ecf8ec591911815583d07f0133c09a709d95315bc50a184017a6",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 130,
+        "claimed_minutes": 130,
+        "confirmed_coverage_minutes": 65,
+        "missing_minutes": 65,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 2009,
+        "invoice_amount_huf": 4017,
+        "difference_huf": 2008,
+        "snapshot_hash": "d2c310af7184addda4da5d7cc66fe561274be57b398d7137cb0b48aee909d711",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 204,
+        "claimed_minutes": 204,
+        "confirmed_coverage_minutes": 204,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 6562,
+        "invoice_amount_huf": 6804,
+        "difference_huf": 242,
+        "snapshot_hash": "9377764d6cd7c8bd07026186d9784909425f991e63fa8d82fb11764d973c7afe",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 72,
+        "claimed_minutes": 72,
+        "confirmed_coverage_minutes": 72,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 2192,
+        "invoice_amount_huf": 2192,
+        "difference_huf": 0,
+        "snapshot_hash": "7263acabd1ce2d11c4c5cacf9434710d8b6283e6a7d5f9c581ab11e9f305e292",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 462,
+        "claimed_minutes": 426,
+        "confirmed_coverage_minutes": 426,
+        "missing_minutes": 36,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 19049,
+        "invoice_amount_huf": 19049,
+        "difference_huf": 0,
+        "snapshot_hash": "07a1470354d9fd157b8fb675736fed62281af23f301abe0298215418b0579380",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 286,
+        "claimed_minutes": 286,
+        "confirmed_coverage_minutes": 286,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 15973,
+        "invoice_amount_huf": 15973,
+        "difference_huf": 0,
+        "snapshot_hash": "f58d6cd23e2460d213db5a86a7e5f7cd4d0ac93964c4f827f73faa14914c4739",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 134,
+        "claimed_minutes": 201,
+        "confirmed_coverage_minutes": 134,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 67,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 4085,
+        "invoice_amount_huf": 6127,
+        "difference_huf": 2042,
+        "snapshot_hash": "2448f731eb3a7efe8f18fa7fc93d90f0abb688dbd59142dcfea41bb72a76ab37",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 366,
+        "claimed_minutes": 366,
+        "confirmed_coverage_minutes": 183,
+        "missing_minutes": 183,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 4612,
+        "invoice_amount_huf": 9223,
+        "difference_huf": 4611,
+        "snapshot_hash": "447992dd402dc848b81952516bfbf5c1b5e7002646f047419b344928814529f2",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 392,
+        "claimed_minutes": 392,
+        "confirmed_coverage_minutes": 392,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 14635,
+        "invoice_amount_huf": 15015,
+        "difference_huf": 380,
+        "snapshot_hash": "eda6de7b9b62fc40cf3f91a48774ddda71d60eaa80c81242367ccc618d2d8eb2",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "clean",
+      "expected_review": false,
+      "result": {
+        "status": "consistent_not_approved",
+        "issues": [],
+        "required_minutes": 308,
+        "claimed_minutes": 308,
+        "confirmed_coverage_minutes": 308,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 20461,
+        "invoice_amount_huf": 20461,
+        "difference_huf": 0,
+        "snapshot_hash": "d3171e0ac3a1e8e836f3fc376500760c4e5da778e382a1385fe979c9cac59ebf",
+        "payment_authorized": false,
+        "incident": null
+      }
+    },
+    {
+      "scenario": "gap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap"
+        ],
+        "required_minutes": 108,
+        "claimed_minutes": 61,
+        "confirmed_coverage_minutes": 61,
+        "missing_minutes": 47,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 2899,
+        "invoice_amount_huf": 2899,
+        "difference_huf": 0,
+        "snapshot_hash": "c2a7bc26aa114954001d26b3adc5e6aaac9765cb919892ca70df6b61f0619c47",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "overlap",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "worker_overlap"
+        ],
+        "required_minutes": 236,
+        "claimed_minutes": 236,
+        "confirmed_coverage_minutes": 236,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 11548,
+        "invoice_amount_huf": 11548,
+        "difference_huf": 0,
+        "snapshot_hash": "88f72b30084b705e66f40982138522cc5cff6eda60b73a5da69e84f9fee95683",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "duplicate",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "duplicate_coverage",
+          "worker_overlap",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 446,
+        "claimed_minutes": 669,
+        "confirmed_coverage_minutes": 446,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 223,
+        "worker_overlap_pairs": 1,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 26626,
+        "invoice_amount_huf": 39939,
+        "difference_huf": 13313,
+        "snapshot_hash": "360815c12d49fae515b1692c4e77179b8be780ef5d112d1b30e154507a0dbd1a",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "unconfirmed",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "coverage_gap",
+          "unconfirmed_claim",
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 164,
+        "claimed_minutes": 164,
+        "confirmed_coverage_minutes": 82,
+        "missing_minutes": 82,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 1,
+        "candidate_amount_huf": 6550,
+        "invoice_amount_huf": 13101,
+        "difference_huf": 6551,
+        "snapshot_hash": "04d6e3fa1ed7f27617515f816d663bf91db03188d817cf6ed81b4d0faa2a9be6",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    },
+    {
+      "scenario": "amount",
+      "expected_review": true,
+      "result": {
+        "status": "review_required",
+        "issues": [
+          "invoice_amount_mismatch"
+        ],
+        "required_minutes": 334,
+        "claimed_minutes": 334,
+        "confirmed_coverage_minutes": 334,
+        "missing_minutes": 0,
+        "duplicate_confirmed_minutes": 0,
+        "worker_overlap_pairs": 0,
+        "unconfirmed_claims": 0,
+        "candidate_amount_huf": 8673,
+        "invoice_amount_huf": 8878,
+        "difference_huf": 205,
+        "snapshot_hash": "2e04c2363f6ae28f4950c2693cb7a465b58482220d03f4895329dba160221037",
+        "payment_authorized": false,
+        "incident": "79b31f3126420c906fe7935f75c40432a48dd2a12448004c1ccc118c3d1cc44e"
+      }
+    }
+  ]
+}

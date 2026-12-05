@@ -1,0 +1,1658 @@
+{
+  "files": [
+    {
+      "file": "export_3400.csv",
+      "records": 40,
+      "issues": 0
+    },
+    {
+      "file": "irattar_7760.pdf",
+      "records": 44,
+      "issues": 1
+    },
+    {
+      "file": "jegyzokonyv_9604.docx",
+      "records": 37,
+      "issues": 0
+    },
+    {
+      "file": "lista_5237.xlsx",
+      "records": 36,
+      "issues": 0
+    }
+  ],
+  "records": 157,
+  "issues": [
+    {
+      "source": "irattar_7760.pdf/p4:40-43",
+      "reason": "missing or invalid reference"
+    }
+  ],
+  "cases": {
+    "NB-108547": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 5,
+      "duplicates": 1,
+      "evidence": [
+        {
+          "ref": "NB-108547",
+          "role": "request",
+          "amount": 76700,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:29",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-108547",
+          "role": "invoice",
+          "amount": 76700,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p1:40-43",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-108547",
+          "role": "invoice",
+          "amount": 76700,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p2:22-25",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-108547",
+          "role": "completion",
+          "amount": 76700,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:20",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-108547",
+          "role": "order",
+          "amount": 76700,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:30",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-115495": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 5,
+      "duplicates": 1,
+      "evidence": [
+        {
+          "ref": "NB-115495",
+          "role": "request",
+          "amount": 94100,
+          "site": "varosi piac",
+          "source": "export_3400.csv:39",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-115495",
+          "role": "invoice",
+          "amount": 94100,
+          "site": "varosi piac",
+          "source": "irattar_7760.pdf/p4:46-49",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-115495",
+          "role": "invoice",
+          "amount": 94100,
+          "site": "varosi piac",
+          "source": "irattar_7760.pdf/p5:4-7",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-115495",
+          "role": "completion",
+          "amount": 94100,
+          "site": "varosi piac",
+          "source": "jegyzokonyv_9604.docx/table1:28",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-115495",
+          "role": "order",
+          "amount": 94100,
+          "site": "varosi piac",
+          "source": "lista_5237.xlsx/Nyilvántartás:21",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-132404": {
+      "status": "conflict",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-132404",
+          "role": "request",
+          "amount": 219300,
+          "site": "kemping",
+          "source": "export_3400.csv:36",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-132404",
+          "role": "invoice",
+          "amount": 219200,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p3:52-55",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-132404",
+          "role": "completion",
+          "amount": 219300,
+          "site": "kemping",
+          "source": "jegyzokonyv_9604.docx/table1:9",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-132404",
+          "role": "order",
+          "amount": 219300,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:31",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-199493": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-199493",
+          "role": "request",
+          "amount": 78300,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:2",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-199493",
+          "role": "invoice",
+          "amount": 78300,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p3:46-49",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-199493",
+          "role": "completion",
+          "amount": 78300,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:33",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-199493",
+          "role": "order",
+          "amount": 78300,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:22",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-216064": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-216064",
+          "role": "request",
+          "amount": 186400,
+          "site": "kemping",
+          "source": "export_3400.csv:25",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-216064",
+          "role": "invoice",
+          "amount": 186400,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p1:34-37",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-216064",
+          "role": "completion",
+          "amount": 186400,
+          "site": "kemping",
+          "source": "jegyzokonyv_9604.docx/table1:35",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-216064",
+          "role": "order",
+          "amount": 186400,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:33",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-230275": {
+      "status": "conflict",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-230275",
+          "role": "request",
+          "amount": 233200,
+          "site": "sporttelep",
+          "source": "export_3400.csv:5",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-230275",
+          "role": "invoice",
+          "amount": 233200,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p3:4-7",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-230275",
+          "role": "completion",
+          "amount": 233200,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:10",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-230275",
+          "role": "order",
+          "amount": 234200,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:23",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-232207": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-232207",
+          "role": "request",
+          "amount": 51900,
+          "site": "sporttelep",
+          "source": "export_3400.csv:38",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-232207",
+          "role": "invoice",
+          "amount": 51900,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p1:58-61",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-232207",
+          "role": "completion",
+          "amount": 51900,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:17",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-232207",
+          "role": "order",
+          "amount": 51900,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:8",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-390706": {
+      "status": "conflict",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-390706",
+          "role": "request",
+          "amount": 210600,
+          "site": "sarkanyfurdo",
+          "source": "export_3400.csv:30",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-390706",
+          "role": "invoice",
+          "amount": 210600,
+          "site": "sarkanyfurdo",
+          "source": "irattar_7760.pdf/p3:10-13",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-390706",
+          "role": "completion",
+          "amount": 210600,
+          "site": "sarkanyfurdo",
+          "source": "jegyzokonyv_9604.docx/table1:38",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-390706",
+          "role": "order",
+          "amount": 210500,
+          "site": "sarkanyfurdo",
+          "source": "lista_5237.xlsx/Nyilvántartás:13",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-447888": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 5,
+      "duplicates": 1,
+      "evidence": [
+        {
+          "ref": "NB-447888",
+          "role": "request",
+          "amount": 2500,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:19",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-447888",
+          "role": "invoice",
+          "amount": 2500,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p1:28-31",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-447888",
+          "role": "invoice",
+          "amount": 2500,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p3:22-25",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-447888",
+          "role": "completion",
+          "amount": 2500,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:32",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-447888",
+          "role": "order",
+          "amount": 2500,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:25",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-449115": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-449115",
+          "role": "request",
+          "amount": 98600,
+          "site": "sarkanyfurdo",
+          "source": "export_3400.csv:34",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-449115",
+          "role": "invoice",
+          "amount": 98600,
+          "site": "sarkanyfurdo",
+          "source": "irattar_7760.pdf/p2:46-49",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-449115",
+          "role": "completion",
+          "amount": 98600,
+          "site": "sarkanyfurdo",
+          "source": "jegyzokonyv_9604.docx/table1:34",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-449115",
+          "role": "order",
+          "amount": 98600,
+          "site": "sarkanyfurdo",
+          "source": "lista_5237.xlsx/Nyilvántartás:7",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-498377": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-498377",
+          "role": "request",
+          "amount": 136400,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:3",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-498377",
+          "role": "invoice",
+          "amount": 136400,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p2:28-31",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-498377",
+          "role": "completion",
+          "amount": 136400,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:11",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-498377",
+          "role": "order",
+          "amount": 136400,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:38",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-500367": {
+      "status": "conflict",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-500367",
+          "role": "request",
+          "amount": 186200,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:33",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-500367",
+          "role": "invoice",
+          "amount": 186200,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p2:16-19",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-500367",
+          "role": "completion",
+          "amount": 186700,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:2",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-500367",
+          "role": "order",
+          "amount": 186200,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:29",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-530479": {
+      "status": "missing",
+      "missing": [
+        "order"
+      ],
+      "source_count": 3,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-530479",
+          "role": "request",
+          "amount": 19300,
+          "site": "sarkanyfurdo",
+          "source": "export_3400.csv:18",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-530479",
+          "role": "invoice",
+          "amount": 19300,
+          "site": "sarkanyfurdo",
+          "source": "irattar_7760.pdf/p3:58-61",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-530479",
+          "role": "completion",
+          "amount": 19300,
+          "site": "sarkanyfurdo",
+          "source": "jegyzokonyv_9604.docx/table1:12",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        }
+      ]
+    },
+    "NB-542838": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-542838",
+          "role": "request",
+          "amount": 104500,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:21",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-542838",
+          "role": "invoice",
+          "amount": 104500,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p4:16-19",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-542838",
+          "role": "completion",
+          "amount": 104500,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:37",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-542838",
+          "role": "order",
+          "amount": 104500,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:37",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-544592": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-544592",
+          "role": "request",
+          "amount": 102300,
+          "site": "varosi piac",
+          "source": "export_3400.csv:7",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-544592",
+          "role": "invoice",
+          "amount": 102300,
+          "site": "varosi piac",
+          "source": "irattar_7760.pdf/p1:16-19",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-544592",
+          "role": "completion",
+          "amount": 102300,
+          "site": "varosi piac",
+          "source": "jegyzokonyv_9604.docx/table1:22",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-544592",
+          "role": "order",
+          "amount": 102300,
+          "site": "varosi piac",
+          "source": "lista_5237.xlsx/Nyilvántartás:35",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-579969": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-579969",
+          "role": "request",
+          "amount": 184600,
+          "site": "sarkanyfurdo",
+          "source": "export_3400.csv:14",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-579969",
+          "role": "invoice",
+          "amount": 184600,
+          "site": "sarkanyfurdo",
+          "source": "irattar_7760.pdf/p3:28-31",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-579969",
+          "role": "completion",
+          "amount": 184600,
+          "site": "sarkanyfurdo",
+          "source": "jegyzokonyv_9604.docx/table1:3",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-579969",
+          "role": "order",
+          "amount": 184600,
+          "site": "sarkanyfurdo",
+          "source": "lista_5237.xlsx/Nyilvántartás:5",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-588574": {
+      "status": "missing",
+      "missing": [
+        "order"
+      ],
+      "source_count": 3,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-588574",
+          "role": "request",
+          "amount": 28100,
+          "site": "sporttelep",
+          "source": "export_3400.csv:15",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-588574",
+          "role": "invoice",
+          "amount": 28100,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p4:52-55",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-588574",
+          "role": "completion",
+          "amount": 28100,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:25",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        }
+      ]
+    },
+    "NB-591819": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-591819",
+          "role": "request",
+          "amount": 154500,
+          "site": "sporttelep",
+          "source": "export_3400.csv:22",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-591819",
+          "role": "invoice",
+          "amount": 154500,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p1:46-49",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-591819",
+          "role": "completion",
+          "amount": 154500,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:14",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-591819",
+          "role": "order",
+          "amount": 154500,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:9",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-592987": {
+      "status": "missing",
+      "missing": [
+        "completion"
+      ],
+      "source_count": 3,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-592987",
+          "role": "request",
+          "amount": 136600,
+          "site": "kemping",
+          "source": "export_3400.csv:11",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-592987",
+          "role": "invoice",
+          "amount": 136600,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p1:4-7",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-592987",
+          "role": "order",
+          "amount": 136600,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:20",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-606861": {
+      "status": "conflict",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-606861",
+          "role": "request",
+          "amount": 190300,
+          "site": "kemping",
+          "source": "export_3400.csv:27",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-606861",
+          "role": "invoice",
+          "amount": 190300,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p4:4-7",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-606861",
+          "role": "completion",
+          "amount": 190200,
+          "site": "kemping",
+          "source": "jegyzokonyv_9604.docx/table1:6",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-606861",
+          "role": "order",
+          "amount": 190300,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:27",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-628196": {
+      "status": "conflict",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-628196",
+          "role": "request",
+          "amount": 18200,
+          "site": "sarkanyfurdo",
+          "source": "export_3400.csv:26",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-628196",
+          "role": "invoice",
+          "amount": 18200,
+          "site": "sarkanyfurdo",
+          "source": "irattar_7760.pdf/p4:34-37",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-628196",
+          "role": "completion",
+          "amount": 18200,
+          "site": "sarkanyfurdo",
+          "source": "jegyzokonyv_9604.docx/table1:5",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-628196",
+          "role": "order",
+          "amount": 19200,
+          "site": "sarkanyfurdo",
+          "source": "lista_5237.xlsx/Nyilvántartás:32",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-632644": {
+      "status": "missing",
+      "missing": [
+        "order"
+      ],
+      "source_count": 3,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-632644",
+          "role": "request",
+          "amount": 94100,
+          "site": "varosi piac",
+          "source": "export_3400.csv:12",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-632644",
+          "role": "invoice",
+          "amount": 94100,
+          "site": "varosi piac",
+          "source": "irattar_7760.pdf/p2:10-13",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-632644",
+          "role": "completion",
+          "amount": 94100,
+          "site": "varosi piac",
+          "source": "jegyzokonyv_9604.docx/table1:21",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        }
+      ]
+    },
+    "NB-652672": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-652672",
+          "role": "request",
+          "amount": 154000,
+          "site": "sporttelep",
+          "source": "export_3400.csv:28",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-652672",
+          "role": "invoice",
+          "amount": 154000,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p2:34-37",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-652672",
+          "role": "completion",
+          "amount": 154000,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:7",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-652672",
+          "role": "order",
+          "amount": 154000,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:17",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-674136": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-674136",
+          "role": "request",
+          "amount": 53700,
+          "site": "sporttelep",
+          "source": "export_3400.csv:9",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-674136",
+          "role": "invoice",
+          "amount": 53700,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p2:58-61",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-674136",
+          "role": "completion",
+          "amount": 53700,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:27",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-674136",
+          "role": "order",
+          "amount": 53700,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:18",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-701688": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-701688",
+          "role": "request",
+          "amount": 193400,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:8",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-701688",
+          "role": "invoice",
+          "amount": 193400,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p3:40-43",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-701688",
+          "role": "completion",
+          "amount": 193400,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:29",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-701688",
+          "role": "order",
+          "amount": 193400,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:19",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-715535": {
+      "status": "missing",
+      "missing": [
+        "order"
+      ],
+      "source_count": 3,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-715535",
+          "role": "request",
+          "amount": 117600,
+          "site": "sarkanyfurdo",
+          "source": "export_3400.csv:10",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-715535",
+          "role": "invoice",
+          "amount": 117600,
+          "site": "sarkanyfurdo",
+          "source": "irattar_7760.pdf/p1:22-25",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-715535",
+          "role": "completion",
+          "amount": 117600,
+          "site": "sarkanyfurdo",
+          "source": "jegyzokonyv_9604.docx/table1:4",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        }
+      ]
+    },
+    "NB-719852": {
+      "status": "conflict",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-719852",
+          "role": "request",
+          "amount": 23300,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:35",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-719852",
+          "role": "invoice",
+          "amount": 23800,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p4:10-13",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-719852",
+          "role": "completion",
+          "amount": 23300,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:15",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-719852",
+          "role": "order",
+          "amount": 23300,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:6",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-720472": {
+      "status": "missing",
+      "missing": [
+        "invoice"
+      ],
+      "source_count": 3,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-720472",
+          "role": "request",
+          "amount": 110500,
+          "site": "sarkanyfurdo",
+          "source": "export_3400.csv:32",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-720472",
+          "role": "completion",
+          "amount": 110500,
+          "site": "sarkanyfurdo",
+          "source": "jegyzokonyv_9604.docx/table1:8",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-720472",
+          "role": "order",
+          "amount": 110500,
+          "site": "sarkanyfurdo",
+          "source": "lista_5237.xlsx/Nyilvántartás:15",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-756539": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-756539",
+          "role": "request",
+          "amount": 175300,
+          "site": "inkubatorhaz",
+          "source": "export_3400.csv:24",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-756539",
+          "role": "invoice",
+          "amount": 175300,
+          "site": "inkubatorhaz",
+          "source": "irattar_7760.pdf/p5:22-25",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-756539",
+          "role": "completion",
+          "amount": 175300,
+          "site": "inkubatorhaz",
+          "source": "jegyzokonyv_9604.docx/table1:36",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-756539",
+          "role": "order",
+          "amount": 175300,
+          "site": "inkubatorhaz",
+          "source": "lista_5237.xlsx/Nyilvántartás:26",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-778899": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 5,
+      "duplicates": 1,
+      "evidence": [
+        {
+          "ref": "NB-778899",
+          "role": "request",
+          "amount": 47200,
+          "site": "kemping",
+          "source": "export_3400.csv:4",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-778899",
+          "role": "invoice",
+          "amount": 47200,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p1:10-13",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-778899",
+          "role": "invoice",
+          "amount": 47200,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p3:34-37",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-778899",
+          "role": "completion",
+          "amount": 47200,
+          "site": "kemping",
+          "source": "jegyzokonyv_9604.docx/table1:16",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-778899",
+          "role": "order",
+          "amount": 47200,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:28",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-872543": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-872543",
+          "role": "request",
+          "amount": 232200,
+          "site": "sporttelep",
+          "source": "export_3400.csv:20",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-872543",
+          "role": "invoice",
+          "amount": 232200,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p5:16-19",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-872543",
+          "role": "completion",
+          "amount": 232200,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:18",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-872543",
+          "role": "order",
+          "amount": 232200,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:14",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-880431": {
+      "status": "conflict",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-880431",
+          "role": "request",
+          "amount": 11000,
+          "site": "sporttelep",
+          "source": "export_3400.csv:17",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-880431",
+          "role": "invoice",
+          "amount": 11000,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p4:28-31",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-880431",
+          "role": "completion",
+          "amount": 10900,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:26",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-880431",
+          "role": "order",
+          "amount": 11000,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:24",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-883760": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-883760",
+          "role": "request",
+          "amount": 80900,
+          "site": "sporttelep",
+          "source": "export_3400.csv:40",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-883760",
+          "role": "invoice",
+          "amount": 80900,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p2:52-55",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-883760",
+          "role": "completion",
+          "amount": 80900,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:31",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-883760",
+          "role": "order",
+          "amount": 80900,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:11",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-912937": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 5,
+      "duplicates": 1,
+      "evidence": [
+        {
+          "ref": "NB-912937",
+          "role": "request",
+          "amount": 118800,
+          "site": "sporttelep",
+          "source": "export_3400.csv:23",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-912937",
+          "role": "invoice",
+          "amount": 118800,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p2:40-43",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-912937",
+          "role": "invoice",
+          "amount": 118800,
+          "site": "sporttelep",
+          "source": "irattar_7760.pdf/p4:22-25",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-912937",
+          "role": "completion",
+          "amount": 118800,
+          "site": "sporttelep",
+          "source": "jegyzokonyv_9604.docx/table1:19",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-912937",
+          "role": "order",
+          "amount": 118800,
+          "site": "sporttelep",
+          "source": "lista_5237.xlsx/Nyilvántartás:36",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-914903": {
+      "status": "missing",
+      "missing": [
+        "completion"
+      ],
+      "source_count": 3,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-914903",
+          "role": "request",
+          "amount": 228600,
+          "site": "kemping",
+          "source": "export_3400.csv:41",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-914903",
+          "role": "invoice",
+          "amount": 228600,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p2:4-7",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-914903",
+          "role": "order",
+          "amount": 228600,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:16",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-916900": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-916900",
+          "role": "request",
+          "amount": 53400,
+          "site": "kemping",
+          "source": "export_3400.csv:6",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-916900",
+          "role": "invoice",
+          "amount": 53400,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p5:10-13",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-916900",
+          "role": "completion",
+          "amount": 53400,
+          "site": "kemping",
+          "source": "jegyzokonyv_9604.docx/table1:13",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-916900",
+          "role": "order",
+          "amount": 53400,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:12",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-926461": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-926461",
+          "role": "request",
+          "amount": 198400,
+          "site": "kemping",
+          "source": "export_3400.csv:16",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-926461",
+          "role": "invoice",
+          "amount": 198400,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p4:58-61",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-926461",
+          "role": "completion",
+          "amount": 198400,
+          "site": "kemping",
+          "source": "jegyzokonyv_9604.docx/table1:23",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-926461",
+          "role": "order",
+          "amount": 198400,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:3",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-965794": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-965794",
+          "role": "request",
+          "amount": 51800,
+          "site": "kemping",
+          "source": "export_3400.csv:31",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-965794",
+          "role": "invoice",
+          "amount": 51800,
+          "site": "kemping",
+          "source": "irattar_7760.pdf/p5:28-31",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-965794",
+          "role": "completion",
+          "amount": 51800,
+          "site": "kemping",
+          "source": "jegyzokonyv_9604.docx/table1:24",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-965794",
+          "role": "order",
+          "amount": 51800,
+          "site": "kemping",
+          "source": "lista_5237.xlsx/Nyilvántartás:4",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-970482": {
+      "status": "missing",
+      "missing": [
+        "completion"
+      ],
+      "source_count": 3,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-970482",
+          "role": "request",
+          "amount": 197600,
+          "site": "varosi piac",
+          "source": "export_3400.csv:13",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-970482",
+          "role": "invoice",
+          "amount": 197600,
+          "site": "varosi piac",
+          "source": "irattar_7760.pdf/p3:16-19",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-970482",
+          "role": "order",
+          "amount": 197600,
+          "site": "varosi piac",
+          "source": "lista_5237.xlsx/Nyilvántartás:34",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    },
+    "NB-972195": {
+      "status": "consistent",
+      "missing": [],
+      "source_count": 4,
+      "duplicates": 0,
+      "evidence": [
+        {
+          "ref": "NB-972195",
+          "role": "request",
+          "amount": 156100,
+          "site": "varosi piac",
+          "source": "export_3400.csv:37",
+          "sha256": "77104bb126c39e865ce9e404efcc8bbe1e86dec6628dc944d5544b436c44814b"
+        },
+        {
+          "ref": "NB-972195",
+          "role": "invoice",
+          "amount": 156100,
+          "site": "varosi piac",
+          "source": "irattar_7760.pdf/p1:52-55",
+          "sha256": "afafaf9b443f38fe7065054230a5243395288fa35d266622f62cc0da7d50ec36"
+        },
+        {
+          "ref": "NB-972195",
+          "role": "completion",
+          "amount": 156100,
+          "site": "varosi piac",
+          "source": "jegyzokonyv_9604.docx/table1:30",
+          "sha256": "52daf43c5f32585061db0e7a39c6dc63aabdcf8319000e6e11293001c291f9a2"
+        },
+        {
+          "ref": "NB-972195",
+          "role": "order",
+          "amount": 156100,
+          "site": "varosi piac",
+          "source": "lista_5237.xlsx/Nyilvántartás:10",
+          "sha256": "2f1e95443fb44b3b57d658ea2dfe637f0c949536c583ebccf7b018657e3e511b"
+        }
+      ]
+    }
+  },
+  "draft_candidates": [
+    {
+      "source": "request",
+      "target": "completion",
+      "fields": [
+        "amount",
+        "site"
+      ],
+      "observations": 24,
+      "requires_review": true
+    },
+    {
+      "source": "request",
+      "target": "invoice",
+      "fields": [
+        "amount",
+        "site"
+      ],
+      "observations": 24,
+      "requires_review": true
+    },
+    {
+      "source": "request",
+      "target": "order",
+      "fields": [
+        "amount",
+        "site"
+      ],
+      "observations": 24,
+      "requires_review": true
+    }
+  ],
+  "auto_approved": 0
+}

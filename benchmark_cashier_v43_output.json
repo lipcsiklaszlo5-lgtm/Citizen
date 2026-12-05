@@ -1,0 +1,17 @@
+{
+  "days": 20,
+  "original_writes": 320,
+  "replays": 320,
+  "closed_drawers": 60,
+  "mixed_payments": 60,
+  "refunded": 5,
+  "work_reports": 40,
+  "dot_reports": 40,
+  "offsetting_variances_detected": 20,
+  "seed": 431,
+  "audit_events": 522,
+  "chain_valid": true,
+  "seconds": 5.659,
+  "duplicate_writes": 0,
+  "synthetic": true
+}

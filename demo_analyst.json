@@ -1,0 +1,106 @@
+{
+  "synthetic": true,
+  "reports": {
+    "tourism": {
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "energy_cost",
+          "current": 140000,
+          "previous": 100000,
+          "delta": 40000,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "budget_review",
+          "review_only": true,
+          "difference_huf": 50000,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "security_coverage_review",
+          "review_only": true,
+          "difference_minutes": 600,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "operational_backlog_review",
+          "review_only": true,
+          "open_overdue": 1
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 840000
+        }
+      ],
+      "current_ops": {
+        "jobs": 1,
+        "open_overdue": 1,
+        "contract_count": 1,
+        "reserve_huf": 840000
+      },
+      "payment_authorized": false
+    },
+    "maintenance": {
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "maintenance_cost",
+          "current": 140000,
+          "previous": 110000,
+          "delta": 30000,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "operational_backlog_review",
+          "review_only": true,
+          "open_overdue": 1
+        }
+      ],
+      "current_ops": {
+        "jobs": 1,
+        "open_overdue": 1,
+        "contract_count": 0,
+        "reserve_huf": 0
+      },
+      "payment_authorized": false
+    },
+    "public_safety": {
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "waste_cases",
+          "current": 29,
+          "previous": 20,
+          "delta": 9,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "operational_backlog_review",
+          "review_only": true,
+          "open_overdue": 1
+        }
+      ],
+      "current_ops": {
+        "jobs": 1,
+        "open_overdue": 1,
+        "contract_count": 0,
+        "reserve_huf": 0
+      },
+      "payment_authorized": false
+    }
+  },
+  "finance_review": "158e63f264227088b70053240f85716b153f6c93318617d1ca0b35a0711a1c1e",
+  "closed_tasks": 4,
+  "audit_events": 60,
+  "chain_valid": true,
+  "live_actions": 0
+}

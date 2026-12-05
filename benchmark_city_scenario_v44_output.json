@@ -1,0 +1,50 @@
+{
+  "benchmark": "CITY_SCENARIO_V44",
+  "seed": 44,
+  "synthetic_portfolios": 30,
+  "sites_per_portfolio": 9,
+  "scenarios_checked": 120,
+  "scenarios_with_reduced_modeled_gap": 117,
+  "scenarios_with_remaining_gap": 88,
+  "hypothetical_transfer_lines": 666,
+  "audited_input_events_including_setup": 660,
+  "all_ledgers_valid": true,
+  "ledger_mutations_by_report": 0,
+  "actual_transfers": 0,
+  "llm_calls": 0,
+  "example_three_sites": [
+    {
+      "cut_pct": 0,
+      "total_budget_huf": 40000,
+      "historical_cost_huf": 33000,
+      "uniform_gap_huf": 500,
+      "pooled_gap_huf": 0,
+      "hypothetical_reallocation_huf": 500
+    },
+    {
+      "cut_pct": 5,
+      "total_budget_huf": 38000,
+      "historical_cost_huf": 33000,
+      "uniform_gap_huf": 1000,
+      "pooled_gap_huf": 0,
+      "hypothetical_reallocation_huf": 1000
+    },
+    {
+      "cut_pct": 10,
+      "total_budget_huf": 36000,
+      "historical_cost_huf": 33000,
+      "uniform_gap_huf": 2000,
+      "pooled_gap_huf": 0,
+      "hypothetical_reallocation_huf": 2000
+    },
+    {
+      "cut_pct": 20,
+      "total_budget_huf": 32000,
+      "historical_cost_huf": 33000,
+      "uniform_gap_huf": 4000,
+      "pooled_gap_huf": 1000,
+      "hypothetical_reallocation_huf": 3000
+    }
+  ],
+  "wall_seconds": 0.377
+}

@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "shift_cycles": 30,
+  "recorded_receipts": 240,
+  "identical_retries": 240,
+  "duplicate_receipts": 0,
+  "visits_closed": 30,
+  "key_transfers_confirmed": 60,
+  "handovers_confirmed": 30,
+  "audit_events": 523,
+  "chain_valid": true,
+  "elapsed_seconds": 2.859,
+  "llm_calls": 0
+}

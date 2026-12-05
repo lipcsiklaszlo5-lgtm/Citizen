@@ -1,0 +1,139 @@
+{
+  "1731": {
+    "files": 4,
+    "expected_records": 224,
+    "extracted": 224,
+    "unexpected_records": 0,
+    "correct_fields": 1562,
+    "total_fields": 1568,
+    "cases_correct": 53,
+    "cases_total": 56,
+    "links": 131,
+    "wrong_links": 0,
+    "eligible_links": 119,
+    "eligible_links_found": 119,
+    "wrong_consistent": 0,
+    "statuses": {
+      "ambiguous": 14,
+      "conflict": 17,
+      "consistent": 19,
+      "missing": 6
+    },
+    "unlinked": 37,
+    "issue_reasons": {
+      "missing_or_ambiguous_org": 2,
+      "image_only_or_empty_page": 1
+    },
+    "errors": [
+      {
+        "anchor": "irat_32505.xlsx/Adatok:14",
+        "expected": "missing",
+        "actual": "conflict"
+      },
+      {
+        "anchor": "irat_32505.xlsx/Adatok:43",
+        "expected": "consistent",
+        "actual": "conflict"
+      },
+      {
+        "anchor": "irat_32505.xlsx/Adatok:51",
+        "expected": "consistent",
+        "actual": "conflict"
+      }
+    ],
+    "seconds": 2.201
+  },
+  "2909": {
+    "files": 4,
+    "expected_records": 224,
+    "extracted": 224,
+    "unexpected_records": 0,
+    "correct_fields": 1564,
+    "total_fields": 1568,
+    "cases_correct": 52,
+    "cases_total": 56,
+    "links": 131,
+    "wrong_links": 0,
+    "eligible_links": 119,
+    "eligible_links_found": 119,
+    "wrong_consistent": 0,
+    "statuses": {
+      "ambiguous": 14,
+      "consistent": 17,
+      "conflict": 18,
+      "missing": 7
+    },
+    "unlinked": 37,
+    "issue_reasons": {
+      "image_only_or_empty_page": 1,
+      "missing_or_ambiguous_org": 2
+    },
+    "errors": [
+      {
+        "anchor": "irat_20385.xlsx/Adatok:15",
+        "expected": "consistent",
+        "actual": "conflict"
+      },
+      {
+        "anchor": "irat_20385.xlsx/Adatok:19",
+        "expected": "consistent",
+        "actual": "conflict"
+      },
+      {
+        "anchor": "irat_20385.xlsx/Adatok:48",
+        "expected": "consistent",
+        "actual": "conflict"
+      },
+      {
+        "anchor": "irat_20385.xlsx/Adatok:52",
+        "expected": "consistent",
+        "actual": "conflict"
+      }
+    ],
+    "seconds": 0.279
+  },
+  "4817": {
+    "files": 4,
+    "expected_records": 224,
+    "extracted": 224,
+    "unexpected_records": 0,
+    "correct_fields": 1564,
+    "total_fields": 1568,
+    "cases_correct": 53,
+    "cases_total": 56,
+    "links": 131,
+    "wrong_links": 0,
+    "eligible_links": 119,
+    "eligible_links_found": 119,
+    "wrong_consistent": 0,
+    "statuses": {
+      "ambiguous": 14,
+      "conflict": 17,
+      "consistent": 19,
+      "missing": 6
+    },
+    "unlinked": 37,
+    "issue_reasons": {
+      "image_only_or_empty_page": 1,
+      "missing_or_ambiguous_org": 2
+    },
+    "errors": [
+      {
+        "anchor": "irat_43744.pdf/page:2",
+        "expected": "consistent",
+        "actual": "conflict"
+      },
+      {
+        "anchor": "irat_43744.pdf/page:16",
+        "expected": "missing",
+        "actual": "conflict"
+      },
+      {
+        "anchor": "irat_43744.pdf/page:53",
+        "expected": "consistent",
+        "actual": "conflict"
+      }
+    ],
+    "seconds": 0.274
+  }
+}

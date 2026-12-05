@@ -1,0 +1,7 @@
+﻿metric	value	org	period	unit
+energy_cost	109413	tourism	2026-11	HUF
+waste_cases	54	tourism	2026-11	count
+operating_budget	903791	tourism	2026-11	HUF
+operating_cost	902791	tourism	2026-11	HUF
+security_required	4274	tourism	2026-11	minute
+security_verified	4174	tourism	2026-11	minute

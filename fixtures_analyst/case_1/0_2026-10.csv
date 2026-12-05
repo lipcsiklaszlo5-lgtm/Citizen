@@ -1,0 +1,3 @@
+org	metric	value	period	unit
+public_safety	energy_cost	69906	2026-10	HUF
+public_safety	waste_cases	35	2026-10	count

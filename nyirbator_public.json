@@ -1,0 +1,592 @@
+{
+  "city": "Nyírbátor",
+  "version": "0.15",
+  "research_date": "2026-12-05",
+  "sources": {
+    "org": "https://nyirbator.hu/a-szervezeti-struktura",
+    "institutions": "https://nyirbator.hu/koltsegvetesi-szervek",
+    "assets": "https://nyirbator.hu/nyirbatori-vagyonkezelo-es-szolgaltato-intezmeny",
+    "tourism": "https://nyirbator.hu/nyirbatori-sport-es-turisztikai-nonprofit-kft-",
+    "reports": "https://nyirbator.hu/20260325",
+    "report": "https://nyirbator.hu/app/webroot/images/uploads/files/4_%20napirend%202025_%20%C3%A9vi%20besz%C3%A1mol%C3%B3%20Vagyonkezel%C5%91%20Int%C3%A9zm%C3%A9ny.pdf",
+    "budget": "https://nyirbator.hu/2026-evi-rendeletek-",
+    "intake": "https://nyirbator.hu/online-lakossagi-bejelentes",
+    "services": "https://nyirbator.hu/kozszolgaltatasok",
+    "szmsz_draft": "https://nyirbator.hu/app/webroot/images/uploads/files/11_%20napirend%20el%C5%91terjeszt%C3%A9s%202025_%20%C3%A9vi%20PH%20SZMSZ%20m%C3%B3dos%C3%ADt%C3%A1s.pdf",
+    "budget_amendment": "https://nyirbator.hu/app/webroot/images/uploads/files/25%202026%20%28XI_05_%29%20Ny%C3%ADrb%C3%A1tor%20V%C3%A1ros%20%C3%96nkorm%C3%A1nyzata%202026_%20%C3%A9vi%20k%C3%B6lts%C3%A9gvet%C3%A9s%C3%A9r%C5%91l%20%C3%A9s%20a%20k%C3%B6lts%C3%A9gvet%C3%A9s%20v%C3%A9grehajt%C3%A1sa%20szab%C3%A1lyair%C3%B3l%20sz%C3%B3l%C3%B3%208%202026_%20%28III_04_%29%20%C3%B6nkorm%C3%A1nyzati%20rendelet%20m%C3%B3dos%C3%ADt%C3%A1s%C3%A1r%C3%B3l.pdf"
+  },
+  "organizations": [
+    {
+      "id": "city",
+      "name": "Nyírbátor Város Önkormányzata",
+      "kind": "municipality",
+      "source": "institutions",
+      "parent": null
+    },
+    {
+      "id": "office",
+      "name": "Nyírbátori Polgármesteri Hivatal",
+      "kind": "budgetary_body",
+      "source": "institutions",
+      "parent": "city"
+    },
+    {
+      "id": "authority",
+      "name": "Hatósági Iroda",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "office"
+    },
+    {
+      "id": "social_admin",
+      "name": "Szociális Csoport",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "authority"
+    },
+    {
+      "id": "municipal_office",
+      "name": "Önkormányzati Iroda",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "office"
+    },
+    {
+      "id": "cabinet",
+      "name": "Kabinet",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "municipal_office"
+    },
+    {
+      "id": "tax",
+      "name": "Adó csoport",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "municipal_office"
+    },
+    {
+      "id": "finance",
+      "name": "Költségvetési csoport",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "municipal_office"
+    },
+    {
+      "id": "city_management",
+      "name": "Városgazdálkodási Osztály",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "office"
+    },
+    {
+      "id": "development",
+      "name": "Városfejlesztési csoport",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "city_management"
+    },
+    {
+      "id": "asset_admin",
+      "name": "Városüzemeltetési és vagyongazdálkodási csoport",
+      "kind": "office_unit",
+      "source": "org",
+      "parent": "city_management"
+    },
+    {
+      "id": "social",
+      "name": "Nyírbátor Város Szociális Szolgálata",
+      "kind": "budgetary_body",
+      "source": "institutions",
+      "parent": "city"
+    },
+    {
+      "id": "culture",
+      "name": "Nyírbátori Művelődési Központ és Könyvtár",
+      "kind": "budgetary_body",
+      "source": "institutions",
+      "parent": "city"
+    },
+    {
+      "id": "kindergarten",
+      "name": "Nyírbátori Kerekerdő Óvoda",
+      "kind": "budgetary_body",
+      "source": "institutions",
+      "parent": "city"
+    },
+    {
+      "id": "maintenance",
+      "name": "Nyírbátori Vagyonkezelő és Szolgáltató Intézmény",
+      "kind": "budgetary_body",
+      "source": "institutions",
+      "parent": "city"
+    },
+    {
+      "id": "vfm",
+      "name": "Nyírbátori Városfejlesztő és Működtető Kft.",
+      "kind": "company",
+      "source": "institutions",
+      "parent": null
+    },
+    {
+      "id": "tourism",
+      "name": "Nyírbátori Sport- és Turisztikai Nonprofit Kft.",
+      "kind": "company",
+      "source": "institutions",
+      "parent": null
+    }
+  ],
+  "facilities": [
+    {
+      "id": "incubator",
+      "name": "Nyírbátori Inkubátorház és Szolgáltató Központ",
+      "address": "4300 Nyírbátor, Ipari Park utca 8.",
+      "operator": "maintenance",
+      "source": "assets"
+    },
+    {
+      "id": "community",
+      "name": "Multifunkciós Közösségi tér",
+      "address": "4300 Nyírbátor, Édesanyák útja 7.",
+      "operator": "maintenance",
+      "source": "assets"
+    },
+    {
+      "id": "market",
+      "name": "Városi Piac",
+      "address": "4300 Nyírbátor, Váci utca 11.",
+      "operator": "maintenance",
+      "source": "assets"
+    },
+    {
+      "id": "sports",
+      "name": "Városi Sporttelep",
+      "address": "4300 Nyírbátor, Sport utca 4–6.",
+      "operator": "maintenance",
+      "source": "assets"
+    },
+    {
+      "id": "depot",
+      "name": "Városüzemeltetési telep",
+      "address": "4300 Nyírbátor, József Attila utca 25.",
+      "operator": "maintenance",
+      "source": "assets"
+    },
+    {
+      "id": "bath",
+      "name": "Sárkány Wellness és Gyógyfürdő",
+      "address": null,
+      "operator": "tourism",
+      "source": "tourism"
+    },
+    {
+      "id": "camp",
+      "name": "Sárkány Apartman és Kemping",
+      "address": null,
+      "operator": "tourism",
+      "source": "tourism"
+    },
+    {
+      "id": "visitor",
+      "name": "Látogatói Központ",
+      "address": null,
+      "operator": "tourism",
+      "source": "tourism"
+    },
+    {
+      "id": "local_shop",
+      "name": "Helyi Termékek Boltja",
+      "address": null,
+      "operator": "tourism",
+      "source": "tourism"
+    },
+    {
+      "id": "office_site",
+      "name": "Polgármesteri Hivatal",
+      "address": "4300 Nyírbátor, Szabadság tér 7.",
+      "operator": "office",
+      "source": "institutions"
+    },
+    {
+      "id": "social_site",
+      "name": "Szociális Szolgálat székhely",
+      "address": "4300 Nyírbátor, Vár utca 1.",
+      "operator": "social",
+      "source": "institutions"
+    },
+    {
+      "id": "culture_site",
+      "name": "Művelődési Központ és Könyvtár",
+      "address": "4300 Nyírbátor, Szabadság tér 24.",
+      "operator": "culture",
+      "source": "institutions"
+    },
+    {
+      "id": "kindergarten_site",
+      "name": "Kerekerdő Óvoda székhely",
+      "address": "4300 Nyírbátor, Iskola utca 5.",
+      "operator": "kindergarten",
+      "source": "institutions"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "arrears_2024_housing",
+      "value": 5512092,
+      "unit": "HUF",
+      "period": "2024-12-31",
+      "source": "report",
+      "page": 40,
+      "approximate": false
+    },
+    {
+      "id": "arrears_2024_incubator",
+      "value": 2934501,
+      "unit": "HUF",
+      "period": "2024-12-31",
+      "source": "report",
+      "page": 40,
+      "approximate": false
+    },
+    {
+      "id": "arrears_2024_nonresidential",
+      "value": 31689,
+      "unit": "HUF",
+      "period": "2024-12-31",
+      "source": "report",
+      "page": 40,
+      "approximate": false
+    },
+    {
+      "id": "arrears_2024_total",
+      "value": 8478282,
+      "unit": "HUF",
+      "period": "2024-12-31",
+      "source": "report",
+      "page": 40,
+      "approximate": false
+    },
+    {
+      "id": "arrears_2025_housing",
+      "value": 9283712,
+      "unit": "HUF",
+      "period": "2025-12-31",
+      "source": "report",
+      "page": 41,
+      "approximate": false
+    },
+    {
+      "id": "arrears_2025_incubator",
+      "value": 5718733,
+      "unit": "HUF",
+      "period": "2025-12-31",
+      "source": "report",
+      "page": 41,
+      "approximate": false
+    },
+    {
+      "id": "arrears_2025_nonresidential",
+      "value": 1203850,
+      "unit": "HUF",
+      "period": "2025-12-31",
+      "source": "report",
+      "page": 41,
+      "approximate": false
+    },
+    {
+      "id": "arrears_2025_total",
+      "value": 16206295,
+      "unit": "HUF",
+      "period": "2025-12-31",
+      "source": "report",
+      "page": 41,
+      "approximate": false
+    },
+    {
+      "id": "waste_removal",
+      "value": 7000000,
+      "unit": "HUF",
+      "period": "2025",
+      "source": "report",
+      "page": 38,
+      "approximate": true
+    },
+    {
+      "id": "payment_notices",
+      "value": 250,
+      "unit": "count",
+      "period": "2025",
+      "source": "report",
+      "page": 40,
+      "approximate": true
+    },
+    {
+      "id": "electrical_safety",
+      "value": 5,
+      "unit": "count",
+      "period": "2025",
+      "source": "report",
+      "page": 40,
+      "approximate": false
+    },
+    {
+      "id": "touch_protection",
+      "value": 1,
+      "unit": "count",
+      "period": "2025",
+      "source": "report",
+      "page": 40,
+      "approximate": false
+    },
+    {
+      "id": "lightning_protection",
+      "value": 3,
+      "unit": "count",
+      "period": "2025",
+      "source": "report",
+      "page": 40,
+      "approximate": false
+    },
+    {
+      "id": "budget_revenue",
+      "value": 8986657539,
+      "unit": "HUF",
+      "period": "2026-11-05 amendment",
+      "source": "budget_amendment",
+      "page": 1,
+      "approximate": false
+    },
+    {
+      "id": "budget_expense",
+      "value": 11013133513,
+      "unit": "HUF",
+      "period": "2026-11-05 amendment",
+      "source": "budget_amendment",
+      "page": 1,
+      "approximate": false
+    },
+    {
+      "id": "financing_revenue",
+      "value": 2536014284,
+      "unit": "HUF",
+      "period": "2026-11-05 amendment",
+      "source": "budget_amendment",
+      "page": 1,
+      "approximate": false
+    },
+    {
+      "id": "financing_expense",
+      "value": 509538310,
+      "unit": "HUF",
+      "period": "2026-11-05 amendment",
+      "source": "budget_amendment",
+      "page": 1,
+      "approximate": false
+    },
+    {
+      "id": "total_revenue",
+      "value": 11522671823,
+      "unit": "HUF",
+      "period": "2026-11-05 amendment",
+      "source": "budget_amendment",
+      "page": 1,
+      "approximate": false
+    },
+    {
+      "id": "total_expense",
+      "value": 11522671823,
+      "unit": "HUF",
+      "period": "2026-11-05 amendment",
+      "source": "budget_amendment",
+      "page": 1,
+      "approximate": false
+    }
+  ],
+  "processes": [
+    {
+      "id": "weekly_meters",
+      "name": "Heti közüzemi leolvasás",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 39,
+      "activation": "review_only",
+      "missing": [
+        "meter_inventory",
+        "historical_readings",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "utility_invoices",
+      "name": "Közüzemi számlaegyeztetés",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 39,
+      "activation": "review_only",
+      "missing": [
+        "invoices",
+        "readings",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "obligations",
+      "name": "Szerződés- és felülvizsgálati határidők",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 40,
+      "activation": "review_only",
+      "missing": [
+        "contracts",
+        "certificates",
+        "approved_due_dates"
+      ]
+    },
+    {
+      "id": "arrears",
+      "name": "Bérleti befizetések egyeztetése",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 40,
+      "activation": "review_only",
+      "missing": [
+        "ledger_export",
+        "payment_export",
+        "access_policy"
+      ]
+    },
+    {
+      "id": "waste",
+      "name": "Illegális hulladék felszámolása",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 38,
+      "activation": "review_only",
+      "missing": [
+        "case_log",
+        "job_costs",
+        "jurisdiction"
+      ]
+    },
+    {
+      "id": "shared_maintenance",
+      "name": "Intézményközi karbantartás és szállítás",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 33,
+      "activation": "review_only",
+      "missing": [
+        "staff_skills",
+        "availability",
+        "sharing_approval"
+      ]
+    },
+    {
+      "id": "public_intake",
+      "name": "Lakossági bejelentés",
+      "owner": "maintenance",
+      "source": "intake",
+      "page": null,
+      "activation": "review_only",
+      "missing": [
+        "approved_import",
+        "routing_policy"
+      ]
+    },
+    {
+      "id": "tourism_operations",
+      "name": "Fürdő és kemping üzemeltetése",
+      "owner": "tourism",
+      "source": "tourism",
+      "page": null,
+      "activation": "review_only",
+      "missing": [
+        "work_orders",
+        "security_contract",
+        "approved_data_access"
+      ]
+    },
+    {
+      "id": "fleet",
+      "name": "Üzemanyagelszámolás",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 39,
+      "activation": "review_only",
+      "missing": [
+        "vehicle_register",
+        "fuel_records"
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Téli síkosságmentesítés",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 28,
+      "activation": "review_only",
+      "missing": [
+        "current_contract",
+        "shift_roster",
+        "approved_road_priority"
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Zöldfelület-kezelés",
+      "owner": "maintenance",
+      "source": "report",
+      "page": 33,
+      "activation": "review_only",
+      "missing": [
+        "service_zones",
+        "contract",
+        "asset_availability"
+      ]
+    },
+    {
+      "id": "finance_link",
+      "name": "Vagyonkezelő gazdasági feladatainak hivatali ellátása",
+      "owner": "office",
+      "source": "assets",
+      "page": null,
+      "activation": "review_only",
+      "missing": [
+        "approved_finance_workflow",
+        "access_policy"
+      ]
+    },
+    {
+      "id": "dispatch_coordination",
+      "name": "Diszpécser és közbiztonsági koordináció (SZMSZ-tervezet)",
+      "owner": "office",
+      "source": "szmsz_draft",
+      "page": 15,
+      "activation": "review_only",
+      "missing": [
+        "current_adopted_szmsz",
+        "approved_dispatch_policy",
+        "data_minimization"
+      ]
+    },
+    {
+      "id": "office_services",
+      "name": "Hivatali ellátás és portaszolgálat (SZMSZ-tervezet)",
+      "owner": "office",
+      "source": "szmsz_draft",
+      "page": 15,
+      "activation": "review_only",
+      "missing": [
+        "current_adopted_szmsz",
+        "approved_security_policy"
+      ]
+    }
+  ],
+  "notes": [
+    "A közzétett lista nem teljes vagyonkataszter.",
+    "Az SZMSZ előterjesztés tervezet, nem igazolt hatályos jogkör. A két kapcsolódó folyamat csak felülvizsgálati jelölt.",
+    "A sporttelep telephelyi felsorolása nem jelenti valamennyi sporttevékenység irányítását.",
+    "A 2026. novemberi rendelet előirányzat, nem szabad pénz vagy teljesítés.",
+    "A források eltérő időpontúak; a jogi és operatív jogosultság nem következik a nyilvános szervezeti ábrából."
+  ]
+}

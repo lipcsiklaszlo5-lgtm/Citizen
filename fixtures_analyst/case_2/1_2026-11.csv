@@ -1,0 +1,7 @@
+﻿org;value;metric;period;unit
+tourism;108670;energy_cost;2026-11;HUF
+tourism;43;waste_cases;2026-11;count
+tourism;751685;operating_budget;2026-11;HUF
+tourism;750685;operating_cost;2026-11;HUF
+tourism;3985;security_required;2026-11;minute
+tourism;3985;security_verified;2026-11;minute

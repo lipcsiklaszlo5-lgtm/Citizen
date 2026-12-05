@@ -1,0 +1,5654 @@
+{
+  "records": [
+    {
+      "org": "turizmus",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-06-19",
+      "amount": 169600,
+      "source": "irat_13982.docx/paragraph:2",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-02-02",
+      "amount": 84100,
+      "source": "irat_13982.docx/paragraph:3",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-04-22",
+      "amount": 240000,
+      "source": "irat_13982.docx/paragraph:4",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-02-28",
+      "amount": 143100,
+      "source": "irat_13982.docx/paragraph:5",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-07-06",
+      "amount": 266100,
+      "source": "irat_13982.docx/paragraph:6",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "festes",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-07-07",
+      "amount": 288800,
+      "source": "irat_13982.docx/paragraph:7",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-06-14",
+      "amount": 231000,
+      "source": "irat_13982.docx/paragraph:8",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "zár",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-06-25",
+      "amount": 134000,
+      "source": "irat_13982.docx/paragraph:9",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-03-06",
+      "amount": 258600,
+      "source": "irat_13982.docx/paragraph:10",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-05-07",
+      "amount": 317600,
+      "source": "irat_13982.docx/paragraph:11",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-06-07",
+      "amount": 134600,
+      "source": "irat_13982.docx/paragraph:12",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-08-03",
+      "amount": 51000,
+      "source": "irat_13982.docx/paragraph:13",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-01-20",
+      "amount": 123800,
+      "source": "irat_13982.docx/paragraph:14",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-02-28",
+      "amount": 302700,
+      "source": "irat_13982.docx/paragraph:15",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-03-26",
+      "amount": 179700,
+      "source": "irat_13982.docx/paragraph:16",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-03-29",
+      "amount": 257300,
+      "source": "irat_13982.docx/paragraph:17",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-01-23",
+      "amount": 82300,
+      "source": "irat_13982.docx/paragraph:18",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-01-31",
+      "amount": 61900,
+      "source": "irat_13982.docx/paragraph:19",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-08-02",
+      "amount": 50000,
+      "source": "irat_13982.docx/paragraph:20",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-08-03",
+      "amount": 50000,
+      "source": "irat_13982.docx/paragraph:21",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-07-08",
+      "amount": 87300,
+      "source": "irat_13982.docx/paragraph:22",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-03-30",
+      "amount": 27400,
+      "source": "irat_13982.docx/paragraph:23",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "villany",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-08-04",
+      "amount": 51000,
+      "source": "irat_13982.docx/paragraph:24",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-06-03",
+      "amount": 384300,
+      "source": "irat_13982.docx/paragraph:25",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-01-02",
+      "amount": 145200,
+      "source": "irat_13982.docx/paragraph:26",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-02-07",
+      "amount": 75500,
+      "source": "irat_13982.docx/paragraph:27",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "viz",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-04-03",
+      "amount": 214800,
+      "source": "irat_13982.docx/paragraph:28",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-05-07",
+      "amount": 143600,
+      "source": "irat_13982.docx/paragraph:29",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "festes",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-02-11",
+      "amount": 254100,
+      "source": "irat_13982.docx/paragraph:30",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-04-28",
+      "amount": 285500,
+      "source": "irat_13982.docx/paragraph:31",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-02-18",
+      "amount": 305700,
+      "source": "irat_13982.docx/paragraph:32",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-04-29",
+      "amount": 163800,
+      "source": "irat_13982.docx/paragraph:33",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-04-17",
+      "amount": 108000,
+      "source": "irat_13982.docx/paragraph:34",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-05-17",
+      "amount": 346400,
+      "source": "irat_13982.docx/paragraph:35",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "villany",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-08-04",
+      "amount": 50000,
+      "source": "irat_13982.docx/paragraph:36",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-02-17",
+      "amount": 40400,
+      "source": "irat_13982.docx/paragraph:37",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-01-29",
+      "amount": 154600,
+      "source": "irat_13982.docx/paragraph:38",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-04-24",
+      "amount": 15000,
+      "source": "irat_13982.docx/paragraph:39",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-05-21",
+      "amount": 114000,
+      "source": "irat_13982.docx/paragraph:40",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "viz",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-05-15",
+      "amount": 10300,
+      "source": "irat_13982.docx/paragraph:41",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-04-14",
+      "amount": 207500,
+      "source": "irat_13982.docx/paragraph:42",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-06-25",
+      "amount": 177100,
+      "source": "irat_13982.docx/paragraph:43",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-03-04",
+      "amount": 151700,
+      "source": "irat_13982.docx/paragraph:44",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-08-02",
+      "amount": 51000,
+      "source": "irat_13982.docx/paragraph:45",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "viz",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-07-20",
+      "amount": 106900,
+      "source": "irat_13982.docx/paragraph:46",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-08-05",
+      "amount": 50000,
+      "source": "irat_13982.docx/paragraph:47",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-07-02",
+      "amount": 121900,
+      "source": "irat_13982.docx/paragraph:48",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-07-17",
+      "amount": 19700,
+      "source": "irat_13982.docx/paragraph:49",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-05-03",
+      "amount": 132000,
+      "source": "irat_13982.docx/paragraph:50",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-03-23",
+      "amount": 300200,
+      "source": "irat_13982.docx/paragraph:51",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "c",
+      "role": "order",
+      "date": "2026-05-18",
+      "amount": 38300,
+      "source": "irat_13982.docx/paragraph:52",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "order",
+      "date": "2026-08-05",
+      "amount": 51000,
+      "source": "irat_13982.docx/paragraph:53",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "a",
+      "role": "order",
+      "date": "2026-04-06",
+      "amount": 279500,
+      "source": "irat_13982.docx/paragraph:54",
+      "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-01",
+      "amount": 179700,
+      "source": "irat_21242.csv:2",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-08-09",
+      "amount": 50000,
+      "source": "irat_21242.csv:3",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-07-14",
+      "amount": 87300,
+      "source": "irat_21242.csv:4",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-04-25",
+      "amount": 349600,
+      "source": "irat_21242.csv:5",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "festes",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-02-17",
+      "amount": 253600,
+      "source": "irat_21242.csv:6",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-07",
+      "amount": 279500,
+      "source": "irat_21242.csv:7",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-05-18",
+      "amount": 346400,
+      "source": "irat_21242.csv:8",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-02-24",
+      "amount": 305700,
+      "source": "irat_21242.csv:9",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-02-08",
+      "amount": 84100,
+      "source": "irat_21242.csv:10",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-08-10",
+      "amount": 50000,
+      "source": "irat_21242.csv:11",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-03-24",
+      "amount": 300200,
+      "source": "irat_21242.csv:12",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-05-27",
+      "amount": 114000,
+      "source": "irat_21242.csv:13",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-01-26",
+      "amount": 123800,
+      "source": "irat_21242.csv:14",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-07-01",
+      "amount": 177100,
+      "source": "irat_21242.csv:15",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-05-13",
+      "amount": 317600,
+      "source": "irat_21242.csv:16",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-07-01",
+      "amount": 134000,
+      "source": "irat_21242.csv:17",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-23",
+      "amount": 240000,
+      "source": "irat_21242.csv:18",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "viz",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-05-16",
+      "amount": 10300,
+      "source": "irat_21242.csv:19",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-07-12",
+      "amount": 266100,
+      "source": "irat_21242.csv:20",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-04-23",
+      "amount": 108000,
+      "source": "irat_21242.csv:21",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-08-10",
+      "amount": 51000,
+      "source": "irat_21242.csv:22",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-01-30",
+      "amount": 154600,
+      "source": "irat_21242.csv:23",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-05-09",
+      "amount": 132000,
+      "source": "irat_21242.csv:24",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-06-09",
+      "amount": 383800,
+      "source": "irat_21242.csv:25",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-07-01",
+      "amount": 177100,
+      "source": "irat_21242.csv:26",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-07-22",
+      "amount": 138800,
+      "source": "irat_21242.csv:27",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-02-13",
+      "amount": 75500,
+      "source": "irat_21242.csv:28",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-06-20",
+      "amount": 231000,
+      "source": "irat_21242.csv:29",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-08-11",
+      "amount": 51000,
+      "source": "irat_21242.csv:30",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-08-08",
+      "amount": 50000,
+      "source": "irat_21242.csv:31",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-05-27",
+      "amount": 114000,
+      "source": "irat_21242.csv:32",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-07-23",
+      "amount": 19700,
+      "source": "irat_21242.csv:33",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-08-09",
+      "amount": 51000,
+      "source": "irat_21242.csv:34",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-20",
+      "amount": 207500,
+      "source": "irat_21242.csv:35",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "viz",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-07-26",
+      "amount": 106900,
+      "source": "irat_21242.csv:36",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-01-29",
+      "amount": 82300,
+      "source": "irat_21242.csv:37",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-30",
+      "amount": 15000,
+      "source": "irat_21242.csv:38",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-07-08",
+      "amount": 121900,
+      "source": "irat_21242.csv:39",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-06-13",
+      "amount": 134600,
+      "source": "irat_21242.csv:40",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-02-06",
+      "amount": 61900,
+      "source": "irat_21242.csv:41",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-03-10",
+      "amount": 152200,
+      "source": "irat_21242.csv:42",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-02-13",
+      "amount": 75500,
+      "source": "irat_21242.csv:43",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "viz",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-04",
+      "amount": 214800,
+      "source": "irat_21242.csv:44",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-06-25",
+      "amount": 169600,
+      "source": "irat_21242.csv:45",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-07-23",
+      "amount": 19700,
+      "source": "irat_21242.csv:46",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-01-08",
+      "amount": 145200,
+      "source": "irat_21242.csv:47",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-05-24",
+      "amount": 38300,
+      "source": "irat_21242.csv:48",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "festes",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-09-10",
+      "amount": 77000,
+      "source": "irat_21242.csv:49",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-02-23",
+      "amount": 40400,
+      "source": "irat_21242.csv:50",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-05-13",
+      "amount": 143600,
+      "source": "irat_21242.csv:51",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-08-08",
+      "amount": 51000,
+      "source": "irat_21242.csv:52",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "festes",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-07-19",
+      "amount": 351600,
+      "source": "irat_21242.csv:53",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-03-12",
+      "amount": 258600,
+      "source": "irat_21242.csv:54",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-30",
+      "amount": 15000,
+      "source": "irat_21242.csv:55",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-05",
+      "amount": 27400,
+      "source": "irat_21242.csv:56",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "invoice",
+      "date": "2026-04-01",
+      "amount": 179700,
+      "source": "irat_21242.csv:57",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-03-06",
+      "amount": 143100,
+      "source": "irat_21242.csv:58",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "festes",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-07-13",
+      "amount": 288800,
+      "source": "irat_21242.csv:59",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "invoice",
+      "date": "2026-08-11",
+      "amount": 50000,
+      "source": "irat_21242.csv:60",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "c",
+      "role": "invoice",
+      "date": "2026-05-04",
+      "amount": 286000,
+      "source": "irat_21242.csv:61",
+      "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-08-04",
+      "amount": 51000,
+      "source": "irat_32505.xlsx/Adatok:2",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-03-22",
+      "amount": 300200,
+      "source": "irat_32505.xlsx/Adatok:3",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-06-24",
+      "amount": 177100,
+      "source": "irat_32505.xlsx/Adatok:4",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-08-01",
+      "amount": 50000,
+      "source": "irat_32505.xlsx/Adatok:5",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-03-25",
+      "amount": 179700,
+      "source": "irat_32505.xlsx/Adatok:6",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "zár",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-06-24",
+      "amount": 134000,
+      "source": "irat_32505.xlsx/Adatok:7",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-04-05",
+      "amount": 279500,
+      "source": "irat_32505.xlsx/Adatok:8",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-07-05",
+      "amount": 266100,
+      "source": "irat_32505.xlsx/Adatok:9",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-04-23",
+      "amount": 15000,
+      "source": "irat_32505.xlsx/Adatok:10",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-08-01",
+      "amount": 51000,
+      "source": "irat_32505.xlsx/Adatok:11",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-08-04",
+      "amount": 50000,
+      "source": "irat_32505.xlsx/Adatok:12",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-01-28",
+      "amount": 154600,
+      "source": "irat_32505.xlsx/Adatok:13",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-04-18",
+      "amount": 349600,
+      "source": "irat_32505.xlsx/Adatok:14",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-06-02",
+      "amount": 383800,
+      "source": "irat_32505.xlsx/Adatok:15",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "viz",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-07-19",
+      "amount": 106900,
+      "source": "irat_32505.xlsx/Adatok:16",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-05-02",
+      "amount": 132000,
+      "source": "irat_32505.xlsx/Adatok:17",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-06-18",
+      "amount": 169600,
+      "source": "irat_32505.xlsx/Adatok:18",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-07-01",
+      "amount": 121900,
+      "source": "irat_32505.xlsx/Adatok:19",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-05-16",
+      "amount": 346400,
+      "source": "irat_32505.xlsx/Adatok:20",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-02-01",
+      "amount": 84100,
+      "source": "irat_32505.xlsx/Adatok:21",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-03-29",
+      "amount": 27400,
+      "source": "irat_32505.xlsx/Adatok:22",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-06-13",
+      "amount": 231000,
+      "source": "irat_32505.xlsx/Adatok:23",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-03-28",
+      "amount": 257300,
+      "source": "irat_32505.xlsx/Adatok:24",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-04-16",
+      "amount": 108000,
+      "source": "irat_32505.xlsx/Adatok:25",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-05-17",
+      "amount": 38300,
+      "source": "irat_32505.xlsx/Adatok:26",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "viz",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-05-14",
+      "amount": 10300,
+      "source": "irat_32505.xlsx/Adatok:27",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-03-05",
+      "amount": 258600,
+      "source": "irat_32505.xlsx/Adatok:28",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-03-03",
+      "amount": 151700,
+      "source": "irat_32505.xlsx/Adatok:29",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-04-27",
+      "amount": 285500,
+      "source": "irat_32505.xlsx/Adatok:30",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-01-01",
+      "amount": 145200,
+      "source": "irat_32505.xlsx/Adatok:31",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-04-13",
+      "amount": 207500,
+      "source": "irat_32505.xlsx/Adatok:32",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-07-16",
+      "amount": 19700,
+      "source": "irat_32505.xlsx/Adatok:33",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-02-06",
+      "amount": 75500,
+      "source": "irat_32505.xlsx/Adatok:34",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "festes",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-02-10",
+      "amount": 253600,
+      "source": "irat_32505.xlsx/Adatok:35",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-02-16",
+      "amount": 40400,
+      "source": "irat_32505.xlsx/Adatok:36",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-04-21",
+      "amount": 240000,
+      "source": "irat_32505.xlsx/Adatok:37",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-05-06",
+      "amount": 317600,
+      "source": "irat_32505.xlsx/Adatok:38",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "viz",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-04-02",
+      "amount": 214800,
+      "source": "irat_32505.xlsx/Adatok:39",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "villany",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-08-03",
+      "amount": 50000,
+      "source": "irat_32505.xlsx/Adatok:40",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "villany",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-08-03",
+      "amount": 51000,
+      "source": "irat_32505.xlsx/Adatok:41",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "festes",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-07-06",
+      "amount": 288800,
+      "source": "irat_32505.xlsx/Adatok:42",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-02-17",
+      "amount": 305700,
+      "source": "irat_32505.xlsx/Adatok:43",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-01-19",
+      "amount": 123800,
+      "source": "irat_32505.xlsx/Adatok:44",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-01-22",
+      "amount": 82300,
+      "source": "irat_32505.xlsx/Adatok:45",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-05-20",
+      "amount": 114000,
+      "source": "irat_32505.xlsx/Adatok:46",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-01-30",
+      "amount": 61900,
+      "source": "irat_32505.xlsx/Adatok:47",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "festes",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-07-12",
+      "amount": 351600,
+      "source": "irat_32505.xlsx/Adatok:48",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-07-15",
+      "amount": 138800,
+      "source": "irat_32505.xlsx/Adatok:49",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-02-27",
+      "amount": 143100,
+      "source": "irat_32505.xlsx/Adatok:50",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-05-06",
+      "amount": 143600,
+      "source": "irat_32505.xlsx/Adatok:51",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-07-07",
+      "amount": 87300,
+      "source": "irat_32505.xlsx/Adatok:52",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-02-27",
+      "amount": 302700,
+      "source": "irat_32505.xlsx/Adatok:53",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-08-02",
+      "amount": 50000,
+      "source": "irat_32505.xlsx/Adatok:54",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "c",
+      "role": "request",
+      "date": "2026-06-06",
+      "amount": 134600,
+      "source": "irat_32505.xlsx/Adatok:55",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "a",
+      "role": "request",
+      "date": "2026-04-28",
+      "amount": 163800,
+      "source": "irat_32505.xlsx/Adatok:56",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "request",
+      "date": "2026-08-02",
+      "amount": 51000,
+      "source": "irat_32505.xlsx/Adatok:57",
+      "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-04-02",
+      "amount": 27400,
+      "source": "irat_75510.pdf/page:1",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-03-26",
+      "amount": 300200,
+      "source": "irat_75510.pdf/page:2",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-03-07",
+      "amount": 151700,
+      "source": "irat_75510.pdf/page:3",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-02-20",
+      "amount": 40400,
+      "source": "irat_75510.pdf/page:4",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-05-02",
+      "amount": 163800,
+      "source": "irat_75510.pdf/page:5",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-05-06",
+      "amount": 132500,
+      "source": "irat_75510.pdf/page:6",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-07-19",
+      "amount": 138800,
+      "source": "irat_75510.pdf/page:7",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-04-22",
+      "amount": 349600,
+      "source": "irat_75510.pdf/page:8",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-07-09",
+      "amount": 266100,
+      "source": "irat_75510.pdf/page:9",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "festes",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-07-16",
+      "amount": 351600,
+      "source": "irat_75510.pdf/page:10",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "zár",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-06-28",
+      "amount": 134000,
+      "source": "irat_75510.pdf/page:11",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-06-22",
+      "amount": 170100,
+      "source": "irat_75510.pdf/page:12",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-05-24",
+      "amount": 114000,
+      "source": "irat_75510.pdf/page:13",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-06-17",
+      "amount": 231000,
+      "source": "irat_75510.pdf/page:14",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-03-29",
+      "amount": 179700,
+      "source": "irat_75510.pdf/page:15",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-05-10",
+      "amount": 143600,
+      "source": "irat_75510.pdf/page:16",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-04-25",
+      "amount": 240000,
+      "source": "irat_75510.pdf/page:17",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-05-20",
+      "amount": 346400,
+      "source": "irat_75510.pdf/page:18",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-04-27",
+      "amount": 15000,
+      "source": "irat_75510.pdf/page:19",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "viz",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-05-18",
+      "amount": 10300,
+      "source": "irat_75510.pdf/page:20",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-08-05",
+      "amount": 50000,
+      "source": "irat_75510.pdf/page:21",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-06-28",
+      "amount": 177100,
+      "source": "irat_75510.pdf/page:22",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-04-01",
+      "amount": 257300,
+      "source": "irat_75510.pdf/page:23",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-02-03",
+      "amount": 61900,
+      "source": "irat_75510.pdf/page:24",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-01-23",
+      "amount": 124300,
+      "source": "irat_75510.pdf/page:25",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "viz",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-04-06",
+      "amount": 214800,
+      "source": "irat_75510.pdf/page:26",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-08-05",
+      "amount": 51000,
+      "source": "irat_75510.pdf/page:27",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-03-03",
+      "amount": 143100,
+      "source": "irat_75510.pdf/page:28",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-08-08",
+      "amount": 51000,
+      "source": "irat_75510.pdf/page:29",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-04-17",
+      "amount": 207500,
+      "source": "irat_75510.pdf/page:30",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-08-06",
+      "amount": 51000,
+      "source": "irat_75510.pdf/page:31",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "villany",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-01-05",
+      "amount": 145200,
+      "source": "irat_75510.pdf/page:32",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "zár",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-02-05",
+      "amount": 84100,
+      "source": "irat_75510.pdf/page:33",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-08-06",
+      "amount": 50000,
+      "source": "irat_75510.pdf/page:34",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-06-06",
+      "amount": 383800,
+      "source": "irat_75510.pdf/page:35",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "kemping",
+      "work": "festes",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-02-14",
+      "amount": 253600,
+      "source": "irat_75510.pdf/page:36",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-02-01",
+      "amount": 154600,
+      "source": "irat_75510.pdf/page:37",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "viz",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-07-23",
+      "amount": 106900,
+      "source": "irat_75510.pdf/page:38",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "festes",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-07-10",
+      "amount": 288800,
+      "source": "irat_75510.pdf/page:39",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "viz",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-04-09",
+      "amount": 279500,
+      "source": "irat_75510.pdf/page:40",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "sport",
+      "work": "zár",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-07-20",
+      "amount": 19700,
+      "source": "irat_75510.pdf/page:41",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "raktar",
+      "work": "festes",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-02-21",
+      "amount": 305700,
+      "source": "irat_75510.pdf/page:42",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "villany",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-08-07",
+      "amount": 51000,
+      "source": "irat_75510.pdf/page:43",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "viz",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-04-20",
+      "amount": 108000,
+      "source": "irat_75510.pdf/page:44",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "sport",
+      "work": "villany",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-08-07",
+      "amount": 50000,
+      "source": "irat_75510.pdf/page:45",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-07-05",
+      "amount": 121900,
+      "source": "irat_75510.pdf/page:46",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-08-08",
+      "amount": 50000,
+      "source": "irat_75510.pdf/page:47",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "festes",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-01-26",
+      "amount": 82300,
+      "source": "irat_75510.pdf/page:48",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "festes",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-05-21",
+      "amount": 38300,
+      "source": "irat_75510.pdf/page:49",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "raktar",
+      "work": "villany",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-02-10",
+      "amount": 75500,
+      "source": "irat_75510.pdf/page:50",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-03-03",
+      "amount": 302700,
+      "source": "irat_75510.pdf/page:51",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "varos",
+      "site": "kemping",
+      "work": "zár",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-07-11",
+      "amount": 87300,
+      "source": "irat_75510.pdf/page:52",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "villany",
+      "vendor": "b",
+      "role": "completion",
+      "date": "2026-05-10",
+      "amount": 317600,
+      "source": "irat_75510.pdf/page:53",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "kultura",
+      "site": "piac",
+      "work": "villany",
+      "vendor": "a",
+      "role": "completion",
+      "date": "2026-03-09",
+      "amount": 258600,
+      "source": "irat_75510.pdf/page:54",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    },
+    {
+      "org": "turizmus",
+      "site": "furdo",
+      "work": "viz",
+      "vendor": "c",
+      "role": "completion",
+      "date": "2026-05-01",
+      "amount": 285500,
+      "source": "irat_75510.pdf/page:55",
+      "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+    }
+  ],
+  "issues": [
+    {
+      "source": "irat_13982.docx/paragraph:1",
+      "reason": "missing_or_ambiguous_org"
+    },
+    {
+      "source": "irat_13982.docx/paragraph:55",
+      "reason": "missing_or_ambiguous_org"
+    },
+    {
+      "source": "irat_75510.pdf/page:56",
+      "reason": "image_only_or_empty_page"
+    }
+  ],
+  "cases": [
+    {
+      "anchor": "irat_32505.xlsx/Adatok:2",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-08-04",
+          "amount": 51000,
+          "source": "irat_32505.xlsx/Adatok:2",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        }
+      ],
+      "missing": [
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_13982.docx/paragraph:47",
+        "irat_13982.docx/paragraph:53",
+        "irat_21242.csv:30",
+        "irat_21242.csv:60",
+        "irat_75510.pdf/page:29",
+        "irat_75510.pdf/page:47"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:3",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-03-22",
+          "amount": 300200,
+          "source": "irat_32505.xlsx/Adatok:3",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-03-23",
+          "amount": 300200,
+          "source": "irat_13982.docx/paragraph:51",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-03-24",
+          "amount": 300200,
+          "source": "irat_21242.csv:12",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-03-26",
+          "amount": 300200,
+          "source": "irat_75510.pdf/page:2",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:4",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-06-24",
+          "amount": 177100,
+          "source": "irat_32505.xlsx/Adatok:4",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-06-25",
+          "amount": 177100,
+          "source": "irat_13982.docx/paragraph:43",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-06-28",
+          "amount": 177100,
+          "source": "irat_75510.pdf/page:22",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_21242.csv:15",
+        "irat_21242.csv:26"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:5",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-08-01",
+          "amount": 50000,
+          "source": "irat_32505.xlsx/Adatok:5",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        }
+      ],
+      "missing": [
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_13982.docx/paragraph:20",
+        "irat_13982.docx/paragraph:45",
+        "irat_21242.csv:31",
+        "irat_21242.csv:52",
+        "irat_75510.pdf/page:21",
+        "irat_75510.pdf/page:27"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:6",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-03-25",
+          "amount": 179700,
+          "source": "irat_32505.xlsx/Adatok:6",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-03-26",
+          "amount": 179700,
+          "source": "irat_13982.docx/paragraph:16",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-03-29",
+          "amount": 179700,
+          "source": "irat_75510.pdf/page:15",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_21242.csv:2",
+        "irat_21242.csv:57"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:7",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "zár",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-06-24",
+          "amount": 134000,
+          "source": "irat_32505.xlsx/Adatok:7",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "zár",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-06-25",
+          "amount": 134000,
+          "source": "irat_13982.docx/paragraph:9",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "zár",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-07-01",
+          "amount": 134000,
+          "source": "irat_21242.csv:17",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "zár",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-06-28",
+          "amount": 134000,
+          "source": "irat_75510.pdf/page:11",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:8",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-04-05",
+          "amount": 279500,
+          "source": "irat_32505.xlsx/Adatok:8",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-04-06",
+          "amount": 279500,
+          "source": "irat_13982.docx/paragraph:54",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-04-07",
+          "amount": 279500,
+          "source": "irat_21242.csv:7",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-04-09",
+          "amount": 279500,
+          "source": "irat_75510.pdf/page:40",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:9",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-07-05",
+          "amount": 266100,
+          "source": "irat_32505.xlsx/Adatok:9",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-07-06",
+          "amount": 266100,
+          "source": "irat_13982.docx/paragraph:6",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-07-12",
+          "amount": 266100,
+          "source": "irat_21242.csv:20",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-07-09",
+          "amount": 266100,
+          "source": "irat_75510.pdf/page:9",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:10",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "zár",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-04-23",
+          "amount": 15000,
+          "source": "irat_32505.xlsx/Adatok:10",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "zár",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-04-24",
+          "amount": 15000,
+          "source": "irat_13982.docx/paragraph:39",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "zár",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-04-27",
+          "amount": 15000,
+          "source": "irat_75510.pdf/page:19",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_21242.csv:38",
+        "irat_21242.csv:55"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:11",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-08-01",
+          "amount": 51000,
+          "source": "irat_32505.xlsx/Adatok:11",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        }
+      ],
+      "missing": [
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_13982.docx/paragraph:20",
+        "irat_13982.docx/paragraph:45",
+        "irat_21242.csv:31",
+        "irat_21242.csv:52",
+        "irat_75510.pdf/page:21",
+        "irat_75510.pdf/page:27"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:12",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-08-04",
+          "amount": 50000,
+          "source": "irat_32505.xlsx/Adatok:12",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        }
+      ],
+      "missing": [
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_13982.docx/paragraph:47",
+        "irat_13982.docx/paragraph:53",
+        "irat_21242.csv:30",
+        "irat_21242.csv:60",
+        "irat_75510.pdf/page:29",
+        "irat_75510.pdf/page:47"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:13",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-01-28",
+          "amount": 154600,
+          "source": "irat_32505.xlsx/Adatok:13",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-01-29",
+          "amount": 154600,
+          "source": "irat_13982.docx/paragraph:38",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-01-30",
+          "amount": 154600,
+          "source": "irat_21242.csv:23",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-02-01",
+          "amount": 154600,
+          "source": "irat_75510.pdf/page:37",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:14",
+      "status": "missing",
+      "records": [
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-04-18",
+          "amount": 349600,
+          "source": "irat_32505.xlsx/Adatok:14",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-04-25",
+          "amount": 349600,
+          "source": "irat_21242.csv:5",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-04-22",
+          "amount": 349600,
+          "source": "irat_75510.pdf/page:8",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "order"
+      ],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:15",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-06-02",
+          "amount": 383800,
+          "source": "irat_32505.xlsx/Adatok:15",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-06-03",
+          "amount": 384300,
+          "source": "irat_13982.docx/paragraph:25",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-06-09",
+          "amount": 383800,
+          "source": "irat_21242.csv:25",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-06-06",
+          "amount": 383800,
+          "source": "irat_75510.pdf/page:35",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:16",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "viz",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-07-19",
+          "amount": 106900,
+          "source": "irat_32505.xlsx/Adatok:16",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "viz",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-07-20",
+          "amount": 106900,
+          "source": "irat_13982.docx/paragraph:46",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "viz",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-07-26",
+          "amount": 106900,
+          "source": "irat_21242.csv:36",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "viz",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-07-23",
+          "amount": 106900,
+          "source": "irat_75510.pdf/page:38",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:17",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-05-02",
+          "amount": 132000,
+          "source": "irat_32505.xlsx/Adatok:17",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "b",
+          "role": "order",
+          "date": "2026-05-03",
+          "amount": 132000,
+          "source": "irat_13982.docx/paragraph:50",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-05-09",
+          "amount": 132000,
+          "source": "irat_21242.csv:24",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-05-06",
+          "amount": 132500,
+          "source": "irat_75510.pdf/page:6",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:18",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-06-18",
+          "amount": 169600,
+          "source": "irat_32505.xlsx/Adatok:18",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-06-19",
+          "amount": 169600,
+          "source": "irat_13982.docx/paragraph:2",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-06-25",
+          "amount": 169600,
+          "source": "irat_21242.csv:45",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-06-22",
+          "amount": 170100,
+          "source": "irat_75510.pdf/page:12",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:19",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-07-01",
+          "amount": 121900,
+          "source": "irat_32505.xlsx/Adatok:19",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-07-02",
+          "amount": 121900,
+          "source": "irat_13982.docx/paragraph:48",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-07-08",
+          "amount": 121900,
+          "source": "irat_21242.csv:39",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-07-05",
+          "amount": 121900,
+          "source": "irat_75510.pdf/page:46",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:20",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-05-16",
+          "amount": 346400,
+          "source": "irat_32505.xlsx/Adatok:20",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-05-17",
+          "amount": 346400,
+          "source": "irat_13982.docx/paragraph:35",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-05-18",
+          "amount": 346400,
+          "source": "irat_21242.csv:8",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-05-20",
+          "amount": 346400,
+          "source": "irat_75510.pdf/page:18",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:21",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "zár",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-02-01",
+          "amount": 84100,
+          "source": "irat_32505.xlsx/Adatok:21",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "zár",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-02-02",
+          "amount": 84100,
+          "source": "irat_13982.docx/paragraph:3",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "zár",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-02-08",
+          "amount": 84100,
+          "source": "irat_21242.csv:10",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "zár",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-02-05",
+          "amount": 84100,
+          "source": "irat_75510.pdf/page:33",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:22",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-03-29",
+          "amount": 27400,
+          "source": "irat_32505.xlsx/Adatok:22",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-03-30",
+          "amount": 27400,
+          "source": "irat_13982.docx/paragraph:23",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-04-05",
+          "amount": 27400,
+          "source": "irat_21242.csv:56",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-04-02",
+          "amount": 27400,
+          "source": "irat_75510.pdf/page:1",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:23",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-06-13",
+          "amount": 231000,
+          "source": "irat_32505.xlsx/Adatok:23",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "b",
+          "role": "order",
+          "date": "2026-06-14",
+          "amount": 231000,
+          "source": "irat_13982.docx/paragraph:8",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-06-20",
+          "amount": 231000,
+          "source": "irat_21242.csv:29",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "viz",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-06-17",
+          "amount": 231000,
+          "source": "irat_75510.pdf/page:14",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:24",
+      "status": "missing",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-03-28",
+          "amount": 257300,
+          "source": "irat_32505.xlsx/Adatok:24",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-03-29",
+          "amount": 257300,
+          "source": "irat_13982.docx/paragraph:17",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-04-01",
+          "amount": 257300,
+          "source": "irat_75510.pdf/page:23",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:25",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-04-16",
+          "amount": 108000,
+          "source": "irat_32505.xlsx/Adatok:25",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "b",
+          "role": "order",
+          "date": "2026-04-17",
+          "amount": 108000,
+          "source": "irat_13982.docx/paragraph:34",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-04-23",
+          "amount": 108000,
+          "source": "irat_21242.csv:21",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-04-20",
+          "amount": 108000,
+          "source": "irat_75510.pdf/page:44",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:26",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-05-17",
+          "amount": 38300,
+          "source": "irat_32505.xlsx/Adatok:26",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-05-18",
+          "amount": 38300,
+          "source": "irat_13982.docx/paragraph:52",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-05-24",
+          "amount": 38300,
+          "source": "irat_21242.csv:48",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-05-21",
+          "amount": 38300,
+          "source": "irat_75510.pdf/page:49",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:27",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "viz",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-05-14",
+          "amount": 10300,
+          "source": "irat_32505.xlsx/Adatok:27",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "viz",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-05-15",
+          "amount": 10300,
+          "source": "irat_13982.docx/paragraph:41",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "viz",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-05-16",
+          "amount": 10300,
+          "source": "irat_21242.csv:19",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "viz",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-05-18",
+          "amount": 10300,
+          "source": "irat_75510.pdf/page:20",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:28",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-03-05",
+          "amount": 258600,
+          "source": "irat_32505.xlsx/Adatok:28",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-03-06",
+          "amount": 258600,
+          "source": "irat_13982.docx/paragraph:10",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-03-12",
+          "amount": 258600,
+          "source": "irat_21242.csv:54",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-03-09",
+          "amount": 258600,
+          "source": "irat_75510.pdf/page:54",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:29",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-03-03",
+          "amount": 151700,
+          "source": "irat_32505.xlsx/Adatok:29",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "b",
+          "role": "order",
+          "date": "2026-03-04",
+          "amount": 151700,
+          "source": "irat_13982.docx/paragraph:44",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-03-10",
+          "amount": 152200,
+          "source": "irat_21242.csv:42",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-03-07",
+          "amount": 151700,
+          "source": "irat_75510.pdf/page:3",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:30",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-04-27",
+          "amount": 285500,
+          "source": "irat_32505.xlsx/Adatok:30",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-04-28",
+          "amount": 285500,
+          "source": "irat_13982.docx/paragraph:31",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-05-04",
+          "amount": 286000,
+          "source": "irat_21242.csv:61",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-05-01",
+          "amount": 285500,
+          "source": "irat_75510.pdf/page:55",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:31",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-01-01",
+          "amount": 145200,
+          "source": "irat_32505.xlsx/Adatok:31",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "b",
+          "role": "order",
+          "date": "2026-01-02",
+          "amount": 145200,
+          "source": "irat_13982.docx/paragraph:26",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-01-08",
+          "amount": 145200,
+          "source": "irat_21242.csv:47",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-01-05",
+          "amount": 145200,
+          "source": "irat_75510.pdf/page:32",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:32",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-04-13",
+          "amount": 207500,
+          "source": "irat_32505.xlsx/Adatok:32",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-04-14",
+          "amount": 207500,
+          "source": "irat_13982.docx/paragraph:42",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-04-20",
+          "amount": 207500,
+          "source": "irat_21242.csv:35",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "villany",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-04-17",
+          "amount": 207500,
+          "source": "irat_75510.pdf/page:30",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:33",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-07-16",
+          "amount": 19700,
+          "source": "irat_32505.xlsx/Adatok:33",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-07-17",
+          "amount": 19700,
+          "source": "irat_13982.docx/paragraph:49",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-07-20",
+          "amount": 19700,
+          "source": "irat_75510.pdf/page:41",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_21242.csv:33",
+        "irat_21242.csv:46"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:34",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-02-06",
+          "amount": 75500,
+          "source": "irat_32505.xlsx/Adatok:34",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-02-07",
+          "amount": 75500,
+          "source": "irat_13982.docx/paragraph:27",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "raktar",
+          "work": "villany",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-02-10",
+          "amount": 75500,
+          "source": "irat_75510.pdf/page:50",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_21242.csv:28",
+        "irat_21242.csv:43"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:35",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "festes",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-02-10",
+          "amount": 253600,
+          "source": "irat_32505.xlsx/Adatok:35",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "festes",
+          "vendor": "b",
+          "role": "order",
+          "date": "2026-02-11",
+          "amount": 254100,
+          "source": "irat_13982.docx/paragraph:30",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "festes",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-02-17",
+          "amount": 253600,
+          "source": "irat_21242.csv:6",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "festes",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-02-14",
+          "amount": 253600,
+          "source": "irat_75510.pdf/page:36",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:36",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-02-16",
+          "amount": 40400,
+          "source": "irat_32505.xlsx/Adatok:36",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-02-17",
+          "amount": 40400,
+          "source": "irat_13982.docx/paragraph:37",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-02-23",
+          "amount": 40400,
+          "source": "irat_21242.csv:50",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-02-20",
+          "amount": 40400,
+          "source": "irat_75510.pdf/page:4",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:37",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-04-21",
+          "amount": 240000,
+          "source": "irat_32505.xlsx/Adatok:37",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-04-22",
+          "amount": 240000,
+          "source": "irat_13982.docx/paragraph:4",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-04-23",
+          "amount": 240000,
+          "source": "irat_21242.csv:18",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-04-25",
+          "amount": 240000,
+          "source": "irat_75510.pdf/page:17",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:38",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-05-06",
+          "amount": 317600,
+          "source": "irat_32505.xlsx/Adatok:38",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "b",
+          "role": "order",
+          "date": "2026-05-07",
+          "amount": 317600,
+          "source": "irat_13982.docx/paragraph:11",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-05-13",
+          "amount": 317600,
+          "source": "irat_21242.csv:16",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-05-10",
+          "amount": 317600,
+          "source": "irat_75510.pdf/page:53",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:39",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "viz",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-04-02",
+          "amount": 214800,
+          "source": "irat_32505.xlsx/Adatok:39",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "viz",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-04-03",
+          "amount": 214800,
+          "source": "irat_13982.docx/paragraph:28",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "viz",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-04-04",
+          "amount": 214800,
+          "source": "irat_21242.csv:44",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "piac",
+          "work": "viz",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-04-06",
+          "amount": 214800,
+          "source": "irat_75510.pdf/page:26",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:40",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "villany",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-08-03",
+          "amount": 50000,
+          "source": "irat_32505.xlsx/Adatok:40",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        }
+      ],
+      "missing": [
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_13982.docx/paragraph:24",
+        "irat_13982.docx/paragraph:36",
+        "irat_21242.csv:11",
+        "irat_21242.csv:22",
+        "irat_75510.pdf/page:43",
+        "irat_75510.pdf/page:45"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:41",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "varos",
+          "site": "sport",
+          "work": "villany",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-08-03",
+          "amount": 51000,
+          "source": "irat_32505.xlsx/Adatok:41",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        }
+      ],
+      "missing": [
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_13982.docx/paragraph:24",
+        "irat_13982.docx/paragraph:36",
+        "irat_21242.csv:11",
+        "irat_21242.csv:22",
+        "irat_75510.pdf/page:43",
+        "irat_75510.pdf/page:45"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:42",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "festes",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-07-06",
+          "amount": 288800,
+          "source": "irat_32505.xlsx/Adatok:42",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "festes",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-07-07",
+          "amount": 288800,
+          "source": "irat_13982.docx/paragraph:7",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "festes",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-07-13",
+          "amount": 288800,
+          "source": "irat_21242.csv:59",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "festes",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-07-10",
+          "amount": 288800,
+          "source": "irat_75510.pdf/page:39",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:43",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-02-17",
+          "amount": 305700,
+          "source": "irat_32505.xlsx/Adatok:43",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-02-18",
+          "amount": 305700,
+          "source": "irat_13982.docx/paragraph:32",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-02-24",
+          "amount": 305700,
+          "source": "irat_21242.csv:9",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "raktar",
+          "work": "festes",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-02-21",
+          "amount": 305700,
+          "source": "irat_75510.pdf/page:42",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:44",
+      "status": "conflict",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-01-19",
+          "amount": 123800,
+          "source": "irat_32505.xlsx/Adatok:44",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-01-20",
+          "amount": 123800,
+          "source": "irat_13982.docx/paragraph:14",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-01-26",
+          "amount": 123800,
+          "source": "irat_21242.csv:14",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-01-23",
+          "amount": 124300,
+          "source": "irat_75510.pdf/page:25",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:45",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-01-22",
+          "amount": 82300,
+          "source": "irat_32505.xlsx/Adatok:45",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-01-23",
+          "amount": 82300,
+          "source": "irat_13982.docx/paragraph:18",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "a",
+          "role": "invoice",
+          "date": "2026-01-29",
+          "amount": 82300,
+          "source": "irat_21242.csv:37",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-01-26",
+          "amount": 82300,
+          "source": "irat_75510.pdf/page:48",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:46",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "varos",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-05-20",
+          "amount": 114000,
+          "source": "irat_32505.xlsx/Adatok:46",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-05-21",
+          "amount": 114000,
+          "source": "irat_13982.docx/paragraph:40",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "furdo",
+          "work": "villany",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-05-24",
+          "amount": 114000,
+          "source": "irat_75510.pdf/page:13",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_21242.csv:13",
+        "irat_21242.csv:32"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:47",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-01-30",
+          "amount": 61900,
+          "source": "irat_32505.xlsx/Adatok:47",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-01-31",
+          "amount": 61900,
+          "source": "irat_13982.docx/paragraph:19",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-02-06",
+          "amount": 61900,
+          "source": "irat_21242.csv:41",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "festes",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-02-03",
+          "amount": 61900,
+          "source": "irat_75510.pdf/page:24",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:48",
+      "status": "missing",
+      "records": [
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "festes",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-07-12",
+          "amount": 351600,
+          "source": "irat_32505.xlsx/Adatok:48",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "festes",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-07-19",
+          "amount": 351600,
+          "source": "irat_21242.csv:53",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "festes",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-07-16",
+          "amount": 351600,
+          "source": "irat_75510.pdf/page:10",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "order"
+      ],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:49",
+      "status": "missing",
+      "records": [
+        {
+          "org": "varos",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-07-15",
+          "amount": 138800,
+          "source": "irat_32505.xlsx/Adatok:49",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-07-22",
+          "amount": 138800,
+          "source": "irat_21242.csv:27",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "furdo",
+          "work": "festes",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-07-19",
+          "amount": 138800,
+          "source": "irat_75510.pdf/page:7",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "order"
+      ],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:50",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-02-27",
+          "amount": 143100,
+          "source": "irat_32505.xlsx/Adatok:50",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "b",
+          "role": "order",
+          "date": "2026-02-28",
+          "amount": 143100,
+          "source": "irat_13982.docx/paragraph:5",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "b",
+          "role": "invoice",
+          "date": "2026-03-06",
+          "amount": 143100,
+          "source": "irat_21242.csv:58",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "kultura",
+          "site": "sport",
+          "work": "zár",
+          "vendor": "b",
+          "role": "completion",
+          "date": "2026-03-03",
+          "amount": 143100,
+          "source": "irat_75510.pdf/page:28",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:51",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-05-06",
+          "amount": 143600,
+          "source": "irat_32505.xlsx/Adatok:51",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-05-07",
+          "amount": 143600,
+          "source": "irat_13982.docx/paragraph:29",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-05-13",
+          "amount": 143600,
+          "source": "irat_21242.csv:51",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "viz",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-05-10",
+          "amount": 143600,
+          "source": "irat_75510.pdf/page:16",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:52",
+      "status": "consistent",
+      "records": [
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-07-07",
+          "amount": 87300,
+          "source": "irat_32505.xlsx/Adatok:52",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-07-08",
+          "amount": 87300,
+          "source": "irat_13982.docx/paragraph:22",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-07-14",
+          "amount": 87300,
+          "source": "irat_21242.csv:4",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        },
+        {
+          "org": "varos",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "c",
+          "role": "completion",
+          "date": "2026-07-11",
+          "amount": 87300,
+          "source": "irat_75510.pdf/page:52",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:53",
+      "status": "missing",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-02-27",
+          "amount": 302700,
+          "source": "irat_32505.xlsx/Adatok:53",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-02-28",
+          "amount": 302700,
+          "source": "irat_13982.docx/paragraph:15",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-03-03",
+          "amount": 302700,
+          "source": "irat_75510.pdf/page:51",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:54",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-08-02",
+          "amount": 50000,
+          "source": "irat_32505.xlsx/Adatok:54",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        }
+      ],
+      "missing": [
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_13982.docx/paragraph:13",
+        "irat_13982.docx/paragraph:21",
+        "irat_21242.csv:3",
+        "irat_21242.csv:34",
+        "irat_75510.pdf/page:31",
+        "irat_75510.pdf/page:34"
+      ]
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:55",
+      "status": "missing",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "c",
+          "role": "request",
+          "date": "2026-06-06",
+          "amount": 134600,
+          "source": "irat_32505.xlsx/Adatok:55",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "c",
+          "role": "order",
+          "date": "2026-06-07",
+          "amount": 134600,
+          "source": "irat_13982.docx/paragraph:12",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "piac",
+          "work": "villany",
+          "vendor": "c",
+          "role": "invoice",
+          "date": "2026-06-13",
+          "amount": 134600,
+          "source": "irat_21242.csv:40",
+          "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+        }
+      ],
+      "missing": [
+        "completion"
+      ],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:56",
+      "status": "missing",
+      "records": [
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "a",
+          "role": "request",
+          "date": "2026-04-28",
+          "amount": 163800,
+          "source": "irat_32505.xlsx/Adatok:56",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "a",
+          "role": "order",
+          "date": "2026-04-29",
+          "amount": 163800,
+          "source": "irat_13982.docx/paragraph:33",
+          "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+        },
+        {
+          "org": "turizmus",
+          "site": "kemping",
+          "work": "zár",
+          "vendor": "a",
+          "role": "completion",
+          "date": "2026-05-02",
+          "amount": 163800,
+          "source": "irat_75510.pdf/page:5",
+          "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+        }
+      ],
+      "missing": [
+        "invoice"
+      ],
+      "ambiguous_sources": []
+    },
+    {
+      "anchor": "irat_32505.xlsx/Adatok:57",
+      "status": "ambiguous",
+      "records": [
+        {
+          "org": "kultura",
+          "site": "furdo",
+          "work": "viz",
+          "vendor": "b",
+          "role": "request",
+          "date": "2026-08-02",
+          "amount": 51000,
+          "source": "irat_32505.xlsx/Adatok:57",
+          "sha256": "ebed832bffce41b628375d01ec49d453f0d7de6f62965784938137d20c8cd5a6"
+        }
+      ],
+      "missing": [
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "ambiguous_sources": [
+        "irat_13982.docx/paragraph:13",
+        "irat_13982.docx/paragraph:21",
+        "irat_21242.csv:3",
+        "irat_21242.csv:34",
+        "irat_75510.pdf/page:31",
+        "irat_75510.pdf/page:34"
+      ]
+    }
+  ],
+  "unlinked": [
+    {
+      "record": {
+        "org": "kultura",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "order",
+        "date": "2026-08-03",
+        "amount": 51000,
+        "source": "irat_13982.docx/paragraph:13",
+        "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "piac",
+        "work": "festes",
+        "vendor": "b",
+        "role": "order",
+        "date": "2026-08-02",
+        "amount": 50000,
+        "source": "irat_13982.docx/paragraph:20",
+        "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "kultura",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "order",
+        "date": "2026-08-03",
+        "amount": 50000,
+        "source": "irat_13982.docx/paragraph:21",
+        "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "sport",
+        "work": "villany",
+        "vendor": "c",
+        "role": "order",
+        "date": "2026-08-04",
+        "amount": 51000,
+        "source": "irat_13982.docx/paragraph:24",
+        "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "sport",
+        "work": "villany",
+        "vendor": "c",
+        "role": "order",
+        "date": "2026-08-04",
+        "amount": 50000,
+        "source": "irat_13982.docx/paragraph:36",
+        "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "piac",
+        "work": "festes",
+        "vendor": "b",
+        "role": "order",
+        "date": "2026-08-02",
+        "amount": 51000,
+        "source": "irat_13982.docx/paragraph:45",
+        "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "order",
+        "date": "2026-08-05",
+        "amount": 50000,
+        "source": "irat_13982.docx/paragraph:47",
+        "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "order",
+        "date": "2026-08-05",
+        "amount": 51000,
+        "source": "irat_13982.docx/paragraph:53",
+        "sha256": "ba1a286416e092fad9e46c423fe64fb1bd5cef07c946c98dc203ec2baa06444f"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "kultura",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "invoice",
+        "date": "2026-08-09",
+        "amount": 50000,
+        "source": "irat_21242.csv:3",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "sport",
+        "work": "villany",
+        "vendor": "c",
+        "role": "invoice",
+        "date": "2026-08-10",
+        "amount": 50000,
+        "source": "irat_21242.csv:11",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "sport",
+        "work": "villany",
+        "vendor": "c",
+        "role": "invoice",
+        "date": "2026-08-10",
+        "amount": 51000,
+        "source": "irat_21242.csv:22",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "invoice",
+        "date": "2026-08-11",
+        "amount": 51000,
+        "source": "irat_21242.csv:30",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "piac",
+        "work": "festes",
+        "vendor": "b",
+        "role": "invoice",
+        "date": "2026-08-08",
+        "amount": 50000,
+        "source": "irat_21242.csv:31",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "kultura",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "invoice",
+        "date": "2026-08-09",
+        "amount": 51000,
+        "source": "irat_21242.csv:34",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "sport",
+        "work": "festes",
+        "vendor": "c",
+        "role": "invoice",
+        "date": "2026-09-10",
+        "amount": 77000,
+        "source": "irat_21242.csv:49",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "no_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "piac",
+        "work": "festes",
+        "vendor": "b",
+        "role": "invoice",
+        "date": "2026-08-08",
+        "amount": 51000,
+        "source": "irat_21242.csv:52",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "invoice",
+        "date": "2026-08-11",
+        "amount": 50000,
+        "source": "irat_21242.csv:60",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "piac",
+        "work": "festes",
+        "vendor": "b",
+        "role": "completion",
+        "date": "2026-08-05",
+        "amount": 50000,
+        "source": "irat_75510.pdf/page:21",
+        "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "piac",
+        "work": "festes",
+        "vendor": "b",
+        "role": "completion",
+        "date": "2026-08-05",
+        "amount": 51000,
+        "source": "irat_75510.pdf/page:27",
+        "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "completion",
+        "date": "2026-08-08",
+        "amount": 51000,
+        "source": "irat_75510.pdf/page:29",
+        "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "kultura",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "completion",
+        "date": "2026-08-06",
+        "amount": 51000,
+        "source": "irat_75510.pdf/page:31",
+        "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "kultura",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "completion",
+        "date": "2026-08-06",
+        "amount": 50000,
+        "source": "irat_75510.pdf/page:34",
+        "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "sport",
+        "work": "villany",
+        "vendor": "c",
+        "role": "completion",
+        "date": "2026-08-07",
+        "amount": 51000,
+        "source": "irat_75510.pdf/page:43",
+        "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "sport",
+        "work": "villany",
+        "vendor": "c",
+        "role": "completion",
+        "date": "2026-08-07",
+        "amount": 50000,
+        "source": "irat_75510.pdf/page:45",
+        "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "furdo",
+        "work": "viz",
+        "vendor": "b",
+        "role": "completion",
+        "date": "2026-08-08",
+        "amount": 50000,
+        "source": "irat_75510.pdf/page:47",
+        "sha256": "b81d5793fab87e4d149da906ccd97d869f805d1a4c8142bb7736c573f8f2e707"
+      },
+      "reason": "ambiguous_anchor"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "kemping",
+        "work": "viz",
+        "vendor": "a",
+        "role": "invoice",
+        "date": "2026-04-01",
+        "amount": 179700,
+        "source": "irat_21242.csv:2",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "kemping",
+        "work": "viz",
+        "vendor": "a",
+        "role": "invoice",
+        "date": "2026-04-01",
+        "amount": 179700,
+        "source": "irat_21242.csv:57",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "furdo",
+        "work": "villany",
+        "vendor": "c",
+        "role": "invoice",
+        "date": "2026-05-27",
+        "amount": 114000,
+        "source": "irat_21242.csv:13",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "varos",
+        "site": "furdo",
+        "work": "villany",
+        "vendor": "c",
+        "role": "invoice",
+        "date": "2026-05-27",
+        "amount": 114000,
+        "source": "irat_21242.csv:32",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "raktar",
+        "work": "festes",
+        "vendor": "a",
+        "role": "invoice",
+        "date": "2026-07-01",
+        "amount": 177100,
+        "source": "irat_21242.csv:15",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "raktar",
+        "work": "festes",
+        "vendor": "a",
+        "role": "invoice",
+        "date": "2026-07-01",
+        "amount": 177100,
+        "source": "irat_21242.csv:26",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "raktar",
+        "work": "villany",
+        "vendor": "c",
+        "role": "invoice",
+        "date": "2026-02-13",
+        "amount": 75500,
+        "source": "irat_21242.csv:28",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "raktar",
+        "work": "villany",
+        "vendor": "c",
+        "role": "invoice",
+        "date": "2026-02-13",
+        "amount": 75500,
+        "source": "irat_21242.csv:43",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "kultura",
+        "site": "sport",
+        "work": "zár",
+        "vendor": "a",
+        "role": "invoice",
+        "date": "2026-07-23",
+        "amount": 19700,
+        "source": "irat_21242.csv:33",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "kultura",
+        "site": "sport",
+        "work": "zár",
+        "vendor": "a",
+        "role": "invoice",
+        "date": "2026-07-23",
+        "amount": 19700,
+        "source": "irat_21242.csv:46",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "raktar",
+        "work": "zár",
+        "vendor": "a",
+        "role": "invoice",
+        "date": "2026-04-30",
+        "amount": 15000,
+        "source": "irat_21242.csv:38",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    },
+    {
+      "record": {
+        "org": "turizmus",
+        "site": "raktar",
+        "work": "zár",
+        "vendor": "a",
+        "role": "invoice",
+        "date": "2026-04-30",
+        "amount": 15000,
+        "source": "irat_21242.csv:55",
+        "sha256": "cbfcb7b83b088727463846375ccdc86dc8bf958a345cfa4c5c77e2984ddfb9ca"
+      },
+      "reason": "multiple_same_role"
+    }
+  ],
+  "observed_sequences": [
+    {
+      "roles": [
+        "request",
+        "order",
+        "completion",
+        "invoice"
+      ],
+      "count": 21,
+      "requires_review": true
+    }
+  ],
+  "auto_approved": 0
+}

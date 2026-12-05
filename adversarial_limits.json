@@ -1,0 +1,15 @@
+{
+  "negated_completion_extracted_as": {
+    "org": "varos",
+    "site": "piac",
+    "work": "villany",
+    "vendor": "a",
+    "role": "completion",
+    "date": "2026-01-01",
+    "amount": 1000,
+    "source": "negative-example"
+  },
+  "negated_completion_issue": null,
+  "unidentifiable_orphan_attached": true,
+  "explanation": "Both cases are deliberately adversarial and outside generated fixture distribution. Candidate links are not verified truth."
+}

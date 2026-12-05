@@ -1,0 +1,45 @@
+{
+  "synthetic": true,
+  "imported_sites": 9,
+  "source_files": 2,
+  "initial_status": "needs_input",
+  "event_status": "complete",
+  "coverage": {
+    "complete_sites": 9,
+    "configured_sites": 9
+  },
+  "findings": {
+    "budget_gap": 6,
+    "guard_coverage_difference": 9,
+    "operational_review": 3,
+    "source_quality": 9
+  },
+  "open_jobs": 3,
+  "contract_snapshots": 1,
+  "scenarios": [
+    {
+      "cut_pct": 0,
+      "uniform_gap_huf": 10500,
+      "pooled_gap_huf": 9000
+    },
+    {
+      "cut_pct": 5,
+      "uniform_gap_huf": 15800,
+      "pooled_gap_huf": 15300
+    },
+    {
+      "cut_pct": 10,
+      "uniform_gap_huf": 21600,
+      "pooled_gap_huf": 21600
+    },
+    {
+      "cut_pct": 20,
+      "uniform_gap_huf": 34200,
+      "pooled_gap_huf": 34200
+    }
+  ],
+  "event_evidence_count": 9,
+  "action_authorized": false,
+  "timed_watch_created": true,
+  "ledger_verified": true
+}

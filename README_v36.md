@@ -1,0 +1,52 @@
+# Citizen V0.34 — Facility Intelligence
+
+Builds on V0.33 (archived in README_v33.md). CPU-only Python/SQLite sandbox. 765 tests passed (747 inherited + 18 new), 44.12 s. No new runtime dependencies. The seeded 18-case site benchmark passed, produced 15 event-triggered reports and 687 audit events in 0.300 s. HTTP submission plus event-watch report and stop passed in a real local server process. JS syntax check passed; no browser click test.
+
+## Run
+
+`python work_demo.py --open`
+
+In the tourism organization as coordinator, use `2026-11: hogyan lehetne gazdaságosabban működtetni a Sárkányfürdőt anélkül, hogy romlana a szolgáltatások színvonala?` Attach explicitly site-scoped CSV files for the current/previous period. No pre-seeded site financial data. The site registry is explicit trusted configuration; the demo opts into the earlier public reference, not production access. Supported command aliases: bath, camp, incubator and market. Follow-up `Az előző hónapot is` preserves the site. `Új eseménynél` (read-only event watch) observes site imports for that site and current/prior period. The local process must run. No automatic decision or payment.
+
+Site CSV schema: `org;site;period;metric;unit;value`. Units HUF for operating_cost, energy_cost, maintenance_cost, revenue, operating_budget; minute for security_required, security_verified; count for visits. Explicit nonnegative integer values. All attachments validated before atomic staging; conflicting values block a complete report. Partial reports identify missing evidence. Raw bytes, SHA-256, row references and audit links retained; historical projections exclude later-recorded imports. Site data never falls back to or enters organization totals. Signed budget gap = operating cost minus budget; operating balance = revenue minus operating cost (not accounting profit). Cost bridge is arithmetic only, not causal evidence. Site-tagged visible open jobs are contextual only. No site-level contract reconciliation, service-quality verification, allocation of shared costs, validated savings, correction lifecycle or generic OCR site schema yet. Conflicting site records cannot yet be superseded through the existing correction UI. Facility identity policy comes from trusted application config, not an automatically validated live operator registry. Actor selection is demo authentication. General language understanding not solved; no local model weights/server available. Existing language adapter unchanged; no real inference claimed. No production deployment or large-scale parallel validation.
+
+## Reproduction
+
+`python -m pytest -q` — tests_v34.txt
+`python benchmark_site_intelligence.py` — benchmark_site_output.json, demo_site_output.json
+`demo_site_http_output.json` — observed local HTTP demo.
+
+Prior README files contain previous versions' scope and limitations.
+
+# V0.35 – Unified City Intelligence / everyday reliability
+
+- `city_capacity.py`: read-only current city queue report, requiring director membership in all configured routing/resource organizations; no physical staff availability or financial savings claims. Distinguishes dependency, occupied or missing resources, stale sources, competing candidates and overdue work. Advisory next offers use existing priority policy; no mutation. Work command: `Mutasd a városi kapacitásokat`. Same command may be scheduled by timed Dot; cross-organization event trigger not implemented.
+- `site_intelligence.py`: site open jobs now resolved through authorized detail (inbox intentionally lacks site), excluding closed/withdrawn jobs; explicitly current queue, not historical reconstruction.
+- Work retry with same request ID, payload, and later clock preserves original result/task. Changed payload or backwards clock rejected. Browser retry ID retained in memory for same payload; browser reload not covered. Upload period no longer hardcoded; explicit single YYYY-MM prefill or user choice required; skipped files reported. Browser JS syntax verified, full interactive browser test not performed.
+- `DAILY_OPERATIONS_ACCEPTANCE_HU.md`: explicit everyday acceptance and gap matrix, proposed priorities, engine vs UI distinctions.
+- `test_city_capacity.py`: 19 new tests. Final full suite 784 passed in 48.14 s; one earlier isolated mixed-work test had an Excel artifact-tool RPC connection error, final full suite passed. No claim of eliminating underlying library instability.
+- `benchmark_daily_operations.py`: 30 synthetic shift cycles, 60 key transfers, 30 handovers, 60 notes, 30 duplicate route retries, 30 Work reports, 90 closed jobs, 43 overdue observations, 30/30 candidate sets matched existing priority offer implementation, 749 audit events, ledger verified. No LLM inference or measured real city cost savings. See JSON output.
+
+Limits: demo identity is not authentication; city scope is all-or-nothing for configured routing/resource organizations. No shift calendars, travel, physical presence, inventory, resource costs, or shared-cost allocation. No claims of optimality beyond existing priority policy. No real municipal data, legal compliance certification, browser interaction validation, or production pilot. Existing hash chain verifies event history, not every mutable materialized row or external physical event.
+
+# V0.36 – Operational Trust
+
+Local authenticated Work prototype. Existing `work_demo.py` remains an explicitly synthetic unauthenticated demo; it refuses databases containing the account table. Use a separate database for authenticated mode. No new runtime dependencies.
+
+## Start authenticated prototype
+
+Run in the extracted directory, using the existing project Python environment:
+
+```
+python work_secure.py create coordinator tourism c
+python work_secure.py create reviewer tourism r
+python work_secure.py serve --open
+```
+
+Passwords are entered interactively (12–256 characters), not passed on the command line. No default credentials. Local CLI administration only: `python work_secure.py disable coordinator` or `python work_secure.py reset coordinator`. To select a different database, use `python work_secure.py --db path.sqlite ...`. These commands use the synthetic Nyírbátor demo seed, not actual municipal data. Stop the server for normal local account administration; tests also verified live account/role revalidation. Database and backups need OS access restrictions. Account role is pinned to current kernel role; a changed role requires explicit reset/rebinding. Account identity is scoped to one org/actor. A reset enables the account again, invalidates previous sessions, and permits previously paused Work/Dot tasks to resume; it is not cancellation. Logout does not stop delegated tasks.
+
+- `local_auth.py`: per-account salt and stdlib scrypt (N=32768, r=8, p=1), bounded process-local sessions using random tokens stored as hashes; 30-minute inactivity and 8-hour absolute expiry. Background history/session polling does not extend idle expiry. Five failed login attempts in a rolling 60-second window throttle subsequent login attempts globally in this single local process; restart clears rate limiter and sessions. Account provisioning/reset/disable are appended to the existing hash chain without passwords. Login attempts are not yet durably audited. One account per org/actor; fixed demo roles only.
+- `work_demo.py`: optional authenticated mode derives identity server-side from session, rejects inconsistent request identity, enforces existing local host/token and Origin checks; HttpOnly SameSite=Strict cookie. Loopback HTTP only, not TLS; cookies are not port-isolated. Do not expose the server on a network or treat it as protection against a hostile local machine/process. No MFA, SSO, per-user rate limit, password recovery, encryption at rest, session persistence or production identity management. Authenticated mode intentionally blocks cross-city capacity reporting because demo actor IDs (`c`, `r`, `d`) are reused across institutions and do not prove a shared person's identity. Existing city engine remains in demo mode. Explicit institution membership mapping must precede enabling this capability for authenticated users.
+- `work.py`: optional principal guard applies to Work tasks, timed and event-driven watches, worker advances and owner check during plan approval. Disabled or role-mismatched accounts cannot continue; already completed actions are not reversed. Account enable/reset can resume old work; separate cancellation/transfer lifecycle remains open. Scope of this guard is Work, not all low-level direct Python APIs. CLI/filesystem administrators are trusted; hash chain is not a tamper-proof external anchor.
+- `work_ui.html`: login, session restore, logout, expiry and clearing of local rendered history and attachments, hidden demo identity selectors in authenticated mode. JS syntax validated, no full browser click test. Actual HTTP endpoints exercised with cookies and cross-org/role spoofing, correct independent approval, account role revocation. No secure browser storage of passwords/tokens by app. The existing demonstration identity remains in legacy demo only. All synthetic data and demo assumptions remain explicit.
+- `test_local_auth.py`: 18 new tests, 18 passed in 7.40s. Total collected 802. Initial combined run timed out (no assertion failure shown; exact cause not established). Separate disjoint collected-node groups ran to completion: first 472 passed in 25.06s, remaining 330 passed in 30.56s. Logs: `tests_v36_first.txt`, `tests_v36_remaining.txt`, `tests_auth_v36.txt`; original incomplete run retained as `tests_v36.txt`. Combined 802/802 in two runs, not a single uninterrupted regression. Prior 784 tests included. No model inference, real operational or production security certification.

@@ -1,0 +1,269 @@
+{
+  "stable": {
+    "runs": 10,
+    "review": 10,
+    "abstain": 0,
+    "holdout_episodes": 1200,
+    "baseline_fp": 494,
+    "candidate_fp": 1,
+    "baseline_tp": 360,
+    "candidate_tp": 360,
+    "candidate_fn": 0,
+    "mean_candidate_lead_seconds": 125.1,
+    "baseline_lead_seconds": 150,
+    "thresholds": [
+      175,
+      175,
+      175,
+      175,
+      175,
+      175,
+      175,
+      174,
+      175,
+      175
+    ]
+  },
+  "early": {
+    "runs": 10,
+    "review": 10,
+    "abstain": 0,
+    "holdout_episodes": 1200,
+    "baseline_fp": 0,
+    "candidate_fp": 10,
+    "baseline_tp": 337,
+    "candidate_tp": 337,
+    "candidate_fn": 0,
+    "mean_candidate_lead_seconds": 235.6,
+    "baseline_lead_seconds": 150,
+    "thresholds": [
+      65,
+      65,
+      65,
+      62,
+      65,
+      65,
+      65,
+      65,
+      62,
+      65
+    ]
+  },
+  "drift": {
+    "runs": 10,
+    "review": 0,
+    "abstain": 10,
+    "holdout_episodes": 1200,
+    "baseline_fp": 848,
+    "candidate_fp": 745,
+    "baseline_tp": 352,
+    "candidate_tp": 352,
+    "candidate_fn": 0,
+    "mean_candidate_lead_seconds": 125.1,
+    "baseline_lead_seconds": 150,
+    "thresholds": [
+      175,
+      175,
+      175,
+      175,
+      175,
+      175,
+      175,
+      174,
+      175,
+      175
+    ]
+  },
+  "example_seed42": {
+    "stable": {
+      "org": "ny",
+      "type": "work",
+      "state": "assigned",
+      "model_hash": "ca7554796f81debb397f779fafb02f86a1a730a26ad4225e77b392a544e5a516",
+      "anchor": [
+        724,
+        "04714c0326b61366a74a7c1461f5810c5452bf727f13f97ff526f3dea1abdff3"
+      ],
+      "cutoff": 120000,
+      "as_of": 240000,
+      "policy": {
+        "deadline": 300,
+        "baseline": 150,
+        "min_lead": 75,
+        "min_samples": 50,
+        "min_breaches": 5,
+        "false_cost": 1,
+        "lead_value": 1,
+        "max_false_rate": 0.25
+      },
+      "train_n": 120,
+      "holdout_n": 120,
+      "threshold": 175,
+      "status": "review",
+      "reason": null,
+      "train_baseline": {
+        "n": 120,
+        "tp": 38,
+        "fp": 40,
+        "fn": 0,
+        "tn": 42,
+        "lead_seconds": 150,
+        "loss": 21.0
+      },
+      "train_candidate": {
+        "n": 120,
+        "tp": 38,
+        "fp": 0,
+        "fn": 0,
+        "tn": 82,
+        "lead_seconds": 125,
+        "loss": -15.83333333
+      },
+      "holdout_baseline": {
+        "n": 120,
+        "tp": 29,
+        "fp": 49,
+        "fn": 0,
+        "tn": 42,
+        "lead_seconds": 150,
+        "loss": 34.5
+      },
+      "holdout_candidate": {
+        "n": 120,
+        "tp": 29,
+        "fp": 0,
+        "fn": 0,
+        "tn": 91,
+        "lead_seconds": 125,
+        "loss": -12.08333333
+      }
+    },
+    "early": {
+      "org": "ny",
+      "type": "work",
+      "state": "assigned",
+      "model_hash": "ca7554796f81debb397f779fafb02f86a1a730a26ad4225e77b392a544e5a516",
+      "anchor": [
+        724,
+        "1377113ace570288ce18a0fc0322ad80f0d3e9c45b85493c78465bb1223c1879"
+      ],
+      "cutoff": 120000,
+      "as_of": 240000,
+      "policy": {
+        "deadline": 300,
+        "baseline": 150,
+        "min_lead": 75,
+        "min_samples": 50,
+        "min_breaches": 5,
+        "false_cost": 1,
+        "lead_value": 1,
+        "max_false_rate": 0.25
+      },
+      "train_n": 120,
+      "holdout_n": 120,
+      "threshold": 65,
+      "status": "review",
+      "reason": null,
+      "train_baseline": {
+        "n": 120,
+        "tp": 39,
+        "fp": 0,
+        "fn": 0,
+        "tn": 81,
+        "lead_seconds": 150,
+        "loss": -19.5
+      },
+      "train_candidate": {
+        "n": 120,
+        "tp": 39,
+        "fp": 0,
+        "fn": 0,
+        "tn": 81,
+        "lead_seconds": 235,
+        "loss": -30.55
+      },
+      "holdout_baseline": {
+        "n": 120,
+        "tp": 38,
+        "fp": 0,
+        "fn": 0,
+        "tn": 82,
+        "lead_seconds": 150,
+        "loss": -19.0
+      },
+      "holdout_candidate": {
+        "n": 120,
+        "tp": 38,
+        "fp": 0,
+        "fn": 0,
+        "tn": 82,
+        "lead_seconds": 235,
+        "loss": -29.76666667
+      }
+    },
+    "drift": {
+      "org": "ny",
+      "type": "work",
+      "state": "assigned",
+      "model_hash": "ca7554796f81debb397f779fafb02f86a1a730a26ad4225e77b392a544e5a516",
+      "anchor": [
+        724,
+        "173901207f719def363b480a3c24d4775a2a017fa21892727f018ce85ec95eba"
+      ],
+      "cutoff": 120000,
+      "as_of": 240000,
+      "policy": {
+        "deadline": 300,
+        "baseline": 150,
+        "min_lead": 75,
+        "min_samples": 50,
+        "min_breaches": 5,
+        "false_cost": 1,
+        "lead_value": 1,
+        "max_false_rate": 0.25
+      },
+      "train_n": 120,
+      "holdout_n": 120,
+      "threshold": 175,
+      "status": "abstain",
+      "reason": "held-out false alarm rate exceeds reviewed limit",
+      "train_baseline": {
+        "n": 120,
+        "tp": 38,
+        "fp": 40,
+        "fn": 0,
+        "tn": 42,
+        "lead_seconds": 150,
+        "loss": 21.0
+      },
+      "train_candidate": {
+        "n": 120,
+        "tp": 38,
+        "fp": 0,
+        "fn": 0,
+        "tn": 82,
+        "lead_seconds": 125,
+        "loss": -15.83333333
+      },
+      "holdout_baseline": {
+        "n": 120,
+        "tp": 38,
+        "fp": 82,
+        "fn": 0,
+        "tn": 0,
+        "lead_seconds": 150,
+        "loss": 63.0
+      },
+      "holdout_candidate": {
+        "n": 120,
+        "tp": 38,
+        "fp": 73,
+        "fn": 0,
+        "tn": 9,
+        "lead_seconds": 125,
+        "loss": 57.16666667
+      }
+    }
+  },
+  "wall_seconds": 2.4881657910000285
+}

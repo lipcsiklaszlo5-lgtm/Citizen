@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "custody_cycles": 100,
+  "blocked_attempts": 200,
+  "handovers": 100,
+  "source_incidents": 200,
+  "closed_tasks": 300,
+  "receipts": 200,
+  "audit_events": 2429,
+  "chain_valid": true,
+  "remaining_jobs": 0,
+  "live_actions": 0,
+  "llm_calls": 0
+}

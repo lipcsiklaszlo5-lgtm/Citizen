@@ -1,0 +1,1516 @@
+{
+  "seed": 91234,
+  "trials_per_load": 5,
+  "scenarios": {
+    "normal": {
+      "trials": [
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 68,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 12,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 98,
+              "makespan": 598,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 21,
+              "dispatch_links": 21,
+              "manual": 23
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 21,
+              "manual": 23
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 28,
+              "completed": 68,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 12,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 92,
+              "makespan": 586,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 21,
+              "dispatch_links": 21,
+              "manual": 23
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 21,
+              "manual": 23
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 28,
+              "completed": 68,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 12,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 92,
+              "makespan": 586,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 21,
+              "dispatch_links": 21,
+              "manual": 23
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 21,
+              "manual": 23
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 69,
+              "late": 5,
+              "urgent_late": 4,
+              "urgent": 15,
+              "tardiness": 35,
+              "receipts": 59,
+              "max_wait": 176,
+              "makespan": 623,
+              "audit_events": 548,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 28,
+              "dispatch_new": 16,
+              "dispatch_links": 16
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 28,
+              "dispatch": 16
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 28,
+              "completed": 69,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 15,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 115,
+              "makespan": 597,
+              "audit_events": 548,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 28,
+              "dispatch_new": 16,
+              "dispatch_links": 16
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 28,
+              "dispatch": 16
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 28,
+              "completed": 69,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 15,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 115,
+              "makespan": 597,
+              "audit_events": 548,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 28,
+              "dispatch_new": 16,
+              "dispatch_links": 16
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 28,
+              "dispatch": 16
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 75,
+              "late": 5,
+              "urgent_late": 2,
+              "urgent": 19,
+              "tardiness": 41,
+              "receipts": 59,
+              "max_wait": 121,
+              "makespan": 648,
+              "audit_events": 600,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 23,
+              "dispatch_links": 23,
+              "manual": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 23,
+              "manual": 21
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 20,
+              "completed": 75,
+              "late": 1,
+              "urgent_late": 0,
+              "urgent": 19,
+              "tardiness": 2,
+              "receipts": 59,
+              "max_wait": 172,
+              "makespan": 618,
+              "audit_events": 600,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 23,
+              "dispatch_links": 23,
+              "manual": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 23,
+              "manual": 21
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 28,
+              "completed": 75,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 19,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 121,
+              "makespan": 618,
+              "audit_events": 600,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 23,
+              "dispatch_links": 23,
+              "manual": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 23,
+              "manual": 21
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 75,
+              "late": 3,
+              "urgent_late": 1,
+              "urgent": 17,
+              "tardiness": 22,
+              "receipts": 59,
+              "max_wait": 166,
+              "makespan": 595,
+              "audit_events": 576,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 27,
+              "dispatch_new": 17,
+              "dispatch_links": 17
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 27,
+              "dispatch": 17
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 35,
+              "completed": 75,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 17,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 115,
+              "makespan": 595,
+              "audit_events": 576,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 27,
+              "dispatch_new": 17,
+              "dispatch_links": 17
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 27,
+              "dispatch": 17
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 33,
+              "completed": 75,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 17,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 115,
+              "makespan": 595,
+              "audit_events": 576,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 27,
+              "dispatch_new": 17,
+              "dispatch_links": 17
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 27,
+              "dispatch": 17
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 78,
+              "late": 7,
+              "urgent_late": 0,
+              "urgent": 16,
+              "tardiness": 212,
+              "receipts": 59,
+              "max_wait": 138,
+              "makespan": 719,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 26,
+              "completed": 78,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 16,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 130,
+              "makespan": 677,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 29,
+              "completed": 78,
+              "late": 0,
+              "urgent_late": 0,
+              "urgent": 16,
+              "tardiness": 0,
+              "receipts": 59,
+              "max_wait": 110,
+              "makespan": 678,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          }
+        }
+      ],
+      "totals": {
+        "silo_priority": {
+          "completed": 365,
+          "urgent": 79,
+          "receipts": 295,
+          "max_wait": 699,
+          "makespan": 3183,
+          "audit_events": 2876,
+          "integrity": 5,
+          "late": 20,
+          "urgent_late": 7,
+          "tardiness": 310
+        },
+        "pool_priority": {
+          "shared_assignments": 137,
+          "completed": 365,
+          "urgent": 79,
+          "receipts": 295,
+          "max_wait": 624,
+          "makespan": 3073,
+          "audit_events": 2876,
+          "integrity": 5,
+          "late": 1,
+          "tardiness": 2
+        },
+        "pool_optimized": {
+          "shared_assignments": 146,
+          "completed": 365,
+          "urgent": 79,
+          "receipts": 295,
+          "max_wait": 553,
+          "makespan": 3074,
+          "audit_events": 2876,
+          "integrity": 5
+        }
+      }
+    },
+    "peak": {
+      "trials": [
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 70,
+              "late": 16,
+              "urgent_late": 1,
+              "urgent": 12,
+              "tardiness": 1085,
+              "receipts": 59,
+              "max_wait": 278,
+              "makespan": 528,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 25,
+              "dispatch_new": 19,
+              "dispatch_links": 19
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 25,
+              "dispatch": 19
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 36,
+              "completed": 70,
+              "late": 8,
+              "urgent_late": 0,
+              "urgent": 12,
+              "tardiness": 150,
+              "receipts": 59,
+              "max_wait": 197,
+              "makespan": 411,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 25,
+              "dispatch_new": 19,
+              "dispatch_links": 19
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 25,
+              "dispatch": 19
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 34,
+              "completed": 70,
+              "late": 2,
+              "urgent_late": 1,
+              "urgent": 12,
+              "tardiness": 10,
+              "receipts": 59,
+              "max_wait": 136,
+              "makespan": 410,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 25,
+              "dispatch_new": 19,
+              "dispatch_links": 19
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 25,
+              "dispatch": 19
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 67,
+              "late": 18,
+              "urgent_late": 3,
+              "urgent": 19,
+              "tardiness": 1086,
+              "receipts": 59,
+              "max_wait": 290,
+              "makespan": 545,
+              "audit_events": 560,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 23,
+              "dispatch_new": 21,
+              "dispatch_links": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 23,
+              "dispatch": 21
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 34,
+              "completed": 67,
+              "late": 3,
+              "urgent_late": 0,
+              "urgent": 19,
+              "tardiness": 93,
+              "receipts": 59,
+              "max_wait": 204,
+              "makespan": 408,
+              "audit_events": 560,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 23,
+              "dispatch_new": 21,
+              "dispatch_links": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 23,
+              "dispatch": 21
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 27,
+              "completed": 67,
+              "late": 6,
+              "urgent_late": 4,
+              "urgent": 19,
+              "tardiness": 42,
+              "receipts": 59,
+              "max_wait": 116,
+              "makespan": 405,
+              "audit_events": 560,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 23,
+              "dispatch_new": 21,
+              "dispatch_links": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 23,
+              "dispatch": 21
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 74,
+              "late": 14,
+              "urgent_late": 1,
+              "urgent": 17,
+              "tardiness": 476,
+              "receipts": 59,
+              "max_wait": 249,
+              "makespan": 483,
+              "audit_events": 592,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 22,
+              "dispatch_links": 22,
+              "manual": 22
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 22,
+              "manual": 22
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 30,
+              "completed": 74,
+              "late": 9,
+              "urgent_late": 0,
+              "urgent": 17,
+              "tardiness": 179,
+              "receipts": 59,
+              "max_wait": 194,
+              "makespan": 424,
+              "audit_events": 592,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 22,
+              "dispatch_links": 22,
+              "manual": 22
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 22,
+              "manual": 22
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 32,
+              "completed": 74,
+              "late": 2,
+              "urgent_late": 0,
+              "urgent": 17,
+              "tardiness": 4,
+              "receipts": 59,
+              "max_wait": 165,
+              "makespan": 423,
+              "audit_events": 592,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 22,
+              "dispatch_links": 22,
+              "manual": 22
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 22,
+              "manual": 22
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 72,
+              "late": 16,
+              "urgent_late": 1,
+              "urgent": 18,
+              "tardiness": 1114,
+              "receipts": 59,
+              "max_wait": 419,
+              "makespan": 437,
+              "audit_events": 556,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 29,
+              "dispatch_new": 15,
+              "dispatch_links": 15
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 29,
+              "dispatch": 15
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 32,
+              "completed": 72,
+              "late": 16,
+              "urgent_late": 0,
+              "urgent": 18,
+              "tardiness": 916,
+              "receipts": 59,
+              "max_wait": 298,
+              "makespan": 440,
+              "audit_events": 556,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 29,
+              "dispatch_new": 15,
+              "dispatch_links": 15
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 29,
+              "dispatch": 15
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 35,
+              "completed": 72,
+              "late": 5,
+              "urgent_late": 1,
+              "urgent": 18,
+              "tardiness": 21,
+              "receipts": 59,
+              "max_wait": 169,
+              "makespan": 440,
+              "audit_events": 556,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 29,
+              "dispatch_new": 15,
+              "dispatch_links": 15
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 29,
+              "dispatch": 15
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 78,
+              "late": 15,
+              "urgent_late": 2,
+              "urgent": 16,
+              "tardiness": 493,
+              "receipts": 59,
+              "max_wait": 181,
+              "makespan": 485,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 30,
+              "completed": 78,
+              "late": 9,
+              "urgent_late": 0,
+              "urgent": 16,
+              "tardiness": 151,
+              "receipts": 59,
+              "max_wait": 216,
+              "makespan": 467,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 29,
+              "completed": 78,
+              "late": 6,
+              "urgent_late": 1,
+              "urgent": 16,
+              "tardiness": 104,
+              "receipts": 59,
+              "max_wait": 168,
+              "makespan": 470,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          }
+        }
+      ],
+      "totals": {
+        "silo_priority": {
+          "completed": 361,
+          "late": 79,
+          "urgent_late": 8,
+          "urgent": 82,
+          "tardiness": 4254,
+          "receipts": 295,
+          "max_wait": 1417,
+          "makespan": 2478,
+          "audit_events": 2860,
+          "integrity": 5
+        },
+        "pool_priority": {
+          "shared_assignments": 162,
+          "completed": 361,
+          "late": 45,
+          "urgent": 82,
+          "tardiness": 1489,
+          "receipts": 295,
+          "max_wait": 1109,
+          "makespan": 2150,
+          "audit_events": 2860,
+          "integrity": 5
+        },
+        "pool_optimized": {
+          "shared_assignments": 157,
+          "completed": 361,
+          "late": 21,
+          "urgent_late": 7,
+          "urgent": 82,
+          "tardiness": 181,
+          "receipts": 295,
+          "max_wait": 754,
+          "makespan": 2148,
+          "audit_events": 2860,
+          "integrity": 5
+        }
+      }
+    },
+    "overload": {
+      "trials": [
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 70,
+              "late": 38,
+              "urgent_late": 1,
+              "urgent": 12,
+              "tardiness": 3572,
+              "receipts": 59,
+              "max_wait": 355,
+              "makespan": 528,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 25,
+              "dispatch_new": 19,
+              "dispatch_links": 19
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 25,
+              "dispatch": 19
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 27,
+              "completed": 70,
+              "late": 33,
+              "urgent_late": 0,
+              "urgent": 12,
+              "tardiness": 2814,
+              "receipts": 59,
+              "max_wait": 282,
+              "makespan": 411,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 25,
+              "dispatch_new": 19,
+              "dispatch_links": 19
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 25,
+              "dispatch": 19
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 27,
+              "completed": 70,
+              "late": 21,
+              "urgent_late": 0,
+              "urgent": 12,
+              "tardiness": 2697,
+              "receipts": 59,
+              "max_wait": 306,
+              "makespan": 410,
+              "audit_events": 564,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 25,
+              "dispatch_new": 19,
+              "dispatch_links": 19
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 25,
+              "dispatch": 19
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 67,
+              "late": 38,
+              "urgent_late": 8,
+              "urgent": 19,
+              "tardiness": 3927,
+              "receipts": 59,
+              "max_wait": 370,
+              "makespan": 543,
+              "audit_events": 560,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 23,
+              "dispatch_new": 21,
+              "dispatch_links": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 23,
+              "dispatch": 21
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 33,
+              "completed": 67,
+              "late": 33,
+              "urgent_late": 2,
+              "urgent": 19,
+              "tardiness": 2668,
+              "receipts": 59,
+              "max_wait": 272,
+              "makespan": 408,
+              "audit_events": 560,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 23,
+              "dispatch_new": 21,
+              "dispatch_links": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 23,
+              "dispatch": 21
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 29,
+              "completed": 67,
+              "late": 22,
+              "urgent_late": 9,
+              "urgent": 19,
+              "tardiness": 2683,
+              "receipts": 59,
+              "max_wait": 333,
+              "makespan": 412,
+              "audit_events": 560,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 23,
+              "dispatch_new": 21,
+              "dispatch_links": 21
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 23,
+              "dispatch": 21
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 74,
+              "late": 36,
+              "urgent_late": 4,
+              "urgent": 17,
+              "tardiness": 2965,
+              "receipts": 59,
+              "max_wait": 322,
+              "makespan": 483,
+              "audit_events": 592,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 22,
+              "dispatch_new": 22,
+              "dispatch_links": 22
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 22,
+              "dispatch": 22
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 32,
+              "completed": 74,
+              "late": 30,
+              "urgent_late": 0,
+              "urgent": 17,
+              "tardiness": 2618,
+              "receipts": 59,
+              "max_wait": 318,
+              "makespan": 408,
+              "audit_events": 592,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 22,
+              "dispatch_new": 22,
+              "dispatch_links": 22
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 22,
+              "dispatch": 22
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 30,
+              "completed": 74,
+              "late": 25,
+              "urgent_late": 3,
+              "urgent": 17,
+              "tardiness": 2597,
+              "receipts": 59,
+              "max_wait": 287,
+              "makespan": 413,
+              "audit_events": 592,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 22,
+              "dispatch_new": 22,
+              "dispatch_links": 22
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 22,
+              "dispatch": 22
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 72,
+              "late": 35,
+              "urgent_late": 1,
+              "urgent": 18,
+              "tardiness": 3738,
+              "receipts": 59,
+              "max_wait": 419,
+              "makespan": 435,
+              "audit_events": 556,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 29,
+              "dispatch_new": 15,
+              "dispatch_links": 15
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 29,
+              "dispatch": 15
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 35,
+              "completed": 72,
+              "late": 42,
+              "urgent_late": 0,
+              "urgent": 18,
+              "tardiness": 3930,
+              "receipts": 59,
+              "max_wait": 316,
+              "makespan": 440,
+              "audit_events": 556,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 29,
+              "dispatch_new": 15,
+              "dispatch_links": 15
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 29,
+              "dispatch": 15
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 33,
+              "completed": 72,
+              "late": 22,
+              "urgent_late": 1,
+              "urgent": 18,
+              "tardiness": 3750,
+              "receipts": 59,
+              "max_wait": 351,
+              "makespan": 434,
+              "audit_events": 556,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "manual": 29,
+              "dispatch_new": 15,
+              "dispatch_links": 15
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "manual": 29,
+              "dispatch": 15
+            }
+          }
+        },
+        {
+          "silo_priority": {
+            "stats": {
+              "shared_assignments": 0,
+              "completed": 78,
+              "late": 42,
+              "urgent_late": 4,
+              "urgent": 16,
+              "tardiness": 3917,
+              "receipts": 59,
+              "max_wait": 446,
+              "makespan": 475,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          },
+          "pool_priority": {
+            "stats": {
+              "shared_assignments": 35,
+              "completed": 78,
+              "late": 30,
+              "urgent_late": 0,
+              "urgent": 16,
+              "tardiness": 4154,
+              "receipts": 59,
+              "max_wait": 317,
+              "makespan": 467,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          },
+          "pool_optimized": {
+            "stats": {
+              "shared_assignments": 32,
+              "completed": 78,
+              "late": 31,
+              "urgent_late": 8,
+              "urgent": 16,
+              "tardiness": 3781,
+              "receipts": 59,
+              "max_wait": 339,
+              "makespan": 473,
+              "audit_events": 588,
+              "integrity": 1
+            },
+            "sources": {
+              "facility_alerts": 5,
+              "prediction_alerts": 1,
+              "evidence_reviews": 9,
+              "dispatch_new": 17,
+              "dispatch_links": 17,
+              "manual": 27
+            },
+            "origins": {
+              "facility": 5,
+              "prediction": 1,
+              "evidence": 9,
+              "dispatch": 17,
+              "manual": 27
+            }
+          }
+        }
+      ],
+      "totals": {
+        "silo_priority": {
+          "completed": 361,
+          "late": 189,
+          "urgent_late": 18,
+          "urgent": 82,
+          "tardiness": 18119,
+          "receipts": 295,
+          "max_wait": 1912,
+          "makespan": 2464,
+          "audit_events": 2860,
+          "integrity": 5
+        },
+        "pool_priority": {
+          "shared_assignments": 162,
+          "completed": 361,
+          "late": 168,
+          "urgent": 82,
+          "tardiness": 16184,
+          "receipts": 295,
+          "max_wait": 1505,
+          "makespan": 2134,
+          "audit_events": 2860,
+          "integrity": 5,
+          "urgent_late": 2
+        },
+        "pool_optimized": {
+          "shared_assignments": 151,
+          "completed": 361,
+          "late": 121,
+          "urgent": 82,
+          "tardiness": 15508,
+          "receipts": 295,
+          "max_wait": 1616,
+          "makespan": 2142,
+          "audit_events": 2860,
+          "integrity": 5,
+          "urgent_late": 21
+        }
+      }
+    }
+  },
+  "seconds": 6.754,
+  "llm_calls": 0,
+  "document_fixture": "V0.7/1731 (reused)"
+}

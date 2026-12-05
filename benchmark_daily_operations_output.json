@@ -1,0 +1,17 @@
+{
+  "cycles": 30,
+  "key_transfers": 60,
+  "handovers": 30,
+  "source_notes": 60,
+  "duplicate_route_retries": 30,
+  "work_reports": 30,
+  "closed_jobs": 90,
+  "candidate_sets_match_priority": 30,
+  "overdue_jobs_seen": 43,
+  "hidden_evidence_leaks": 0,
+  "seed": 3501,
+  "audit_events": 749,
+  "ledger_verified": true,
+  "seconds": 0.256,
+  "synthetic": true
+}

@@ -1,0 +1,506 @@
+{
+  "seed": 62032,
+  "synthetic": true,
+  "cases": 30,
+  "steps": 98,
+  "fixed_five_step_reference": 150,
+  "review_candidates": 16,
+  "read_only_completed": 14,
+  "audit_events": 1119,
+  "valid_chains": 30,
+  "seconds": 0.46,
+  "records": [
+    {
+      "goals": [
+        "analysis"
+      ],
+      "attachment": false,
+      "text": "2026-11: elemezd a kiadásokat",
+      "steps": [
+        "analyze"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 34
+    },
+    {
+      "goals": [
+        "analysis"
+      ],
+      "attachment": true,
+      "text": "2026-11: elemezd a kiadásokat",
+      "steps": [
+        "stage_documents",
+        "analyze"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 36
+    },
+    {
+      "goals": [
+        "inbox"
+      ],
+      "attachment": false,
+      "text": "2026-11: mutasd a nyitott ügyeket",
+      "steps": [
+        "read_scoped_inbox"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 34
+    },
+    {
+      "goals": [
+        "inbox"
+      ],
+      "attachment": true,
+      "text": "2026-11: mutasd a nyitott ügyeket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "read_scoped_inbox"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 37
+    },
+    {
+      "goals": [
+        "contracts"
+      ],
+      "attachment": false,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket",
+      "steps": [
+        "reconcile_existing_snapshots"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 34
+    },
+    {
+      "goals": [
+        "contracts"
+      ],
+      "attachment": true,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "reconcile_existing_snapshots"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 37
+    },
+    {
+      "goals": [
+        "strategy"
+      ],
+      "attachment": false,
+      "text": "2026-11: készíts intézkedési tervet",
+      "steps": [
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 37
+    },
+    {
+      "goals": [
+        "strategy"
+      ],
+      "attachment": true,
+      "text": "2026-11: készíts intézkedési tervet",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 39
+    },
+    {
+      "goals": [
+        "analysis",
+        "inbox"
+      ],
+      "attachment": false,
+      "text": "2026-11: elemezd a kiadásokat és mutasd a nyitott ügyeket",
+      "steps": [
+        "analyze",
+        "read_scoped_inbox"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 35
+    },
+    {
+      "goals": [
+        "analysis",
+        "inbox"
+      ],
+      "attachment": true,
+      "text": "2026-11: elemezd a kiadásokat és mutasd a nyitott ügyeket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "read_scoped_inbox"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 37
+    },
+    {
+      "goals": [
+        "analysis",
+        "contracts"
+      ],
+      "attachment": false,
+      "text": "2026-11: elemezd a kiadásokat és ellenőrizd a vagyonvédelmi szerződéseket",
+      "steps": [
+        "analyze",
+        "reconcile_existing_snapshots"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 35
+    },
+    {
+      "goals": [
+        "analysis",
+        "contracts"
+      ],
+      "attachment": true,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és elemezd a kiadásokat",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "reconcile_existing_snapshots"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 37
+    },
+    {
+      "goals": [
+        "analysis",
+        "strategy"
+      ],
+      "attachment": false,
+      "text": "2026-11: elemezd a kiadásokat és készíts intézkedési tervet",
+      "steps": [
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 37
+    },
+    {
+      "goals": [
+        "analysis",
+        "strategy"
+      ],
+      "attachment": true,
+      "text": "2026-11: elemezd a kiadásokat és készíts intézkedési tervet",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 39
+    },
+    {
+      "goals": [
+        "inbox",
+        "contracts"
+      ],
+      "attachment": false,
+      "text": "2026-11: mutasd a nyitott ügyeket és ellenőrizd a vagyonvédelmi szerződéseket",
+      "steps": [
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 35
+    },
+    {
+      "goals": [
+        "inbox",
+        "contracts"
+      ],
+      "attachment": true,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és mutasd a nyitott ügyeket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 38
+    },
+    {
+      "goals": [
+        "inbox",
+        "strategy"
+      ],
+      "attachment": false,
+      "text": "2026-11: készíts intézkedési tervet és mutasd a nyitott ügyeket",
+      "steps": [
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 38
+    },
+    {
+      "goals": [
+        "inbox",
+        "strategy"
+      ],
+      "attachment": true,
+      "text": "2026-11: készíts intézkedési tervet és mutasd a nyitott ügyeket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 40
+    },
+    {
+      "goals": [
+        "contracts",
+        "strategy"
+      ],
+      "attachment": false,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és készíts intézkedési tervet",
+      "steps": [
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 37
+    },
+    {
+      "goals": [
+        "contracts",
+        "strategy"
+      ],
+      "attachment": true,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és készíts intézkedési tervet",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 39
+    },
+    {
+      "goals": [
+        "analysis",
+        "inbox",
+        "contracts"
+      ],
+      "attachment": false,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és mutasd a nyitott ügyeket és elemezd a kiadásokat",
+      "steps": [
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 36
+    },
+    {
+      "goals": [
+        "analysis",
+        "inbox",
+        "contracts"
+      ],
+      "attachment": true,
+      "text": "2026-11: mutasd a nyitott ügyeket és elemezd a kiadásokat és ellenőrizd a vagyonvédelmi szerződéseket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots"
+      ],
+      "status": "complete",
+      "chain_valid": true,
+      "audit_events": 38
+    },
+    {
+      "goals": [
+        "analysis",
+        "inbox",
+        "strategy"
+      ],
+      "attachment": false,
+      "text": "2026-11: elemezd a kiadásokat és készíts intézkedési tervet és mutasd a nyitott ügyeket",
+      "steps": [
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 38
+    },
+    {
+      "goals": [
+        "analysis",
+        "inbox",
+        "strategy"
+      ],
+      "attachment": true,
+      "text": "2026-11: készíts intézkedési tervet és elemezd a kiadásokat és mutasd a nyitott ügyeket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 40
+    },
+    {
+      "goals": [
+        "analysis",
+        "contracts",
+        "strategy"
+      ],
+      "attachment": false,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és készíts intézkedési tervet és elemezd a kiadásokat",
+      "steps": [
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 37
+    },
+    {
+      "goals": [
+        "analysis",
+        "contracts",
+        "strategy"
+      ],
+      "attachment": true,
+      "text": "2026-11: készíts intézkedési tervet és elemezd a kiadásokat és ellenőrizd a vagyonvédelmi szerződéseket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 39
+    },
+    {
+      "goals": [
+        "inbox",
+        "contracts",
+        "strategy"
+      ],
+      "attachment": false,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és készíts intézkedési tervet és mutasd a nyitott ügyeket",
+      "steps": [
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 38
+    },
+    {
+      "goals": [
+        "inbox",
+        "contracts",
+        "strategy"
+      ],
+      "attachment": true,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és mutasd a nyitott ügyeket és készíts intézkedési tervet",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 40
+    },
+    {
+      "goals": [
+        "analysis",
+        "inbox",
+        "contracts",
+        "strategy"
+      ],
+      "attachment": false,
+      "text": "2026-11: ellenőrizd a vagyonvédelmi szerződéseket és elemezd a kiadásokat és mutasd a nyitott ügyeket és készíts intézkedési tervet",
+      "steps": [
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 38
+    },
+    {
+      "goals": [
+        "analysis",
+        "inbox",
+        "contracts",
+        "strategy"
+      ],
+      "attachment": true,
+      "text": "2026-11: elemezd a kiadásokat és készíts intézkedési tervet és mutasd a nyitott ügyeket és ellenőrizd a vagyonvédelmi szerződéseket",
+      "steps": [
+        "stage_documents",
+        "analyze",
+        "read_scoped_inbox",
+        "reconcile_existing_snapshots",
+        "plan_and_check"
+      ],
+      "status": "awaiting_review",
+      "chain_valid": true,
+      "audit_events": 40
+    }
+  ]
+}

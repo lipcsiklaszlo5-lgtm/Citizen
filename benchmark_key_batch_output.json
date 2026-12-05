@@ -1,0 +1,12 @@
+{
+  "cycles": 30,
+  "keys_per_batch": 3,
+  "confirmed_transfers": 180,
+  "pin_verifications": 60,
+  "replayed_receipts": 60,
+  "unique_receipts": 60,
+  "audit_valid": true,
+  "events": 468,
+  "elapsed_s": 8.175,
+  "llm_calls": 0
+}

@@ -1,0 +1,11 @@
+{
+  "cycles": 30,
+  "confirmed_transfers": 60,
+  "replayed_receipts": 60,
+  "unique_receipts": 60,
+  "final_revision": 60,
+  "audit_valid": true,
+  "events": 222,
+  "elapsed_s": 7.171,
+  "llm_calls": 0
+}

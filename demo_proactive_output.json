@@ -1,0 +1,586 @@
+{
+  "id": "3a1b543e258d92508c8935ec38b2b2513e665964f4ff753d4d1656d281c30c0f",
+  "owner": "c",
+  "request": {
+    "assumptions": null,
+    "at": 300,
+    "files": [],
+    "intent": "inbox",
+    "parent": null,
+    "period": null,
+    "resolution": "explicit",
+    "suggestion": null,
+    "text": "Mutasd a feladatokat"
+  },
+  "result": {
+    "as_of": 300,
+    "data": {
+      "jobs": [
+        {
+          "category": "security_maintenance",
+          "changed": 10,
+          "due": 250,
+          "id": "12f30e6a5a6debda404b6b0d3cec34b88465630edb8f604b44c126bd0a35953e",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 20,
+          "due": 260,
+          "id": "eedd59ff4cfec3007ae18d34aa10c649d4cb95a103201b19089a7bb91849d525",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 30,
+          "due": 270,
+          "id": "f434711008ed25ff7d927429703f135332d7ef2feef5d4be55cfcbe50dcf99d5",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 40,
+          "due": 280,
+          "id": "277c71ecf854bb1943b649d0120498f0dca5278a6e7afad343671e24f16d34a7",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 50,
+          "due": 290,
+          "id": "e6fbf05d218f1160d656dcb35f86bb00e858fbb1739c6edaf66742f2be8da09a",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 60,
+          "due": 300,
+          "id": "1b98a5db0004e3acc7fac52ed9021fbb8fc51315b8fa4e23dbb8c654d18ea1e2",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 70,
+          "due": 310,
+          "id": "9c9c566183195181d5b5a85c1a996f77c45db8516c3f0673c013174a6d5fdc10",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 80,
+          "due": 320,
+          "id": "22a8606ebba69d0e6becc29cc2a4d978a72b162c98051337841911e5aaff38c6",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 90,
+          "due": 330,
+          "id": "8131ad8afb390fd76ed24ac8f9ab494b57e1291fb04dee539139865022da4acb",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 100,
+          "due": 340,
+          "id": "3bbbcd66838e0635d94ff9d39d3758ad51a4c59c75532a8470e7cd171d0a8a04",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 110,
+          "due": 350,
+          "id": "e58a1cf99fcad9c6624abed59276101a4d88fd7fc75f8398462348e69de4558f",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 120,
+          "due": 360,
+          "id": "032c9a09feaaf47e2885c8446e807d946693dc36c7dc39715b172e28579f421d",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 130,
+          "due": 370,
+          "id": "5922f9f052187d41b0123adbcc5cf8d4967a42b6c374ddf51ea1e5c324a2b005",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 140,
+          "due": 380,
+          "id": "1bafad4caba6857cee5737545bee89dae1da4521150565262c77cc697c20f889",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 150,
+          "due": 390,
+          "id": "05ae7ea47cf423ccb680e9c883b508f47f8387fa25b096a010c232707b621601",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 160,
+          "due": 400,
+          "id": "dc8cde4c1b5c021369b2c14c324f8e7a25ef617bc8bc19d830b33a34e9efa243",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 170,
+          "due": 410,
+          "id": "390c4fa91380a1b24b07a1839373f4c4d71bd78b696b0ffca34ecb7d2ee7e795",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 180,
+          "due": 420,
+          "id": "88e4c674fe1978a913791f690f396128e124ef6acc9330c0080d3098bdbcdca8",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 190,
+          "due": 430,
+          "id": "2dd21961ef16c022cd85134201c6ecc422ffc320d39afeb2e2931fe5daf05f92",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 200,
+          "due": 440,
+          "id": "9a12d7bb461a7c757ff4ac51dd95942444d99c840f815f5f40834eca2d5317a1",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 210,
+          "due": 450,
+          "id": "c841e5bdefa5b98b3cbec591d1991b363fd5b20565054fc78a668ee6b28ce201",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 220,
+          "due": 460,
+          "id": "2460bb908b32c46363cfe80cbe7f89c643126ecab93ab737a921108c968178df",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 230,
+          "due": 470,
+          "id": "ef186b9822f4467ff156f6df9e03f126e910dee3faff60a7dafa22c7e3a17098",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 240,
+          "due": 480,
+          "id": "c4852402e8e1204951a22dca1af49bd02db3faa08ca9e5c1b3f2aff834000d69",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 250,
+          "due": 490,
+          "id": "164213953fb04907f12984ff7cc1ca9381c0a156d17b5e54931d6b767fe40a1d",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 260,
+          "due": 500,
+          "id": "5549fea59ea5fd9c9e42d2361ddca31ff7dc23f49d1c6b3caa8115fbbc8fa942",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 270,
+          "due": 510,
+          "id": "b97e3cb8956d4123cb409794cc113e8db4d5c054f04f9717b3b21e8bdbf76850",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 280,
+          "due": 520,
+          "id": "ac913df3d2a10d5a09b50eda4db711e0f993df581bcbe433cfcd0737ae9d941a",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 290,
+          "due": 530,
+          "id": "d7d507ed436aeba24420d0409931d67b0954ef2271af577a93f7cdee97cbc33c",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "security_maintenance",
+          "changed": 300,
+          "due": 540,
+          "id": "d533d5d57dc3e3f2a4beadbfb3bcff4398f09eb44f222c4bb160a588ef3977a2",
+          "priority": 3,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 10,
+          "due": 490,
+          "id": "c2c38b393b23d612fc37bc7b5509eaac9b50a3293d424226de49e9449290d81d",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 20,
+          "due": 500,
+          "id": "08fc2b4be949cb4820f00c40cb3c3cdedbad354e0a99c9ef7781753223afb08e",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 30,
+          "due": 510,
+          "id": "1a9c5e3670efe38629589602a525d67b50450ced9b7800f0893fa9986c978975",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 40,
+          "due": 520,
+          "id": "1e9609bb9ca5874f0d744592a22a02e14d450e9f5a7615e6b0763d04759eb5f0",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 50,
+          "due": 530,
+          "id": "6674d2829d80ce241d6b31ca01a8b6bc1293d5d9681d8cb3d61c0ca7b073dc74",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 60,
+          "due": 540,
+          "id": "973558f44a0629f9212571a7354c242fc35d6c45488e7414a72b05c6ade04970",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 70,
+          "due": 550,
+          "id": "b327a420e08487e70d3641f6c63fbaeb48d83cbace0e61da28474e3567688998",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 80,
+          "due": 560,
+          "id": "97d9008d68104769d4d05861be95d44fffabc1a6257a3ae26f99f69d9bbe3281",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 90,
+          "due": 570,
+          "id": "3cd6eba9b5e4191b8f15303380479f6758e98b1f8876d37cfce7a1a23b17c595",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 100,
+          "due": 580,
+          "id": "ade5075a1055b2d35c912550c51cc7e23b0252f940d73e8fd736b0681787f65d",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 110,
+          "due": 590,
+          "id": "1be6b73046ee9f96c02eeca587749657bdfe066b8ed1656158479e6eeb1bdc3c",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 120,
+          "due": 600,
+          "id": "271867dd111e24f99e84a211de998d1ea5048b3b40a923dd521da0a0c847d4f1",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 130,
+          "due": 610,
+          "id": "c094708ca7695ecf755b9b74ebee902113fd586dcd775c402a185a155428de8d",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 140,
+          "due": 620,
+          "id": "848ec474a0bacda10c53e78c5091156423631d6724d71ec2d75165794aabfb2c",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 150,
+          "due": 630,
+          "id": "584b921e274a58b7b0c5aa3ba81e84d6e3e1d68d52a6680fbd2cac29d6f143fc",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 160,
+          "due": 640,
+          "id": "0d892e5cbe1d4bac094a2d9105ed6fe9fdf1f5c8b557db77901fa5890d841215",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 170,
+          "due": 650,
+          "id": "a9c148e53c34f414211ab8d479b7d5cde33af8443aed3fd58048e39483fdd99b",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 180,
+          "due": 660,
+          "id": "91cbe1aa6376fdb8c59af72b1c7d445e71ba9900153170f6e172423c53365855",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 190,
+          "due": 670,
+          "id": "0daf583871c7f4923343ac01ef141b14d31292fd6a4884bb633217605dd64713",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 200,
+          "due": 680,
+          "id": "7c463d43ed96e3c2aee1aa9913d11631bdba62aa98b190c1854d8a95a0657845",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 210,
+          "due": 690,
+          "id": "f2d95f77280a354c404ecf434b15b66426efcccd46fa557d1ae47e7493291b13",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 220,
+          "due": 700,
+          "id": "fc10e6d6715fcf5fa5d5543c12b35fbce42d72ba7021538057d54d67fccd1ada",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 230,
+          "due": 710,
+          "id": "3ade4ead92b3ab7d5fa67e111c2788fef6a3964aa54518dc252d90c1f445afc9",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 240,
+          "due": 720,
+          "id": "2b5820efa868e224179b32b705509890fb01552c57bf74c57ad748be79e5b4e1",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 250,
+          "due": 730,
+          "id": "6bb386734017ab3515a345cd553d27c2f59c9051d4980204985df52e70730d1c",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 260,
+          "due": 740,
+          "id": "ad7e694a6b98598a58507640aa77806e9635353c24231c24078e9b3d4ade1490",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 270,
+          "due": 750,
+          "id": "afb0be9e2f2f19d80cd9fef6f7e71fb6f48698e212ec4ba66b36836487b61a8b",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 280,
+          "due": 760,
+          "id": "123d8dc9df3b51b112dd4561bd829c2c6124a4b2eaf8649f662a1b40c34c9823",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 290,
+          "due": 770,
+          "id": "e176e6564f920cfb991acbc1d23ff41669f3886595e3a89549d782fdd21cf1c9",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        },
+        {
+          "category": "municipal_cleanup",
+          "changed": 300,
+          "due": 780,
+          "id": "3dcabcfd5b911d1260ec715da051deaeb33c6631ec0f259896c0f7f4c9d99a96",
+          "priority": 2,
+          "resource": null,
+          "state": "queued"
+        }
+      ]
+    },
+    "intent": "inbox",
+    "mode": "sandbox",
+    "payment_authorized": false,
+    "status": "complete",
+    "steps": [
+      {
+        "step": "read_scoped_inbox"
+      }
+    ]
+  },
+  "approval": null,
+  "event_origin": {
+    "watch": "7920375cbbfae627e27b6d5faafb91ce0e77aab6a90f89b54b7ca617638284f1",
+    "events": [
+      {
+        "hash": "311959756e8af42f4f88b9e68fb1114221e51af53da92df0ef51f06c9398daee",
+        "seq": 736
+      },
+      {
+        "hash": "dc1e1ecc90fc195b876c24ef8085ea873519b67036394ceaa7a51a0b9b634362",
+        "seq": 740
+      }
+    ],
+    "at": 300
+  }
+}

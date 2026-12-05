@@ -1,0 +1,63 @@
+{
+  "synthetic": true,
+  "seed": 92026,
+  "scenarios_per_regime": 30,
+  "historical_trials_per_scenario": 3,
+  "regimes": {
+    "persistent_overestimate": {
+      "base_abs_net_error": 3380,
+      "base_chosen": 30,
+      "base_lossful_choice": 0,
+      "base_missed_profitable": 0,
+      "base_realized_net_if_followed": 1120,
+      "learned_abs_net_error": 474,
+      "learned_chosen": 8,
+      "learned_lossful_choice": 0,
+      "learned_missed_profitable": 22,
+      "learned_realized_net_if_followed": 299,
+      "audit_pass": 30
+    },
+    "accurate_estimate": {
+      "base_abs_net_error": 266,
+      "base_chosen": 30,
+      "base_lossful_choice": 0,
+      "base_missed_profitable": 0,
+      "base_realized_net_if_followed": 4530,
+      "learned_abs_net_error": 415,
+      "learned_chosen": 30,
+      "learned_lossful_choice": 0,
+      "learned_missed_profitable": 0,
+      "learned_realized_net_if_followed": 4530,
+      "audit_pass": 30
+    },
+    "improving_environment": {
+      "base_abs_net_error": 359,
+      "base_chosen": 30,
+      "base_lossful_choice": 0,
+      "base_missed_profitable": 0,
+      "base_realized_net_if_followed": 4803,
+      "learned_abs_net_error": 4038,
+      "learned_chosen": 8,
+      "learned_lossful_choice": 0,
+      "learned_missed_profitable": 22,
+      "learned_realized_net_if_followed": 1296,
+      "audit_pass": 30
+    },
+    "deteriorating_environment": {
+      "base_abs_net_error": 5850,
+      "base_chosen": 30,
+      "base_lossful_choice": 30,
+      "base_missed_profitable": 0,
+      "base_realized_net_if_followed": -1350,
+      "learned_abs_net_error": 5515,
+      "learned_chosen": 30,
+      "learned_lossful_choice": 30,
+      "learned_missed_profitable": 0,
+      "learned_realized_net_if_followed": -1350,
+      "repeat_after_loss_blocked": 30,
+      "audit_pass": 30
+    }
+  },
+  "seconds": 1.869,
+  "llm_calls": 0
+}

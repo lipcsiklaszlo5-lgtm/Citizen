@@ -1,0 +1,15 @@
+# Citizen V0.3 — Operational Learning Engine
+Data Daynamic | experimental CPU-only Python + SQLite | no LLM or network.
+
+## Reproduce
+`python -m pytest -q` (59 tests including all 40 V0.2 tests).
+`python benchmark.py` (requires pytest for shared fixtures; 30 synthetic trials, 240 episodes each, 120 train/120 chronological validation).
+`benchmark.json` and `tests.txt` contain measured output. Runtime engine is stdlib-only.
+
+## New functionality
+- `learning.py`: scoped, integrity-checked current-version dwell reconstruction; right-censored mature episodes counted as breaches; immature episodes excluded; adjacent actions discovered per object, not used to infer permissions.
+- Learn an advisory timer from historical dwell durations, using explicit reviewer-supplied deadline, baseline, minimum lead, relative false-alarm/lead cost, minimum sample size and maximum validation false-alarm rate. Candidate threshold optimized on training only. Validation window gates promotion. An external trusted reviewer must approve the report digest. Approval rechecks the full report; model update invalidates monitor; approved chain prefix checked. No changes to permissions, kernel workflow, data or history by the learning module.
+- Synthetic stable, early and shifted regimes, ten seeds each. Fixed reference threshold 150 seconds; synthetic deadline 300 seconds, minimum lead 75 seconds, maximum validation false-positive rate 25%. Stable: FP 494 -> 1, all 360 breaches warned, mean lead 150 -> 125.1 seconds. Early: FP 0 -> 10, all 337 breaches warned, mean lead 150 -> 235.6 seconds. Drift: 10/10 proposals refused (high validation false alarms). The held-out window is also the acceptance gate, not a fully independent final test of accepted policy.
+
+## Limitations
+A simple dwell-time optimizer, not a causal model, general intelligence, cross-object process miner, or automatic process redesign. All datasets manually designed and separable by construction; no real Nyirbator outcomes, economic savings, or superiority to commercial workflow/process-mining products demonstrated. Every breach is warned in ideal historical replay by construction because the monitor runs before a fixed deadline; assumes continuous observation and completion at equal timestamp processed before alert. No measured prevention of delays. The baseline, costs and limits are assumptions, not empirically calibrated. Future post-approval drift is not automatically monitored; advisory delivery, persistence, deduplication and real clock/scheduling not implemented. Current-version only; old state episodes crossing a model update are excluded from learning. A trusted local caller is assumed (no service-level identity/access layer); snapshot consistency and concurrent writes not tested. Object state table not independently reconciled against event history at advisory time. Audit-chain verification and reviewed prefix do not replace independent trusted anchors. V0.2 structured compiler remains unchanged; no natural-language extraction or authenticated approvals. Python prototype; Rust production port pending.

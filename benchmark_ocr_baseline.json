@@ -1,0 +1,131 @@
+{
+  "seed": 28127,
+  "cases": [
+    {
+      "kind": "clean_png",
+      "expected": 271840,
+      "candidates": [
+        271840
+      ],
+      "exact": true,
+      "review_required": true
+    },
+    {
+      "kind": "clean_png",
+      "expected": 92129,
+      "candidates": [
+        92129
+      ],
+      "exact": true,
+      "review_required": true
+    },
+    {
+      "kind": "clean_png",
+      "expected": 41103,
+      "candidates": [
+        41103
+      ],
+      "exact": true,
+      "review_required": true
+    },
+    {
+      "kind": "jpeg",
+      "expected": 673629,
+      "candidates": [
+        673629
+      ],
+      "exact": true,
+      "review_required": true
+    },
+    {
+      "kind": "jpeg",
+      "expected": 927651,
+      "candidates": [
+        927651
+      ],
+      "exact": true,
+      "review_required": true
+    },
+    {
+      "kind": "jpeg",
+      "expected": 460720,
+      "candidates": [
+        460720
+      ],
+      "exact": true,
+      "review_required": true
+    },
+    {
+      "kind": "rotated",
+      "expected": 970020,
+      "candidates": [],
+      "exact": false,
+      "review_required": true
+    },
+    {
+      "kind": "rotated",
+      "expected": 450258,
+      "candidates": [],
+      "exact": false,
+      "review_required": true
+    },
+    {
+      "kind": "rotated",
+      "expected": 182908,
+      "candidates": [],
+      "exact": false,
+      "review_required": true
+    },
+    {
+      "kind": "small_blurred",
+      "expected": 165335,
+      "candidates": [],
+      "exact": false,
+      "review_required": true
+    },
+    {
+      "kind": "small_blurred",
+      "expected": 280005,
+      "candidates": [],
+      "exact": false,
+      "review_required": true
+    },
+    {
+      "kind": "small_blurred",
+      "expected": 52749,
+      "candidates": [],
+      "exact": false,
+      "review_required": true
+    },
+    {
+      "kind": "scan_pdf",
+      "expected": 362358,
+      "candidates": [
+        362358
+      ],
+      "exact": true,
+      "review_required": true
+    },
+    {
+      "kind": "scan_pdf",
+      "expected": 982313,
+      "candidates": [
+        982313
+      ],
+      "exact": true,
+      "review_required": true
+    },
+    {
+      "kind": "scan_pdf",
+      "expected": 766447,
+      "candidates": [
+        766447
+      ],
+      "exact": true,
+      "review_required": true
+    }
+  ],
+  "exact": 9,
+  "review_required": 15,
+  "seconds": 9.183
+}

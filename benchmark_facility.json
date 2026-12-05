@@ -1,0 +1,34 @@
+{
+  "seed": 57293,
+  "meters": 36,
+  "scores": {
+    "citizen": {
+      "tp": 63,
+      "fp": 1,
+      "fn": 2,
+      "tn": 582,
+      "precision": 0.984375,
+      "recall": 0.9692307692307692
+    },
+    "previous_week": {
+      "tp": 62,
+      "fp": 7,
+      "fn": 3,
+      "tn": 576,
+      "precision": 0.8985507246376812,
+      "recall": 0.9538461538461539
+    }
+  },
+  "counts": {
+    "readings": 990,
+    "gaps": 18,
+    "resets": 18,
+    "budget": 28,
+    "obligations": 36,
+    "jobs_closed": 164,
+    "evaluated": 648,
+    "audit_events": 1992
+  },
+  "integrity": true,
+  "seconds": 0.156
+}

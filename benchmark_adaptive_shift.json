@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "seed": 82722,
+  "scenarios_per_regime": 200,
+  "regimes": {
+    "observed_improvement": {
+      "shift_improving": 200,
+      "base_abs_net_error": 6630,
+      "worst_abs_net_error": 18397,
+      "adaptive_abs_net_error": 2686
+    },
+    "observed_deterioration": {
+      "shift_deteriorating": 200,
+      "base_abs_net_error": 24506,
+      "worst_abs_net_error": 1073,
+      "adaptive_abs_net_error": 932
+    },
+    "stable": {
+      "shift_none": 200,
+      "base_abs_net_error": 16421,
+      "worst_abs_net_error": 2079,
+      "adaptive_abs_net_error": 2012
+    },
+    "transient_latest": {
+      "shift_none": 200,
+      "base_abs_net_error": 16414,
+      "worst_abs_net_error": 9576,
+      "adaptive_abs_net_error": 2767
+    },
+    "unseen_shift": {
+      "shift_none": 200,
+      "base_abs_net_error": 24501,
+      "worst_abs_net_error": 17018,
+      "adaptive_abs_net_error": 18539
+    }
+  }
+}

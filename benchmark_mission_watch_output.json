@@ -1,0 +1,457 @@
+{
+  "synthetic": true,
+  "reused_fixtures": true,
+  "browser_resume_calls": 0,
+  "runner": "event watch + local responsibility worker",
+  "event_triggered_missions": 26,
+  "trigger_events": 96,
+  "followups": 2,
+  "cases": [
+    {
+      "seed": "23119",
+      "kind": "clean",
+      "status": "awaiting_review",
+      "reason": null,
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "audit_events": 66,
+      "chain_valid": true,
+      "review_incident": "d236697ad0d68112d14243607974d8a7ae1ef31f7d51283b87d72a41f2a5e8a0"
+    },
+    {
+      "seed": "23119",
+      "kind": "duplicate",
+      "status": "awaiting_review",
+      "reason": null,
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "audit_events": 66,
+      "chain_valid": true,
+      "review_incident": "04e3abc33b07ab7501063e4b9793abfce36d4f950c12bd5acd92fdfa8d9c1ab9"
+    },
+    {
+      "seed": "23119",
+      "kind": "conflict",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "missing",
+      "status": "blocked",
+      "reason": "missing monthly metrics",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "wrong_unit",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "foreign_scope",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "broken_pdf",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "formula",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "no_budget",
+      "status": "blocked",
+      "reason": null,
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 60,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "stale",
+      "status": "blocked",
+      "reason": "mission data changed; start a fresh task",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": "885da8cb500185bc3a50cbbebdc65919e7dce056ce29bb29535512ecfe0b62b1",
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 68,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "wrong_period",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "23119",
+      "kind": "bad_value",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "clean",
+      "status": "awaiting_review",
+      "reason": null,
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "audit_events": 66,
+      "chain_valid": true,
+      "review_incident": "5dc49669b4d52ea36f81f3af5e7e2df046aafe68f0ac8df21d0bd54873c391fc"
+    },
+    {
+      "seed": "52913",
+      "kind": "duplicate",
+      "status": "awaiting_review",
+      "reason": null,
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "audit_events": 66,
+      "chain_valid": true,
+      "review_incident": "163cb48346c5f6ac95ab2da13f37ad4b08cfc5ebbd1b1c5d2d08b4d809ce870a"
+    },
+    {
+      "seed": "52913",
+      "kind": "conflict",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "missing",
+      "status": "blocked",
+      "reason": "missing monthly metrics",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "wrong_unit",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "foreign_scope",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "broken_pdf",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "formula",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "no_budget",
+      "status": "blocked",
+      "reason": null,
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 60,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "stale",
+      "status": "blocked",
+      "reason": "mission data changed; start a fresh task",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": "43c073a02d8971881793c058adc05d398d0d8fd35f6bec98eaa0f0d04a0a1f6b",
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 68,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "wrong_period",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    },
+    {
+      "seed": "52913",
+      "kind": "bad_value",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "checkpoints": 5,
+      "source_count": 4,
+      "trigger_events": 4,
+      "followup": null,
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 59,
+      "chain_valid": true,
+      "review_incident": null
+    }
+  ],
+  "total": 24,
+  "files": 96,
+  "checkpoints": 120,
+  "approved_reviews": 4,
+  "blocked": 20,
+  "closed": 76,
+  "audit_events": 1464,
+  "chain_valid": true,
+  "real_model_calls": 0,
+  "elapsed_s": 6.536
+}

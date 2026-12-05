@@ -1,0 +1,103 @@
+{
+  "totals": {
+    "nodes": 1704,
+    "edges": 4580,
+    "assigned": 280,
+    "files": 20,
+    "records": 1120,
+    "cases": 280,
+    "unlinked": 185,
+    "intake_issues": 15,
+    "audit_events": 620
+  },
+  "reasons": {
+    "ambiguous": 70,
+    "identity_confirmation": 105,
+    "conflict": 70,
+    "missing": 35
+  },
+  "batches": [
+    {
+      "seed": "1731",
+      "cases": 56,
+      "audit_valid": true,
+      "overview": {
+        "kultura": {
+          "assigned": 17
+        },
+        "turizmus": {
+          "assigned": 16
+        },
+        "varos": {
+          "assigned": 23
+        }
+      }
+    },
+    {
+      "seed": "2909",
+      "cases": 56,
+      "audit_valid": true,
+      "overview": {
+        "kultura": {
+          "assigned": 18
+        },
+        "turizmus": {
+          "assigned": 27
+        },
+        "varos": {
+          "assigned": 11
+        }
+      }
+    },
+    {
+      "seed": "4817",
+      "cases": 56,
+      "audit_valid": true,
+      "overview": {
+        "kultura": {
+          "assigned": 23
+        },
+        "turizmus": {
+          "assigned": 19
+        },
+        "varos": {
+          "assigned": 14
+        }
+      }
+    },
+    {
+      "seed": "6011",
+      "cases": 56,
+      "audit_valid": true,
+      "overview": {
+        "kultura": {
+          "assigned": 21
+        },
+        "turizmus": {
+          "assigned": 15
+        },
+        "varos": {
+          "assigned": 20
+        }
+      }
+    },
+    {
+      "seed": "7927",
+      "cases": 56,
+      "audit_valid": true,
+      "overview": {
+        "kultura": {
+          "assigned": 19
+        },
+        "turizmus": {
+          "assigned": 23
+        },
+        "varos": {
+          "assigned": 14
+        }
+      }
+    }
+  ],
+  "seconds": 3.866,
+  "llm_calls": 0
+}

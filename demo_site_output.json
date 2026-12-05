@@ -1,0 +1,306 @@
+{
+  "id": "005972208be2a7a70dd1518f7b6101a6a5117fad54dbb7f2214cbe4974fc547c",
+  "owner": "c",
+  "request": {
+    "assumptions": null,
+    "at": 3,
+    "files": [
+      {
+        "name": "bath.csv",
+        "period": "2026-11",
+        "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+      },
+      {
+        "name": "bath.csv",
+        "period": "2026-10",
+        "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+      }
+    ],
+    "intent": "site_analysis",
+    "parent": null,
+    "period": "2026-11",
+    "resolution": "site_scope",
+    "site": "bath",
+    "suggestion": null,
+    "text": "2026-11: hogyan lehetne gazdaságosabban működtetni a Sárkányfürdőt"
+  },
+  "result": {
+    "as_of": 3,
+    "data": {
+      "site_report": {
+        "action_authorized": false,
+        "budget_gap_huf": -394603,
+        "cost_bridge": {
+          "basis": "arithmetic_only_unverified_imports",
+          "causal_attribution": false,
+          "components_huf": {
+            "energy": 82423,
+            "maintenance": 0,
+            "other_residual": 0
+          },
+          "total_delta_huf": 82423
+        },
+        "current": {
+          "batches": [
+            "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20"
+          ],
+          "conflicts": {},
+          "facts": {
+            "energy_cost": {
+              "sources": [
+                {
+                  "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+                  "row": 3,
+                  "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 694644
+            },
+            "maintenance_cost": {
+              "sources": [
+                {
+                  "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+                  "row": 4,
+                  "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 221785
+            },
+            "operating_budget": {
+              "sources": [
+                {
+                  "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+                  "row": 6,
+                  "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 2500000
+            },
+            "operating_cost": {
+              "sources": [
+                {
+                  "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+                  "row": 2,
+                  "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 2105397
+            },
+            "revenue": {
+              "sources": [
+                {
+                  "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+                  "row": 5,
+                  "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 4000000
+            },
+            "security_required": {
+              "sources": [
+                {
+                  "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+                  "row": 7,
+                  "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "minute",
+              "value": 60
+            },
+            "security_verified": {
+              "sources": [
+                {
+                  "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+                  "row": 8,
+                  "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "minute",
+              "value": 50
+            },
+            "visits": {
+              "sources": [
+                {
+                  "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+                  "row": 9,
+                  "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "count",
+              "value": 100
+            }
+          },
+          "issues": [],
+          "missing": [],
+          "org": "tourism",
+          "period": "2026-11",
+          "site": "bath"
+        },
+        "evidence_gaps": [
+          "measured_service_quality",
+          "verified_allocation_and_contract_terms",
+          "causal_evidence"
+        ],
+        "guard_gap_minutes": 10,
+        "name": "Sárkány Wellness és Gyógyfürdő",
+        "open_jobs": [],
+        "operating_balance_huf": 1894603,
+        "period": "2026-11",
+        "previous": {
+          "batches": [
+            "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d"
+          ],
+          "conflicts": {},
+          "facts": {
+            "energy_cost": {
+              "sources": [
+                {
+                  "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+                  "row": 3,
+                  "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 612221
+            },
+            "maintenance_cost": {
+              "sources": [
+                {
+                  "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+                  "row": 4,
+                  "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 221785
+            },
+            "operating_budget": {
+              "sources": [
+                {
+                  "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+                  "row": 6,
+                  "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 2500000
+            },
+            "operating_cost": {
+              "sources": [
+                {
+                  "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+                  "row": 2,
+                  "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 2022974
+            },
+            "revenue": {
+              "sources": [
+                {
+                  "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+                  "row": 5,
+                  "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "HUF",
+              "value": 4000000
+            },
+            "security_required": {
+              "sources": [
+                {
+                  "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+                  "row": 7,
+                  "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "minute",
+              "value": 60
+            },
+            "security_verified": {
+              "sources": [
+                {
+                  "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+                  "row": 8,
+                  "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "minute",
+              "value": 50
+            },
+            "visits": {
+              "sources": [
+                {
+                  "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+                  "row": 9,
+                  "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+                }
+              ],
+              "status": "unverified_import",
+              "unit": "count",
+              "value": 100
+            }
+          },
+          "issues": [],
+          "missing": [],
+          "org": "tourism",
+          "period": "2026-10",
+          "site": "bath"
+        },
+        "savings_proven": false,
+        "scope": "explicit_site_only",
+        "service_quality_proven": false,
+        "site": "bath"
+      }
+    },
+    "intent": "site_analysis",
+    "mode": "sandbox",
+    "payment_authorized": false,
+    "status": "complete",
+    "steps": [
+      {
+        "sources": [
+          {
+            "batch": "b6e3ebf71b3e353d879104f1ddee96a8a41842bdcca38534df350794d8fade20",
+            "name": "bath.csv",
+            "period": "2026-11",
+            "sha256": "db7f54337192a19fe03be247bec10aaf010c3671bb7c6a71dd06e1d45edf4d50"
+          },
+          {
+            "batch": "bb45f57014268d86db0a6e72b4435dfd4550d4520aef20fdcf10707a3c230c6d",
+            "name": "bath.csv",
+            "period": "2026-10",
+            "sha256": "30346a5c4f2e198b968b6b20513ecdead490435679b28055a49bd174d655e617"
+          }
+        ],
+        "step": "stage_site_documents"
+      },
+      {
+        "hash": "81a7dcc259f14e3686c71b5cf6fe05dbabf317724bc32973cc46c21f19cb0143",
+        "step": "analyze_site"
+      }
+    ]
+  },
+  "approval": null
+}

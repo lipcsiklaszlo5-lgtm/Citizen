@@ -1,0 +1,16 @@
+# Citizen V0.15 — Nyírbátor Reference Implementation
+Data Daynamic · 2026-12-05 · Python/SQLite research prototype
+
+## Run offline
+`python -m pytest -q` (322 passed in 6.83s, including 308 inherited tests)
+`python build_nyirbator_profile.py` regenerates the curated profile.
+`python nyirbator_reference.py` runs an explicitly synthetic demonstration. See `benchmark_nyirbator.json`.
+
+## Public reference
+`nyirbator_public.json` contains 17 organizational records, 13 facility/location records, 14 process candidates and 19 historical numeric indicators, with source keys and PDF page references. The 11 source URLs include discovery/index pages and specific documents. The profile is a hand-curated, incomplete snapshot, not an official exhaustive chart or automatic web ingestion. The organizational relations are modeling assumptions where the public listings do not establish hierarchy. Current published tourism operator supersedes earlier product assumptions; the SZMSZ amendment proposal is explicitly not confirmed adopted authority. No staff identities, individual debtor records, guest records, or surveillance data. The November 5 budget amendment is appropriation data, not cash availability. Historical arrears are not current balances. Approximate historical figures are marked. The older `nyirbator.json` is the original synthetic kernel model, retained for regressions, not the public profile.
+
+## Integration
+`install_public` stores a version-reviewed, hashed profile in the kernel database, with no actors, model permissions, active assets, or operational jobs. `make_demo` separately provisions synthetic actor roles, routing rules, resources, tariffs, meter values, inspection deadline and service targets. It uses public organization/site identifiers but demo permissions do not represent real authorization. `run` exercises FacilityOps, PredictionOps, Dispatch, UrbanOps and UnifiedCity with nine closed synthetic jobs, eight work receipts, 144 audit events and valid chain. In particular it demonstrates a dependent waste check/removal, shared maintenance requests, tourism work and a finance reconciliation task. The latter is a task routing demonstration, not a real ledger reconciliation. No network, LLM or GPU. Default priority scheduling used, optimized scheduler retained as experimental. No live actions, messages, external systems, equipment or payments. No evidence that physical work was done.
+
+## Next inputs
+Actual meter inventory/history, tariffs, contracts and approved due dates, authorized staff/skills and shifts, accounting and payment export, jurisdiction/routing rules, approved data-sharing agreements, actual security and tourism administration workflows, current adopted SZMSZ, and existing report interface/export. Never infer these from public annual summaries. Before deployment add authenticated role administration, protected audit anchor, approved retention/security policies, concurrency and real pilot verification. The existing public web form is a candidate intake source, not a connected API. No live savings estimate, legal compliance attestation or technological moat claim. No new mixed-document intake benchmark; older mixed-file tests remain in the suite.

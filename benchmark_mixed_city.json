@@ -1,0 +1,475 @@
+{
+  "seed": 23119,
+  "synthetic": true,
+  "cases": [
+    {
+      "kind": "clean",
+      "expected": "review_queued",
+      "status": "review_queued",
+      "reason": "",
+      "current_facts": 7,
+      "issues": 0,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "energy_cost",
+          "current": 2925,
+          "previous": 2193,
+          "delta": 732,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "security_coverage_review",
+          "review_only": true,
+          "difference_minutes": 10,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "audit_events": 57,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "duplicate",
+      "expected": "review_queued",
+      "status": "review_queued",
+      "reason": "",
+      "current_facts": 7,
+      "issues": 0,
+      "conflicts": 0,
+      "duplicates": 1,
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "energy_cost",
+          "current": 2168,
+          "previous": 1626,
+          "delta": 542,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "security_coverage_review",
+          "review_only": true,
+          "difference_minutes": 10,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "contract_review",
+        "municipal_cleanup"
+      ],
+      "audit_events": 57,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "conflict",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "current_facts": 6,
+      "issues": 0,
+      "conflicts": 1,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 0,
+          "current_conflicts": [
+            "energy_cost"
+          ],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        },
+        {
+          "kind": "security_coverage_review",
+          "review_only": true,
+          "difference_minutes": 10,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 50,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "missing",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "missing monthly metrics",
+      "current_facts": 6,
+      "issues": 0,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "energy_cost",
+          "current": 2099,
+          "previous": 1574,
+          "delta": 525,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "security_coverage_review",
+          "review_only": true,
+          "difference_minutes": 10,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 50,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "wrong_unit",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "current_facts": 5,
+      "issues": 1,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 1,
+          "current_conflicts": [],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 50,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "foreign_scope",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "current_facts": 5,
+      "issues": 1,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 1,
+          "current_conflicts": [],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 50,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "broken_pdf",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "current_facts": 4,
+      "issues": 2,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 2,
+          "current_conflicts": [],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 50,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "formula",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "current_facts": 5,
+      "issues": 2,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 2,
+          "current_conflicts": [],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 50,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "no_budget",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "not a reviewable plan",
+      "current_facts": 7,
+      "issues": 0,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "energy_cost",
+          "current": 2483,
+          "previous": 1862,
+          "delta": 621,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "budget_review",
+          "review_only": true,
+          "difference_huf": 1000,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "security_coverage_review",
+          "review_only": true,
+          "difference_minutes": 10,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 51,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "stale",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "current_facts": 7,
+      "issues": 0,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "increase_review",
+          "review_only": true,
+          "metric": "energy_cost",
+          "current": 2250,
+          "previous": 1687,
+          "delta": 563,
+          "threshold_pct": 20,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "security_coverage_review",
+          "review_only": true,
+          "difference_minutes": 10,
+          "confidence": "unverified_inputs"
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 52,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "wrong_period",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "current_facts": 5,
+      "issues": 1,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 1,
+          "current_conflicts": [],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 50,
+      "chain_valid": true,
+      "correct": true
+    },
+    {
+      "kind": "bad_value",
+      "expected": "blocked",
+      "status": "blocked",
+      "reason": "source quality review required",
+      "current_facts": 4,
+      "issues": 1,
+      "conflicts": 0,
+      "duplicates": 0,
+      "findings": [
+        {
+          "kind": "data_quality_review",
+          "review_only": true,
+          "current_errors": 1,
+          "current_conflicts": [],
+          "prior_errors": 0,
+          "prior_conflicts": []
+        },
+        {
+          "kind": "contract_reconciliation_review",
+          "review_only": true,
+          "count": 1,
+          "reserve_huf": 3500
+        }
+      ],
+      "closed": [
+        "municipal_review",
+        "security_maintenance",
+        "municipal_cleanup"
+      ],
+      "audit_events": 50,
+      "chain_valid": true,
+      "correct": true
+    }
+  ],
+  "files": 48,
+  "correct": 12,
+  "audit_events": 617,
+  "closed": 38,
+  "live_actions": 0
+}

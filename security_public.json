@@ -1,0 +1,28 @@
+{
+ "city":"Nyírbátor", "version":"0.16", "mode":"reference_only",
+ "sources":{
+  "szmsz_2025":"https://nyirbator.hu/app/webroot/images/uploads/files/16%202025%20%28II_26_%29%202025_%20%C3%A9vi%20PH%20SZMSZ%20m%C3%B3dos%C3%ADt%C3%A1s%281%29.PDF",
+  "field_report":"https://nyirbator.hu/app/webroot/images/uploads/files/2_%20napirend%20Besz%C3%A1mol%C3%B3%20a%20mezei%20%C5%91rszolg%C3%A1lat%202025.pdf",
+  "tourism_plan":"https://nyirbator.hu/app/webroot/images/uploads/files/157%202025%20%28XI_26_%29%20a%20Ny%C3%ADrb%C3%A1tori%20Sport%20%C3%A9s%20Turisztikai%20Nonprofit%20Korl%C3%A1tolt%20Felel%C5%91ss%C3%A9g%C5%B1%20T%C3%A1rsas%C3%A1g%281%29.pdf",
+  "private_security_law":"https://njt.jog.gov.hu/jogszabaly/2005-133-00-00.0",
+  "municipal_enforcement_law":"https://njt.jog.gov.hu/jogszabaly/2012-120-00-00",
+  "public_space_law":"https://njt.jog.gov.hu/jogszabaly/1999-63-00-00"
+ },
+ "public_functions":[
+  {"id":"public_safety","parent":"authority","name":"Közbiztonsági Csoport","source":"field_report","page":1},
+  {"id":"public_space","parent":"public_safety","name":"Közterület-felügyelet","source":"szmsz_2025","page":14},
+  {"id":"field_guard","parent":"public_safety","name":"Mezei őrszolgálat","source":"field_report","page":1},
+  {"id":"dispatch","parent":"public_safety","name":"Diszpécseri funkció (funkcionális kapcsolat)","source":"field_report","page":2},
+  {"id":"camera_admin","parent":"public_safety","name":"Térfigyelési üzemeltetés (funkció)","source":"szmsz_2025","page":15},
+  {"id":"office_support","parent":"office","name":"Hivatali Ellátó Szervezet","source":"szmsz_2025","page":15},
+  {"id":"security_provider","parent":null,"name":"Szerződéses vagyonvédelem (külső szereplő)","source":"tourism_plan","page":12}
+ ],
+ "metrics":{"period":"2025","source":"field_report","page":5,"total":236,"counts":{"illegal_waste":20,"illegal_logging":12,"animal_carcass":13,"fire_ban":8,"unauthorized_fishing":4,"ragweed":19,"vehicle_checks":71,"logging_permit_checks":88,"other":1}},
+ "workflow_candidates":[
+  {"id":"municipal_dispatch","status":"review_only","source":"field_report","page":2,"missing":["approved_routing","identity","data_sharing"]},
+  {"id":"waste_coordination","status":"review_only","source":"field_report","page":5,"missing":["approved_routing","jurisdiction","completion_requirements"]},
+  {"id":"camera_event_reference","status":"review_only","source":"szmsz_2025","page":15,"missing":["lawful_basis","retention","access_policy"]},
+  {"id":"contracted_guard_service","status":"review_only","source":"tourism_plan","page":12,"missing":["current_contract","site_authorizations","service_instructions"]}
+ ],
+ "notes":["2025 documents establish historical functions; current operative rules and contracts not verified. No personnel, patrol schedules, camera positions or live permissions imported.","Key handover, shift handover, visitor and contractor workflows are product hypotheses based on user-reported context; not public-source facts.","No sanctions, person scoring, biometric identification, tracking or emergency dispatch. Human-approved administrative coordination only."]
+}

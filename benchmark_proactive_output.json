@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "rounds": 30,
+  "watches": 4,
+  "reports": 120,
+  "unique_reports": 120,
+  "matched_event_references": 210,
+  "source_imports": 90,
+  "security_maintenance_events": 30,
+  "municipal_waste_events": 30,
+  "contract_confirmations": 30,
+  "quiet_ticks_without_duplicate": 30,
+  "audit_events": 754,
+  "chain_valid": true,
+  "new_jobs_from_watches": 0,
+  "upstream_routed_jobs": 90,
+  "elapsed_s": 0.368,
+  "real_model_calls": 0
+}

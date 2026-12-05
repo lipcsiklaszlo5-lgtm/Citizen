@@ -1,0 +1,21 @@
+{
+  "city": "Nyírbátor",
+  "period": "2026",
+  "kind": "original_annual_budget_appropriation",
+  "as_of": "2026-03-04",
+  "document": "8/2026. (III.04.) önkormányzati rendelet, 1. § (1)",
+  "source": "https://nyirbator.hu/app/webroot/images/uploads/files/8%202026%20%28III_04_%29%20Ny%C3%ADrb%C3%A1tor%20V%C3%A1ros%20%C3%96nkorm%C3%A1nyzata%202026_%20%C3%A9vi%20k%C3%B6lts%C3%A9gvet%C3%A9s%C3%A9r%C5%91l%20%C3%A9s%20a%20k%C3%B6lts%C3%A9gvet%C3%A9s%20v%C3%A9grehajt%C3%A1s%C3%A1nak%20%282%29.pdf#page=1",
+  "unit": "HUF",
+  "revenue": 9511241275,
+  "expense": 11516702965,
+  "deficit": 2005461690,
+  "operating_deficit": 14853671,
+  "capital_deficit": 1990608019,
+  "financing_revenue": 2515000000,
+  "financing_expense": 509538310,
+  "total_revenue": 12026241275,
+  "total_expense": 12026241275,
+  "actuals": null,
+  "latest_amended_budget_verified": false,
+  "provenance": "Manually transcribed from the published original decree, page 1; not live or monthly actuals."
+}

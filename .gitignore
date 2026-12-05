@@ -24,3 +24,6 @@ __pycache__/
 *.log
 *.zip
 *.bak
+
+# Patch backups
+*.pre-*

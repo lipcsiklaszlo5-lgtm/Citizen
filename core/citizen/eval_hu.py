@@ -41,16 +41,26 @@ def _matches(spec: dict, expected: dict) -> list[str]:
     return problems
 
 
-def run_eval(tenant: dict, parse_fn=None, cases: list[dict] | None = None) -> dict:
+def run_eval(tenant: dict, parse_fn=None, cases: list[dict] | None = None,
+             delay: float = 0.0) -> dict:
     parse_fn = parse_fn or (lambda s: parse_hu(s, tenant, today=EVAL_DATE))
     cases = cases if cases is not None else load_cases()
     by_category: dict[str, list[bool]] = defaultdict(list)
     failures = []
-    for case in cases:
+    import time as _time
+    for index, case in enumerate(cases):
+        if delay and index:
+            _time.sleep(delay)
         try:
             spec = parse_fn(case["sentence"])
             clarified = False
-        except ClarificationNeeded:
+        except Exception as error:  # provider failure is a failed case, not a crash
+            if type(error).__name__ != "ClarificationNeeded":
+                by_category[case["category"]].append(False)
+                failures.append({"id": case["id"], "category": case["category"],
+                                 "sentence": case["sentence"],
+                                 "problems": [f"provider hiba: {error}"]})
+                continue
             spec, clarified = {}, True
         if case["clarification"]:
             ok = clarified
@@ -85,6 +95,7 @@ def main() -> None:
     parser.add_argument("--llm-port", type=int)
     parser.add_argument("--llm-model", default="qwen3-4b")
     parser.add_argument("--gemini", action="store_true")
+    parser.add_argument("--delay", type=float, default=0.0)
     args = parser.parse_args()
     tenant = load_tenant()
     if args.gemini:
@@ -93,12 +104,12 @@ def main() -> None:
         if provider is None:
             raise SystemExit("Állítsd be: CITIZEN_LLM_PROVIDER=gemini "
                              "és CITIZEN_GEMINI_API_KEY")
-        result = run_eval(tenant, parse_fn=lambda s: provider.propose_taskspec(s, tenant))
+        result = run_eval(tenant, parse_fn=lambda s: provider.propose_taskspec(s, tenant), delay=args.delay)
         label = f"Gemini ({provider.model})"
     elif args.llm_port:
         from .llm_adapter import LocalLlmProvider
         provider = LocalLlmProvider(port=args.llm_port, model=args.llm_model)
-        result = run_eval(tenant, parse_fn=lambda s: provider.propose_taskspec(s, tenant))
+        result = run_eval(tenant, parse_fn=lambda s: provider.propose_taskspec(s, tenant), delay=args.delay)
         label = f"LLM ({args.llm_model})"
     else:
         result = run_eval(tenant)

@@ -14,6 +14,7 @@ import json
 import os
 import re
 import ssl
+import time
 
 from .contracts import ContractError, validate
 from .llm_adapter import SYSTEM, LlmUnavailable
@@ -82,6 +83,10 @@ class GeminiProvider:
             raise LlmUnavailable(f"Gemini nem elérhető: {error}")
         finally:
             connection.close()
+        if response.status == 429:
+            raise LlmUnavailable(
+                "Gemini HTTP 429: kvóta/rate limit. Várj, vagy használj "
+                "--delay kapcsolót, illetve fizetős projektet.")
         if response.status != 200:
             raise LlmUnavailable(f"Gemini HTTP {response.status}")
         try:

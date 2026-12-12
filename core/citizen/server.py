@@ -16,6 +16,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from .app import EXAMPLES, ask, load_tenant
 from .auth import AuthError, AuthStore
 from .data_engineer import import_csv, import_xlsx
+from .document_import import (document_summary_hu, extract_docx_text)
+from .pdf_import import extract_pdf_text
 from .data_quality import quality_report, quality_summary_hu
 from .frontline import Frontline
 from .kernel import Kernel, Rejected
@@ -142,7 +144,19 @@ class Handler(BaseHTTPRequestHandler):
                     raise AuthError("Ehhez a művelethez vezetői jogosultság kell.")
                 name = str(payload.get("file_name", "import.csv"))
                 data = base64.b64decode(payload.get("content_base64", ""))
-                result = import_xlsx(name, data) if name.lower().endswith(".xlsx") \
+                lowered = name.lower()
+                if lowered.endswith((".pdf", ".docx")):
+                    extracted = extract_pdf_text(data) \
+                        if lowered.endswith(".pdf") \
+                        else extract_docx_text(data)
+                    summary = document_summary_hu(name, extracted)
+                    self._json(200, {"stored": 0, "document": summary,
+                                     "quarantine_hu":
+                                         [summary["issue_hu"]]
+                                         if summary["issue_hu"] else [],
+                                     "dropped_pii_columns": []})
+                    return
+                result = import_xlsx(name, data) if lowered.endswith(".xlsx") \
                     else import_csv(name, data)
                 stored = _records.save_import(result.records)
                 quality = quality_report(result.records)

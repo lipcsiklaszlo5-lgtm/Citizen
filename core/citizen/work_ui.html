@@ -120,7 +120,7 @@ button.ghost{background:#e8e8ed;color:#1d1d1f}
  </div>
  <div id="composer">
   <button id="plus" title="Fájl csatolása" onclick="document.getElementById('file').click()">+</button>
-  <input id="file" type="file" accept=".csv,.xlsx" hidden>
+  <input id="file" type="file" multiple accept=".csv,.xlsx,.pdf,.docx" hidden>
   <textarea id="q" rows="1" placeholder="Írj feladatot a Citizennek..."></textarea>
   <button id="send" onclick="sendFromBox()">↑</button>
  </div>
@@ -225,7 +225,8 @@ function botCard(data){
  $('stream').scrollTop=$('stream').scrollHeight;return div;}
 async function sendText(text){
  if(!token)return;lastSentence=text;addMsg(text,'user');audit('Kérés: '+text);
- const [s,d]=await api('/api/ask','POST',{sentence:text});botCard(d);
+ const note=working('Citizen dolgozik');
+ const [s,d]=await api('/api/ask','POST',{sentence:text});note.remove();botCard(d);
  if(d.report_hu){$('report').textContent=d.report_hu;tab('report');loadMap();}
 }
 function sendFromBox(){const text=$('q').value.trim();if(!text)return;$('q').value='';sendText(text);}
@@ -237,21 +238,33 @@ async function chipBrief(){
  addMsg('Készíts reggeli helyzetképet 2026-11 hónapra','user');
  const [s,d]=await api('/api/frontline/brief','GET');botCard(d);
  if(d.brief_hu){$('report').textContent=d.brief_hu;tab('report');}}
-async function importFile(file){
- if(!file||!token)return;
+function working(label){
+ const div=document.createElement('div');div.className='msg bot working';
+ div.textContent=label+' …';$('stream').appendChild(div);
+ $('stream').scrollTop=$('stream').scrollHeight;return div;}
+async function importFile(file,progress){
  const buf=await file.arrayBuffer();let bin='';
- new Uint8Array(buf).forEach(b=>bin+=String.fromCharCode(b));
+ const bytes=new Uint8Array(buf);
+ for(let i=0;i<bytes.length;i+=32768)
+  bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+32768));
  const [s,d]=await api('/api/import','POST',
   {file_name:file.name,content_base64:btoa(bin)});
- addMsg('Import: '+file.name,'user');
- botCard({report_hu:'Tárolt sorok: '+(d.stored??'-')+
+ const doc=d.document?d.document.summary_hu+'\n':'';
+ botCard({report_hu:doc+'Tárolt sorok: '+(d.stored??'-')+
   '\nKarantén: '+((d.quarantine_hu||[]).join('\n')||'nincs')+
   '\nEldobott PII oszlopok: '+((d.dropped_pii_columns||[]).join(', ')||'nincs')});
  audit('Import: '+file.name+', tárolt: '+(d.stored??'-'));}
-$('file').addEventListener('change',e=>importFile(e.target.files[0]));
+async function importFiles(files){
+ const list=[...files];if(!list.length||!token)return;
+ addMsg('Import: '+list.map(f=>f.name).join(', '),'user');
+ for(let i=0;i<list.length;i++){
+  const note=working('Feldolgozás '+(i+1)+'/'+list.length+': '+list[i].name);
+  try{await importFile(list[i]);}finally{note.remove();}}
+ audit('Import kész: '+list.length+' fájl');}
+$('file').addEventListener('change',e=>importFiles(e.target.files));
 document.addEventListener('dragover',e=>e.preventDefault());
 document.addEventListener('drop',e=>{e.preventDefault();
- importFile(e.dataTransfer.files[0]);});
+ importFiles(e.dataTransfer.files);});
 function openEvent(){$('eventmodal').style.display='flex';}
 function closeEvent(){$('eventmodal').style.display='none';}
 async function submitEvent(){

@@ -27,7 +27,10 @@ def energy_report_hu(tenant_name: str, period: str, anomalies: list[dict],
             lines.append(
                 f"- {item['site']}: {format_value(item['value'], item.get('unit'))}, "
                 f"{percent:.0f}%-kal {direction} a telephely mediánjánál "
-                f"({format_value(item['median'], item.get('unit'))}). "
+                f"({format_value(item['median'], item.get('unit'))})"
+                + (f", módosított z-score: {item['modified_z']}"
+                   if item.get("modified_z") is not None else "")
+                + f". Módszer: {item.get('method', 'median_deviation')}. "
                 f"Forrás: {item['lineage']['file']}, {item['lineage']['row']}. sor.")
     else:
         lines.append("Kiemelt eltérés nem található a vizsgált időszakban.")
@@ -43,7 +46,12 @@ def energy_report_hu(tenant_name: str, period: str, anomalies: list[dict],
             lines.append(
                 f"- {row['site']}: jelenleg {format_value(row['current'], row.get('unit'))}, "
                 f"szimulált érték {format_value(row['simulated'], row.get('unit'))} "
-                f"({format_value(row['difference'], row.get('unit'))} eltérés).")
+                f"({format_value(row['difference'], row.get('unit'))} eltérés)"
+                + (f", Monte Carlo sáv p10–p90: "
+                   f"{format_value(row['p10'], row.get('unit'))} – "
+                   f"{format_value(row['p90'], row.get('unit'))}"
+                   if row.get("p10") is not None else "")
+                + ".")
     lines.append("")
     lines.append("Minden szám determinisztikus számítás eredménye, forrás-sorra "
                  "visszavezethető. A döntés emberi jóváhagyást igényel.")

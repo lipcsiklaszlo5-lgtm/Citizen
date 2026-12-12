@@ -23,6 +23,11 @@ from .report import energy_report_hu
 from .task_engine import ClarificationNeeded
 
 DEMO_CSV = """Telephely;Időszak;Mutató;Érték;Mértékegység
+sárkány fürdő;2026-04;energia;1180;ezer Ft
+sárkány fürdő;2026-05;energia;1210;ezer Ft
+sárkány fürdő;2026-06;energia;1195;ezer Ft
+sárkány fürdő;2026-07;energia;1220;ezer Ft
+sárkány fürdő;2026-08;energia;1205;ezer Ft
 sárkány fürdő;2026-09;energia;1200;ezer Ft
 sárkány fürdő;2026-10;energia;1250;ezer Ft
 sárkány fürdő;2026-11;energia;2400;ezer Ft

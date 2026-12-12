@@ -85,3 +85,10 @@ kell), nincs migráció/mentés/valódi térkép/offline PWA.
   koordináta nélküli telephely külön listában, nem kitalált pozícióval.
 - `citizen/pdf_import.py` — szöveges PDF kinyerése lineage-hash-sel;
   szkennelt PDF karanténüzenetet kap, OCR később cserélhető rétegként.
+
+## Production keményítés
+
+- Bejelentkezési korlátozás: 5 sikertelen próbálkozás után 15 perc zárolás.
+- `GET /health` állapotvégpont üzemeltetési ellenőrzéshez.
+- `citizen/backup.py` — SQLite online mentés hash-sel és
+  integritás-ellenőrzéssel.

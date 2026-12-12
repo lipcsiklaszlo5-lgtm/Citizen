@@ -48,6 +48,8 @@ class AuthStore:
               id TEXT PRIMARY KEY, role TEXT, password_hash TEXT);
             CREATE TABLE IF NOT EXISTS sessions(
               token_hash TEXT PRIMARY KEY, user_id TEXT, expires INTEGER);
+            CREATE TABLE IF NOT EXISTS login_attempts(
+              user_id TEXT, attempted_at INTEGER, success INTEGER);
             """)
 
     def create_user(self, user_id: str, role: str, password: str) -> dict:
@@ -61,10 +63,23 @@ class AuthStore:
         return {"id": user_id, "role": role}
 
     def login(self, user_id: str, password: str) -> str:
+        now = int(time.time())
+        failures = self.db.execute(
+            "SELECT COUNT(*) FROM login_attempts WHERE user_id=? "
+            "AND success=0 AND attempted_at > ?", (user_id, now - 900)).fetchone()[0]
+        if failures >= 5:
+            raise AuthError("Túl sok sikertelen bejelentkezés. "
+                            "Próbáld újra 15 perc múlva.")
         row = self.db.execute(
             "SELECT role, password_hash FROM users WHERE id=?", (user_id,)).fetchone()
         if row is None or not verify_password(password, row[1]):
+            with self.db:
+                self.db.execute("INSERT INTO login_attempts VALUES (?,?,0)",
+                                (user_id, now))
             raise AuthError("Hibás felhasználónév vagy jelszó.")
+        with self.db:
+            self.db.execute("INSERT INTO login_attempts VALUES (?,?,1)",
+                            (user_id, now))
         token = secrets.token_urlsafe(32)
         token_hash = hashlib.sha256(token.encode()).hexdigest()
         with self.db:

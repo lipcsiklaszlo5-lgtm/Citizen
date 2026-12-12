@@ -92,6 +92,9 @@ class Handler(BaseHTTPRequestHandler):
         return json.loads(self.rfile.read(length) or b"{}")
 
     def do_GET(self):
+        if self.path == "/health":
+            self._json(200, {"status": "ok", "service": "citizen-core"})
+            return
         if self.path in ("/api/frontline/brief", "/api/map"):
             try:
                 self._actor()

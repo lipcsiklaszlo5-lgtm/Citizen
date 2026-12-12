@@ -121,3 +121,12 @@ Backend végpontok változatlanok.
 Fehér alap, SF rendszerbetűtípus, üveges fejléc, Citizen logó jobb
 felül legördülő menüvel (frissítés, helyzetkép, audit, kilépés),
 világos térkép-csempék.
+
+## Magyar eval-készlet
+
+`examples/eval_hu.jsonl` — 61 eset 11 kategóriában (alap, tagadás,
+kivétel, telephely, időszak, szimuláció, irreleváns, hiány, több mutató,
+módosítás, jelentés), rögzített eval-dátummal. `citizen/eval_hu.py`
+ugyanazzal a mércével pontozza a determinisztikus elemzőt és minden
+későbbi LLM-jelöltet; modell csak akkor kerül be, ha kategóriánként
+veri a determinisztikus alapot.

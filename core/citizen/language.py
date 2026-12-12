@@ -26,7 +26,7 @@ METRIC_STEMS = {
     "költség": ["koltseg", "kiadas"],
     "bevétel": ["arbevetel", "bevetel"],
 }
-_METRIC_EXCLUSIONS = {"hibatlan", "portal"}
+_METRIC_EXCLUSIONS = {"hibatlan", "portal", "koltsegvetes"}
 
 
 def _metrics_in(folded_text: str) -> set:
@@ -67,6 +67,10 @@ def parse_hu(sentence: str, tenant: dict, year: int | None = None,
     if year is None:
         year = today.year
     text = _fold(sentence)
+    if any(w in text for w in ("torold", "modositsd", "ird at", "frissitsd az adat")):
+        raise ClarificationNeeded(
+            "Adatmódosítást csak jóváhagyó kártyával, pontos adatokkal "
+            "rögzítek. Mit szeretnél módosítani, milyen értékre?")
     spec: dict = {"schema_version": 1, "intent": "analyze",
                   "focus_metrics": [], "exclude_metrics": [],
                   "include_sites": [], "exclude_sites": []}
@@ -164,7 +168,7 @@ def parse_hu(sentence: str, tenant: dict, year: int | None = None,
     percent = re.search(r"(\d+(?:[.,]\d+)?)\s*(?:%|szazalek)", text)
     if percent:
         value = float(percent.group(1).replace(",", "."))
-        if "csokkent" in text:
+        if "csokkent" in text or "vagas" in text:
             value = -value
         spec["parameters"] = {
             "change_percent": int(value) if value.is_integer() else value}

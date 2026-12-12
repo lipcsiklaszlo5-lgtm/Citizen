@@ -1,0 +1,76 @@
+"""Hungarian language eval: the measuring stick for every model swap.
+
+The same dataset scores the deterministic parser and any future LLM
+provider. A model is only adopted if it beats the deterministic
+baseline here, category by category, especially negation, exclusion
+and clarification behaviour.
+"""
+from __future__ import annotations
+
+import json
+from collections import defaultdict
+from datetime import date
+from pathlib import Path
+
+from .language import parse_hu
+from .task_engine import ClarificationNeeded
+
+EVAL_PATH = Path(__file__).resolve().parent.parent / "examples" / "eval_hu.jsonl"
+EVAL_DATE = date(2026, 12, 12)  # fixed, so relative periods are stable
+
+
+def load_cases(path: Path = EVAL_PATH) -> list[dict]:
+    return [json.loads(line) for line in
+            path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def _matches(spec: dict, expected: dict) -> list[str]:
+    problems = []
+    if spec.get("intent") != expected["intent"]:
+        problems.append(f"intent {spec.get('intent')} != {expected['intent']}")
+    for field in ("focus_metrics", "exclude_metrics",
+                  "include_sites", "exclude_sites"):
+        if sorted(spec.get(field, [])) != sorted(expected[field]):
+            problems.append(f"{field} {spec.get(field)} != {expected[field]}")
+    if "period" in expected and spec.get("period") != expected["period"]:
+        problems.append(f"period {spec.get('period')} != {expected['period']}")
+    if "change_percent" in expected:
+        got = spec.get("parameters", {}).get("change_percent")
+        if got != expected["change_percent"]:
+            problems.append(f"change_percent {got} != {expected['change_percent']}")
+    return problems
+
+
+def run_eval(tenant: dict, parse_fn=None, cases: list[dict] | None = None) -> dict:
+    parse_fn = parse_fn or (lambda s: parse_hu(s, tenant, today=EVAL_DATE))
+    cases = cases if cases is not None else load_cases()
+    by_category: dict[str, list[bool]] = defaultdict(list)
+    failures = []
+    for case in cases:
+        try:
+            spec = parse_fn(case["sentence"])
+            clarified = False
+        except ClarificationNeeded:
+            spec, clarified = {}, True
+        if case["clarification"]:
+            ok = clarified
+            problems = [] if ok else ["visszakérdezést vártunk, választ kaptunk"]
+        elif clarified:
+            ok, problems = False, ["választ vártunk, visszakérdezést kaptunk"]
+        else:
+            problems = _matches(spec, case["expected"])
+            ok = not problems
+        by_category[case["category"]].append(ok)
+        if not ok:
+            failures.append({"id": case["id"], "category": case["category"],
+                             "sentence": case["sentence"], "problems": problems})
+    total = sum(len(v) for v in by_category.values())
+    passed = sum(sum(v) for v in by_category.values())
+    return {
+        "total": total, "passed": passed,
+        "accuracy": round(passed / total, 4) if total else 0,
+        "by_category": {cat: {"passed": sum(v), "total": len(v),
+                              "accuracy": round(sum(v) / len(v), 4)}
+                        for cat, v in sorted(by_category.items())},
+        "failures": failures,
+    }

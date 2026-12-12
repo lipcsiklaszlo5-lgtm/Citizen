@@ -1,0 +1,22 @@
+import json
+import unittest
+from pathlib import Path
+
+from citizen.server import PAGE
+
+EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
+
+
+class TestUi(unittest.TestCase):
+    def test_page_has_all_panels(self):
+        for marker in ("Bejelentkezés", "Kérdezz magyarul", "Térkép",
+                       "Adatimport", "Terepi esemény", "Reggeli helyzetkép"):
+            self.assertIn(marker, PAGE)
+
+    def test_tenant_sites_have_coordinates(self):
+        tenant = json.loads((EXAMPLES / "tenant_nyirbator.json").read_text())
+        self.assertTrue(all("lat" in s and "lon" in s for s in tenant["sites"]))
+
+
+if __name__ == "__main__":
+    unittest.main()

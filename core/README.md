@@ -100,3 +100,9 @@ kell), nincs migráció/mentés/valódi térkép/offline PWA.
 - `citizen/migrations.py` — verziózott, idempotens séma-migráció;
   újabb adatbázist a kód elutasít, visszalépés nincs.
 - Szerver-naplózás metódus és útvonal szinten, kérés-törzs nélkül.
+
+## Vizuális felület
+
+Bejelentkezés, magyar kérdés, térképvászon telephelyekkel, adatimport,
+terepi esemény rögzítése és reggeli helyzetkép egy oldalon.
+A nyírbátori koordináták bemutató értékek, élesítés előtt pontosítandók.

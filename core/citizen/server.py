@@ -20,6 +20,8 @@ from .data_quality import quality_report, quality_summary_hu
 from .frontline import Frontline
 from .kernel import Kernel, Rejected
 from .migrations import migrate
+from .approvals import ApprovalError, ApprovalStore
+from .site_state import site_states
 from .store import RecordStore
 
 DB_PATH = os.environ.get("CITIZEN_DB", "citizen.db")
@@ -27,6 +29,7 @@ _tenant = load_tenant()
 _db = sqlite3.connect(DB_PATH, check_same_thread=False)
 _auth = AuthStore(_db, set(_tenant["roles"]))
 _records = RecordStore(_db)
+_approvals = ApprovalStore(_db)
 _model = json.loads((EXAMPLES / "model_nyirbator.json").read_text(encoding="utf-8"))
 _kernel = Kernel(_model, DB_PATH)
 _frontline = Frontline(_kernel, _tenant["name"])
@@ -91,6 +94,7 @@ class Handler(BaseHTTPRequestHandler):
                 self._json(200, {"brief_hu": _frontline.morning_brief(
                     date.today().isoformat())})
             else:
+                states = site_states(_tenant, _records.all_records())
                 features = []
                 for site in _tenant.get("sites", []):
                     if site.get("lat") is not None and site.get("lon") is not None:
@@ -98,7 +102,9 @@ class Handler(BaseHTTPRequestHandler):
                             "type": "Feature",
                             "geometry": {"type": "Point",
                                          "coordinates": [site["lon"], site["lat"]]},
-                            "properties": {"id": site["id"], "name": site["name"]}})
+                            "properties": {"id": site["id"], "name": site["name"],
+                                           "state": states.get(site["id"], {}).get("state", "green"),
+                                           "reason_hu": states.get(site["id"], {}).get("reason_hu", "")}})
                 self._json(200, {"type": "FeatureCollection", "features": features,
                                  "sites_without_coordinates": [
                                      s["id"] for s in _tenant.get("sites", [])
@@ -145,6 +151,20 @@ class Handler(BaseHTTPRequestHandler):
                                  "quality_hu": quality_summary_hu(quality),
                                  "quality_clean": quality["clean"],
                                  "dropped_pii_columns": result.dropped_pii_columns})
+                return
+            if self.path == "/api/approvals":
+                self._json(200, {"pending": _approvals.pending()})
+                return
+            if self.path == "/api/approvals/decide":
+                try:
+                    result = _approvals.decide(
+                        str(payload.get("id", "")),
+                        bool(payload.get("approve")), actor)
+                except ApprovalError as error:
+                    self._json(403, {"status": "approval_error",
+                                     "question_hu": str(error)})
+                    return
+                self._json(200, result)
                 return
             if self.path == "/api/frontline/event":
                 site = str(payload.get("site", ""))

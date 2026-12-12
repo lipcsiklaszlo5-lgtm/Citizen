@@ -273,9 +273,9 @@ async function loadMap(){
   markers.forEach(m=>m.remove());markers=[];
   const bounds=[];
   d.features.forEach(f=>{const [lon,lat]=f.geometry.coordinates;bounds.push([lat,lon]);
-   const icon=L.divIcon({className:'',html:'<div class="marker-dot" style="background:#35c759"></div>'});
+   const colors={green:'#35c759',yellow:'#ffcc00',red:'#ff3b30'};const icon=L.divIcon({className:'',html:'<div class="marker-dot" style="background:'+(colors[f.properties.state]||colors.green)+'"></div>'});
    const marker=L.marker([lat,lon],{icon}).addTo(map)
-    .bindPopup('<b>'+f.properties.name+'</b><br><button onclick="sendText(\'Vizsgáld az energiát 2026-11-ben: '+
+    .bindPopup('<b>'+f.properties.name+'</b><br>'+(f.properties.reason_hu||'')+'<br><button onclick="sendText(\'Vizsgáld az energiát 2026-11-ben: '+
      f.properties.name+'\')">Elemzés a chatben</button>');
    markers.push(marker);});
   if(bounds.length)map.fitBounds(bounds,{padding:[60,60]});

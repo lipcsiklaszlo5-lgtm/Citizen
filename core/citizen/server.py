@@ -72,6 +72,10 @@ class Handler(BaseHTTPRequestHandler):
         return json.loads(self.rfile.read(length) or b"{}")
 
     def do_GET(self):
+        if self.path == "/logo.png":
+            body = (Path(__file__).with_name("logo.png")).read_bytes()
+            self._send(200, body, "image/png")
+            return
         if self.path == "/health":
             self._json(200, {"status": "ok", "service": "citizen-core"})
             return

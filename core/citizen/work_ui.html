@@ -54,18 +54,62 @@ button.ghost{background:#1c2740}button.danger{background:#8c2b2b}
  #chat.mobileactive,#canvas.mobileactive{display:flex}
  .chips{grid-template-columns:1fr}
 }
+
+/* Apple-style light theme */
+body{background:#f5f5f7;color:#1d1d1f;
+ font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;
+ -webkit-font-smoothing:antialiased}
+header{background:rgba(251,251,253,.82);backdrop-filter:saturate(180%) blur(20px);
+ border-bottom:1px solid rgba(0,0,0,.08);color:#1d1d1f}
+#chat{border-right:1px solid rgba(0,0,0,.08);background:#fbfbfd}
+#canvas{background:#fff}
+.tabs,#mobiletoggle{background:rgba(251,251,253,.82);border-bottom:1px solid rgba(0,0,0,.08)}
+.tabs button,#mobiletoggle button{background:#e8e8ed;color:#1d1d1f}
+.tabs button.active,#mobiletoggle button.active{background:#0071e3;color:#fff}
+button{background:#0071e3;border-radius:980px;font-weight:500}
+button.ghost{background:#e8e8ed;color:#1d1d1f}
+.chip{background:#fff;border:1px solid rgba(0,0,0,.08);color:#1d1d1f;
+ border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.chip:hover{box-shadow:0 8px 28px rgba(0,0,0,.10)}
+.bot{background:#fff;border:1px solid rgba(0,0,0,.06);color:#1d1d1f;
+ box-shadow:0 4px 18px rgba(0,0,0,.04)}
+.user{background:#0071e3}
+#composer{background:rgba(251,251,253,.9);border-top:1px solid rgba(0,0,0,.08)}
+#composer textarea{background:#fff;border:1px solid rgba(0,0,0,.14);color:#1d1d1f}
+#map{background:#eef1f4}
+.modal{background:rgba(245,245,247,.72);backdrop-filter:blur(18px)}
+.box{background:#fff;border:1px solid rgba(0,0,0,.08);color:#1d1d1f;
+ box-shadow:0 22px 60px rgba(0,0,0,.16);border-radius:22px}
+.box input,.box select{background:#f5f5f7;border:1px solid rgba(0,0,0,.12);color:#1d1d1f}
+.small,.role{color:#6e6e73}
+.logo-img{width:34px;height:34px;border-radius:9px;object-fit:cover;cursor:pointer}
+.logo-wrap{position:relative;display:inline-flex;vertical-align:middle;margin-left:10px}
+.logo-menu{display:none;position:absolute;right:0;top:42px;background:rgba(255,255,255,.94);
+ backdrop-filter:blur(20px);border:1px solid rgba(0,0,0,.08);border-radius:14px;
+ box-shadow:0 18px 44px rgba(0,0,0,.16);padding:6px;min-width:190px;z-index:60}
+.logo-menu button{display:block;width:100%;text-align:left;background:transparent;color:#1d1d1f;border-radius:9px}
+.logo-menu button:hover{background:#f0f0f3}
+.welcome-logo{width:104px;height:104px;border-radius:26px;object-fit:cover;
+ box-shadow:0 18px 44px rgba(0,0,0,.18)}
 </style></head><body>
 <header id="header"><b>Citizen · Nyírbátor</b>
 <span><span class="role" id="role"></span>
 <button class="ghost" onclick="openEvent()">+ Terepi esemény</button>
-<button class="ghost" onclick="logout()">Kilépés</button></span></header>
+<button class="ghost" onclick="logout()">Kilépés</button>
+<span class="logo-wrap"><img class="logo-img" src="/logo.png" alt="Citizen" onclick="toggleLogoMenu()">
+<span class="logo-menu" id="logomenu">
+<button onclick="location.reload()">Oldalfrissítés</button>
+<button onclick="chipBrief()">Reggeli helyzetkép</button>
+<button onclick="tab('audit')">Audit napló</button>
+<button onclick="logout()">Kilépés</button>
+</span></span></span></header>
 <div id="mobiletoggle">
 <button id="mt-chat" class="active" onclick="mobileView('chat')">Chat</button>
 <button id="mt-map" onclick="mobileView('canvas')">Térkép</button></div>
 <div id="app">
 <section id="chat">
  <div id="stream">
-  <div id="welcome"><div class="logo">🛡️</div><h1>Miben segíthetek?</h1>
+  <div id="welcome"><img class="welcome-logo" src="/logo.png" alt="Citizen"><h1>Miben segíthetek?</h1>
   <p class="small">Operatív döntési munkaterület – minden szám forrásra vezethető vissza.</p>
   <div class="chips">
    <button class="chip" onclick="chipBrief()">Készíts reggeli helyzetképet 2026-11 hónapra</button>
@@ -94,7 +138,7 @@ button.ghost{background:#1c2740}button.danger{background:#8c2b2b}
 </div>
 
 <div class="modal" id="loginmodal"><div class="box">
-<div style="text-align:center;font-size:44px">🛡️</div>
+<div style="text-align:center"><img class="welcome-logo" src="/logo.png" alt="Citizen"></div>
 <h2 style="text-align:center">Citizen</h2>
 <p class="small" style="text-align:center">Szuverén operatív döntési kernel</p>
 <input id="user" placeholder="Felhasználó" value="polgarmester">
@@ -132,6 +176,10 @@ async function login(){
  audit('Bejelentkezés: '+$('user').value);loadMap();
 }
 function logout(){location.reload();}
+function toggleLogoMenu(){const m=$('logomenu');
+ m.style.display=m.style.display==='block'?'none':'block';}
+document.addEventListener('click',e=>{
+ if(!e.target.closest('.logo-wrap'))$('logomenu').style.display='none';});
 function tab(name){['map','report','audit'].forEach(n=>{
  $('view-'+n).classList.toggle('active',n===name);
  $('tab-'+n).classList.toggle('active',n===name);});
@@ -220,7 +268,7 @@ async function loadMap(){
  const el=$('map');
  if(window.L){
   if(!map){map=L.map('map');
-   L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+   L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
     {attribution:'© OpenStreetMap © CARTO'}).addTo(map);}
   markers.forEach(m=>m.remove());markers=[];
   const bounds=[];

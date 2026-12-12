@@ -115,3 +115,9 @@ jóváhagyó kártyával és drag-and-drop importtal; jobb oldalt térkép
 (Carto Dark Matter, offline canvas-fallbackkel), jelentés és audit fül.
 Mobilon Chat | Térkép kapcsoló, 100dvh, 16px betűméret.
 Backend végpontok változatlanok.
+
+## Apple-stílusú világos felület és logó
+
+Fehér alap, SF rendszerbetűtípus, üveges fejléc, Citizen logó jobb
+felül legördülő menüvel (frissítés, helyzetkép, audit, kilépés),
+világos térkép-csempék.

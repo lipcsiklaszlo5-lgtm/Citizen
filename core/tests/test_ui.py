@@ -12,7 +12,7 @@ class TestUi(unittest.TestCase):
         for marker in ("Citizen · Nyírbátor", "Írj feladatot a Citizennek",
                        "Térkép (Digitális Iker)", "Jelentés &amp; Táblázat",
                        "Audit napló", "+ Terepi esemény",
-                       "Készíts reggeli helyzetképet"):
+                       "Készíts reggeli helyzetképet", "/logo.png", "Oldalfrissítés"):
             self.assertIn(marker, PAGE)
 
     def test_tenant_sites_have_coordinates(self):

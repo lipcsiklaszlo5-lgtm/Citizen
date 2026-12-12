@@ -67,12 +67,27 @@ def _months_between(start: str, end: str) -> list[str]:
 
 
 def ask(sentence: str, tenant: dict | None = None,
-        stored_records: list[dict] | None = None) -> dict:
+        stored_records: list[dict] | None = None,
+        llm_provider=None) -> dict:
     tenant = tenant or load_tenant()
     try:
         spec = parse_hu(sentence, tenant)
     except ClarificationNeeded as error:
-        return {"status": "clarification", "question_hu": error.question_hu}
+        # Deterministic parser first, always. The optional LLM provider
+        # only gets a chance when the deterministic path asks back, and
+        # its proposal still passes schema validation in the adapter.
+        if llm_provider is None:
+            from .gemini_adapter import GeminiProvider
+            llm_provider = GeminiProvider.from_env()
+        if llm_provider is None:
+            return {"status": "clarification", "question_hu": error.question_hu}
+        try:
+            spec = llm_provider.propose_taskspec(sentence, tenant)
+        except ClarificationNeeded as llm_error:
+            return {"status": "clarification",
+                    "question_hu": llm_error.question_hu}
+        except Exception:
+            return {"status": "clarification", "question_hu": error.question_hu}
     if len(spec["focus_metrics"]) > 1:
         return {"status": "clarification",
                 "question_hu": "Egyszerre egy mutatót tudok bizonyítottan "

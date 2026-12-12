@@ -20,7 +20,7 @@ from .task_engine import ClarificationNeeded
 # so "energiakoltseget" is energia only (not also koltseg) and
 # "hibatlan" is not karbantartas.
 METRIC_STEMS = {
-    "energia": ["energiakoltseg", "energia", "fogyasztas"],
+    "energia": ["energiakoltseg", "energia", "fogyasztas", "rezsi"],
     "őrzés": ["vagyonvedelem", "orzes", "porta"],
     "karbantartás": ["karbantartas", "hiba"],
     "költség": ["koltseg", "kiadas"],
@@ -108,7 +108,7 @@ def parse_hu(sentence: str, tenant: dict, year: int | None = None,
             if idx == -1:
                 continue
             window = text[max(0, idx - 30): idx + len(folded) + 30]
-            if "kivetelevel" in window or "kiveve" in window:
+            if any(w in window for w in ("kivetelevel", "kiveve", "hagyd ki", "kihagyva", "nelkul")):
                 if site["id"] not in spec["exclude_sites"]:
                     spec["exclude_sites"].append(site["id"])
             elif site["id"] not in spec["include_sites"]:
@@ -162,6 +162,18 @@ def parse_hu(sentence: str, tenant: dict, year: int | None = None,
                 "Melyik hónapra gondoltál pontosan?")
         spec["period"] = {"from": f"{today.year}-{today.month:02d}",
                           "to": f"{today.year}-{today.month:02d}"}
+    elif any(w in text for w in ("osz", "tavasz", "nyar", "tel")):
+        seasons = {"tavasz": (3, 5), "nyar": (6, 8), "osz": (9, 11),
+                   "tel": (12, 2)}
+        for name, (start_month, end_month) in seasons.items():
+            if name in text:
+                season_year = year - 1 if "tavaly" in text else year
+                end_year = season_year + 1 if end_month < start_month \
+                    else season_year
+                spec["period"] = {
+                    "from": f"{season_year}-{start_month:02d}",
+                    "to": f"{end_year}-{end_month:02d}"}
+                break
     elif "tavaly" in text:
         spec["period"] = {"from": f"{year - 1}-01", "to": f"{year - 1}-12"}
 

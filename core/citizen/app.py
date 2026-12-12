@@ -110,6 +110,13 @@ def ask(sentence: str, tenant: dict | None = None,
         else:
             return {"status": "clarification",
                     "question_hu": deterministic_error.question_hu}
+    # Tenant isolation: a proposal may never reference sites outside
+    # this tenant, whatever the language model hallucinated.
+    valid_sites = {site["id"] for site in tenant.get("sites", [])}
+    spec["include_sites"] = [s for s in spec.get("include_sites", [])
+                             if s in valid_sites]
+    spec["exclude_sites"] = [s for s in spec.get("exclude_sites", [])
+                             if s in valid_sites]
     if len(spec["focus_metrics"]) > 1:
         return {"status": "clarification",
                 "question_hu": "Egyszerre egy mutatót tudok bizonyítottan "

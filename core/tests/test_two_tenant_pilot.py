@@ -39,3 +39,21 @@ class TestTwoTenantPilot(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HallucinatingProvider:
+    def propose_taskspec(self, sentence, tenant):
+        return {"schema_version": 1, "intent": "analyze",
+                "focus_metrics": ["energia"], "exclude_metrics": [],
+                "include_sites": [], "exclude_sites": ["kemping"],
+                "period": {"from": "2026-11", "to": "2026-11"}}
+
+
+class TestSiteSanitization(unittest.TestCase):
+    def test_foreign_site_filtered(self):
+        kkv_records = import_csv("kkv.csv", KKV_CSV).records
+        result = ask("Vizsgáld az energiát 2026-11-ben!",
+                     load_tenant("tenant_kkv.json"),
+                     stored_records=kkv_records,
+                     llm_provider=HallucinatingProvider())
+        self.assertEqual(result["taskspec"]["exclude_sites"], [])

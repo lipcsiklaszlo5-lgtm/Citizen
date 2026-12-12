@@ -74,3 +74,34 @@ def run_eval(tenant: dict, parse_fn=None, cases: list[dict] | None = None) -> di
                         for cat, v in sorted(by_category.items())},
         "failures": failures,
     }
+
+
+def main() -> None:
+    """CLI: python3 -m citizen.eval_hu [--llm-port 8080]"""
+    import argparse
+
+    from .app import load_tenant
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--llm-port", type=int)
+    parser.add_argument("--llm-model", default="qwen3-4b")
+    args = parser.parse_args()
+    tenant = load_tenant()
+    if args.llm_port:
+        from .llm_adapter import LocalLlmProvider
+        provider = LocalLlmProvider(port=args.llm_port, model=args.llm_model)
+        result = run_eval(tenant, parse_fn=lambda s: provider.propose_taskspec(s, tenant))
+        label = f"LLM ({args.llm_model})"
+    else:
+        result = run_eval(tenant)
+        label = "Determinisztikus alap"
+    print(f"{label}: {result['passed']}/{result['total']} "
+          f"({result['accuracy']:.1%})")
+    for category, stats in result["by_category"].items():
+        print(f"  {category}: {stats['passed']}/{stats['total']}")
+    for failure in result["failures"]:
+        print(f"  HIBA {failure['id']}: {failure['sentence']} "
+              f"-> {failure['problems']}")
+
+
+if __name__ == "__main__":
+    main()

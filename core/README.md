@@ -130,3 +130,20 @@ módosítás, jelentés), rögzített eval-dátummal. `citizen/eval_hu.py`
 ugyanazzal a mércével pontozza a determinisztikus elemzőt és minden
 későbbi LLM-jelöltet; modell csak akkor kerül be, ha kategóriánként
 veri a determinisztikus alapot.
+
+## Helyi LLM (Qwen) bekötése
+
+Az adapter (`citizen/llm_adapter.py`) csak loopback OpenAI-kompatibilis
+végpontot hív, TaskSpec-javaslatot kér, séma- és guardrail-ellenőrzés
+után használható. Modell nélkül a determinisztikus elemző áll.
+
+Indítás llama.cpp szerverrel (Qwen3-4B Q4_K_M, 4K kontextus):
+
+    llama-server -m qwen3-4b-q4_k_m.gguf --port 8080 -c 4096 -t 2
+
+Eval a modellre:
+
+    python3 -m citizen.eval_hu --llm-port 8080 --llm-model qwen3-4b
+
+A modell csak akkor kerül éles használatba, ha kategóriánként veri a
+determinisztikus alapot az eval-készleten.

@@ -125,6 +125,53 @@ button.ghost{background:#e8e8ed;color:#1d1d1f}
 .risk{font-weight:800}.risk.alacsony{color:#248a3d}.risk.közepes{color:#b25000}.risk.magas{color:#d70015}
 .decision{padding:12px 0;border-top:1px solid rgba(0,0,0,.06)}
 .decision:first-of-type{border-top:none}.risk.alacsony{color:#248a3d}.risk.közepes{color:#b25000}.risk.magas{color:#d70015}
+
+/* Aura glass redesign */
+body{background:linear-gradient(160deg,#7ec3f7 0%,#bfe3fb 38%,#eaf6ff 72%,#ffffff 100%)}
+header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.65);
+ background:rgba(255,255,255,.55);backdrop-filter:blur(24px) saturate(180%);
+ box-shadow:0 18px 50px rgba(30,90,160,.18);height:56px;padding:0 18px}
+#app{height:calc(100dvh - 84px);gap:14px;padding:14px 16px 16px}
+#rail{width:76px;flex:0 0 76px;border-radius:28px;background:rgba(255,255,255,.62);
+ backdrop-filter:blur(24px) saturate(180%);border:1px solid rgba(255,255,255,.7);
+ box-shadow:0 22px 55px rgba(30,90,160,.20);display:flex;flex-direction:column;
+ align-items:center;padding:18px 0;gap:14px}
+#rail .brand{font-weight:800;color:#0071e3;font-size:15px}
+#rail button{width:48px;height:48px;border-radius:50%;background:transparent;
+ color:#3a3a3c;font-size:20px;padding:0}
+#rail button:hover,#rail button.active{background:#0071e3;color:#fff;
+ box-shadow:0 12px 28px rgba(0,113,227,.35)}
+#chat,#canvas{border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.7);
+ background:rgba(255,255,255,.58);backdrop-filter:blur(26px) saturate(180%);
+ box-shadow:0 26px 65px rgba(30,90,160,.22)}
+#chat{width:38%}#canvas{width:auto;flex:1}
+#stream{background:transparent}
+.bot,.chip,.kpi,.card{border-radius:26px;background:rgba(255,255,255,.78);
+ border:1px solid rgba(255,255,255,.75);box-shadow:0 16px 42px rgba(30,90,160,.13)}
+.user{border-radius:24px;background:linear-gradient(135deg,#0a84ff,#0071e3);
+ box-shadow:0 14px 32px rgba(0,113,227,.32)}
+.tabs{background:transparent;border:0;padding:16px 18px 4px}
+.tabs button{background:rgba(255,255,255,.72);border-radius:999px;padding:10px 18px;
+ box-shadow:0 8px 22px rgba(30,90,160,.12)}
+.tabs button.active{background:#0071e3;color:#fff}
+#view-dashboard{background:transparent;padding:14px 18px 20px}
+.hero{background:rgba(255,255,255,.72);color:#1d1d1f;border:1px solid rgba(255,255,255,.8);
+ backdrop-filter:blur(24px);box-shadow:0 20px 50px rgba(30,90,160,.16);border-radius:30px}
+.hero p{color:#6e6e73;opacity:1}
+.live{background:#e8f7ee;color:#248a3d}
+.kpi b{font-size:32px}.card h3{font-size:21px}
+#composer{background:rgba(255,255,255,.55);backdrop-filter:blur(22px);border:0}
+#composer textarea{border-radius:24px;border:1px solid rgba(255,255,255,.8);
+ background:rgba(255,255,255,.9);box-shadow:inset 0 1px 4px rgba(0,0,0,.05)}
+#view-map{padding:14px 18px 18px}
+#map{border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.8);
+ box-shadow:0 22px 55px rgba(30,90,160,.22)}
+#report,#audit{margin:14px 18px 18px;border-radius:28px;background:rgba(255,255,255,.78);
+ border:1px solid rgba(255,255,255,.75);box-shadow:0 18px 48px rgba(30,90,160,.13)}
+.modal{background:rgba(126,195,247,.35)}
+.box{border-radius:32px;background:rgba(255,255,255,.82);backdrop-filter:blur(28px)}
+@media(max-width:900px){#rail{display:none}header{margin:8px}#app{padding:8px;height:calc(100dvh - 128px)}
+ #chat,#canvas{width:100%}}
 </style></head><body>
 <header id="header"><b>Citizen · Nyírbátor</b>
 <span><span class="role" id="role"></span>
@@ -141,6 +188,13 @@ button.ghost{background:#e8e8ed;color:#1d1d1f}
 <button id="mt-chat" class="active" onclick="mobileView('chat')">Chat</button>
 <button id="mt-map" onclick="mobileView('canvas')">Térkép</button></div>
 <div id="app">
+<nav id="rail"><div class="brand">Citizen</div>
+<button class="active" title="Predikció" onclick="tab('dashboard')">⌂</button>
+<button title="Digitális iker térkép" onclick="tab('map')">◎</button>
+<button title="Jelentés" onclick="tab('report')">▦</button>
+<button title="Audit" onclick="tab('audit')">☰</button>
+<button title="Terepi esemény" onclick="openEvent()">＋</button>
+</nav>
 <section id="chat">
  <div id="stream">
   <div id="welcome"><img class="welcome-logo" src="/logo.png" alt="Citizen"><h1>Miben segíthetek?</h1>

@@ -147,3 +147,18 @@ Eval a modellre:
 
 A modell csak akkor kerül éles használatba, ha kategóriánként veri a
 determinisztikus alapot az eval-készleten.
+
+## Gemini API (opcionális, adatvédelmi bástyával)
+
+Csak opt-in módon, környezeti változókkal:
+
+    CITIZEN_LLM_PROVIDER=gemini CITIZEN_GEMINI_API_KEY=... \
+      python3 -m citizen.eval_hu --gemini
+
+A gép csak a felhasználó mondatát küldi, tisztítva: e-mail, telefon és
+hosszú számsor eltávolítva, telephelynevek átlátszatlan kódokra cserélve
+(helyben visszafejtve). Importált adat, fájl, felhasználói identitás nem
+megy ki. A javaslat séma- és guardrail-ellenőrzésen megy át.
+Éles használathoz fizetős (billing) projekt kell, mert az ingyenes szint
+adatai termékfejlesztésre használhatók; önkormányzati éles üzemben a
+Vertex AI EU-régiós végpont és DPA a szerződéses út.

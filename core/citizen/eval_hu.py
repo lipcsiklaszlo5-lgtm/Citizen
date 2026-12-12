@@ -84,9 +84,18 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--llm-port", type=int)
     parser.add_argument("--llm-model", default="qwen3-4b")
+    parser.add_argument("--gemini", action="store_true")
     args = parser.parse_args()
     tenant = load_tenant()
-    if args.llm_port:
+    if args.gemini:
+        from .gemini_adapter import GeminiProvider
+        provider = GeminiProvider.from_env()
+        if provider is None:
+            raise SystemExit("Állítsd be: CITIZEN_LLM_PROVIDER=gemini "
+                             "és CITIZEN_GEMINI_API_KEY")
+        result = run_eval(tenant, parse_fn=lambda s: provider.propose_taskspec(s, tenant))
+        label = f"Gemini ({provider.model})"
+    elif args.llm_port:
         from .llm_adapter import LocalLlmProvider
         provider = LocalLlmProvider(port=args.llm_port, model=args.llm_model)
         result = run_eval(tenant, parse_fn=lambda s: provider.propose_taskspec(s, tenant))

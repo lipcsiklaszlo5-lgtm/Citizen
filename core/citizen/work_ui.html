@@ -172,6 +172,33 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
 .box{border-radius:32px;background:rgba(255,255,255,.82);backdrop-filter:blur(28px)}
 @media(max-width:900px){#rail{display:none}header{margin:8px}#app{padding:8px;height:calc(100dvh - 128px)}
  #chat,#canvas{width:100%}}
+
+/* Messenger chat + professional BI */
+#stream{padding:22px 20px;background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,.05))}
+.msg{max-width:78%;padding:11px 15px;font-size:15px;line-height:1.45;margin:4px 0}
+.user{background:linear-gradient(135deg,#00b2ff,#0066ff);color:#fff;
+ border-radius:22px 22px 6px 22px;box-shadow:0 8px 22px rgba(0,102,255,.28)}
+.bot{background:#f0f2f5;color:#1c1e21;border:0;border-radius:22px 22px 22px 6px;
+ box-shadow:0 4px 14px rgba(0,0,0,.06)}
+#composer{padding:12px 14px;gap:10px}
+#composer textarea{border-radius:26px;padding:13px 18px;background:#f0f2f5;border:0}
+#plus,#send{background:linear-gradient(135deg,#00b2ff,#0066ff);box-shadow:0 10px 24px rgba(0,102,255,.35)}
+.kpi{position:relative;overflow:hidden;padding:22px}
+.kpi:before{content:"";position:absolute;right:-34px;top:-34px;width:110px;height:110px;
+ border-radius:50%;background:radial-gradient(circle,rgba(0,132,255,.28),transparent 70%)}
+.kpi:nth-child(2):before{background:radial-gradient(circle,rgba(255,59,48,.30),transparent 70%)}
+.kpi:nth-child(3):before{background:radial-gradient(circle,rgba(52,199,89,.32),transparent 70%)}
+.kpi:nth-child(4):before{background:radial-gradient(circle,rgba(255,149,0,.34),transparent 70%)}
+.kpi b{font-size:34px;font-weight:800}
+.card{transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 30px 70px rgba(30,90,160,.20)}
+.chart-wrap{position:relative}
+.chart-tip{position:absolute;pointer-events:none;background:rgba(20,24,32,.92);color:#fff;
+ padding:8px 12px;border-radius:12px;font-size:13px;font-weight:600;opacity:0;
+ transform:translate(-50%,-130%);transition:opacity .15s;white-space:nowrap;z-index:5}
+.chart-point{cursor:pointer;transition:r .15s}
+.decision p{margin:0 0 10px}
+.bar{height:14px;border-radius:999px;box-shadow:0 6px 16px rgba(0,113,227,.30)}
 </style></head><body>
 <header id="header"><b>Citizen · Nyírbátor</b>
 <span><span class="role" id="role"></span>
@@ -426,23 +453,51 @@ async function submitEvent(){
 
 function fmtFt(v){return Math.round(v).toLocaleString('hu-HU')+' Ft';}
 function chartSvg(rows,pred){
- const vals=rows.map(r=>r.value);if(pred)vals.push(pred.upper);
- const max=Math.max(...vals)*1.15,min=0,W=680,H=240,P=42;
+ if(!rows.length)return '<p class="small">Nincs idősor.</p>';
+ const vals=rows.map(r=>r.value).concat(pred?[pred.upper]:[]);
+ const max=Math.max(...vals)*1.12,min=Math.min(...rows.map(r=>r.value))*0.82;
+ const W=720,H=280,P=48;
  const x=i=>P+i*(W-2*P)/Math.max(rows.length,1);
- const y=v=>H-P-(v-min)/(max-min)*(H-2*P);
- let pts=rows.map((r,i)=>x(i)+','+y(r.value)).join(' ');
- let area='<polygon points="'+P+','+(H-P)+' '+pts+' '+x(rows.length-1)+','+(H-P)+'" fill="url(#grad)"/>';
+ const y=v=>H-P-(v-min)/((max-min)||1)*(H-2*P);
+ const pts=rows.map((r,i)=>[x(i),y(r.value)]);
+ let path='M'+pts[0][0]+','+pts[0][1];
+ for(let i=1;i<pts.length;i++){const [x0,y0]=pts[i-1],[x1,y1]=pts[i];
+  const cx=(x0+x1)/2;path+=' C'+cx+','+y0+' '+cx+','+y1+' '+x1+','+y1;}
+ const area=path+' L'+pts[pts.length-1][0]+','+(H-P)+' L'+P+','+(H-P)+' Z';
+ let grid='';
+ for(let g=0;g<=4;g++){const gy=P+g*(H-2*P)/4;const gv=max-(max-min)*g/4;
+  grid+='<line x1="'+P+'" y1="'+gy+'" x2="'+(W-P)+'" y2="'+gy+'" stroke="rgba(0,0,0,.07)" stroke-dasharray="4 6"/>'+
+   '<text x="4" y="'+(gy+4)+'" font-size="11" fill="#8a8f98">'+Math.round(gv/1000)+'e</text>';}
  let band='',dot='';
  if(pred){const fx=x(rows.length);
-  band='<polygon points="'+x(rows.length-1)+','+y(rows[rows.length-1].value)+' '+fx+','+y(pred.upper)+' '+fx+','+y(pred.lower)+'" fill="rgba(0,113,227,.18)"/>';
-  dot='<circle cx="'+fx+'" cy="'+y(pred.point)+'" r="7" fill="#0071e3" stroke="#fff" stroke-width="3"><title>'+pred.next_period+': '+fmtFt(pred.point)+'</title></circle>'+
-   '<text x="'+Math.min(fx-30,W-130)+'" y="'+(y(pred.point)-16)+'" font-size="15" fill="#0071e3" font-weight="800">'+fmtFt(pred.point)+'</text>';}
- return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto">'+
+  band='<polygon points="'+pts[pts.length-1][0]+','+pts[pts.length-1][1]+' '+fx+','+y(pred.upper)+' '+fx+','+y(pred.lower)+'" fill="rgba(0,132,255,.16)"/>'+
+   '<line x1="'+pts[pts.length-1][0]+'" y1="'+pts[pts.length-1][1]+'" x2="'+fx+'" y2="'+y(pred.point)+'" stroke="#0084ff" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>';
+  dot='<circle cx="'+fx+'" cy="'+y(pred.point)+'" r="8" fill="#0084ff" stroke="#fff" stroke-width="3.5"/>'+
+   '<text x="'+Math.min(fx-44,W-150)+'" y="'+(y(pred.point)-18)+'" font-size="16" fill="#0066ff" font-weight="800">'+fmtFt(pred.point)+'</text>';}
+ const points=rows.map((r,i)=>'<circle class="chart-point" data-tip="'+r.period+' · '+fmtFt(r.value)+'" cx="'+x(i)+'" cy="'+y(r.value)+'" r="6" fill="#ff9500" stroke="#fff" stroke-width="2.5"/>'+
+  '<text x="'+(x(i)-15)+'" y="'+(H-12)+'" font-size="12" fill="#8a8f98">'+r.period.slice(5)+'</text>').join('');
+ return '<div class="chart-wrap"><div class="chart-tip"></div>'+
+  '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;display:block">'+
   '<defs><linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">'+
-  '<stop offset="0%" stop-color="rgba(255,149,0,.45)"/><stop offset="100%" stop-color="rgba(255,149,0,0)"/>'+
-  '</linearGradient></defs>'+area+band+
-  '<polyline class="draw" points="'+pts+'" fill="none" stroke="#1d1d1f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>'+
-  rows.map((r,i)=>'<circle cx="'+x(i)+'" cy="'+y(r.value)+'" r="5" fill="#ff9500" stroke="#fff" stroke-width="2"><title>'+r.period+': '+fmtFt(r.value)+'</title></circle><text x="'+(x(i)-14)+'" y="'+(H-10)+'" font-size="12" fill="#6e6e73">'+r.period.slice(5)+'</text>').join('')+dot+'</svg>';}
+  '<stop offset="0%" stop-color="rgba(255,149,0,.50)"/><stop offset="100%" stop-color="rgba(255,149,0,0)"/>'+
+  '</linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0">'+
+  '<stop offset="0%" stop-color="#ff9500"/><stop offset="100%" stop-color="#ff3b30"/>'+
+  '</linearGradient></defs>'+grid+
+  '<path d="'+area+'" fill="url(#grad)"/>'+band+
+  '<path class="draw" d="'+path+'" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>'+
+  points+dot+'</svg></div>';}
+function bindChartTips(){
+ document.querySelectorAll('.chart-wrap').forEach(wrap=>{
+  const tip=wrap.querySelector('.chart-tip');
+  wrap.querySelectorAll('.chart-point').forEach(point=>{
+   point.addEventListener('mouseenter',e=>{
+    const rect=wrap.getBoundingClientRect();const pr=point.getBoundingClientRect();
+    tip.textContent=point.dataset.tip;
+    tip.style.left=(pr.left-rect.left+pr.width/2)+'px';
+    tip.style.top=(pr.top-rect.top)+'px';tip.style.opacity='1';
+    point.setAttribute('r','10');});
+   point.addEventListener('mouseleave',()=>{tip.style.opacity='0';
+    point.setAttribute('r','6');});});});}
 async function loadDashboard(){
  if(!token)return;const [s,d]=await api('/api/dashboard','GET');
  if(s!==200)return;
@@ -470,7 +525,7 @@ async function loadDashboard(){
    d.decisions.map(x=>'<div class="decision"><p>'+x.interventions.join(' + ')+'<br><b>'+fmtFt(x.expected_saving)+
     '</b> · beruházás '+fmtFt(x.cost_huf)+' · esély '+Math.round(x.saving_probability*100)+'%</p>'+
     '<div class="bar" style="width:'+Math.max(4,x.expected_saving/maxSaving*100)+'%"></div>').join('')+'</div>';}
- $('dashboard').innerHTML=html||'Nincs elég adat a predikcióhoz.';}
+ $('dashboard').innerHTML=html||'Nincs elég adat a predikcióhoz.';bindChartTips();}
 setInterval(()=>{if(token&&document.getElementById('view-dashboard').classList.contains('active'))loadDashboard();},20000);
 async function loadMap(){
  if(!token)return;

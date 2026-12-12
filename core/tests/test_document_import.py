@@ -42,3 +42,19 @@ class TestDocumentImport(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestDocumentRecords(unittest.TestCase):
+    def test_amount_lines_become_records(self):
+        from citizen.document_import import document_records
+        extracted = {"text": "A Sárkány Wellness és Gyógyfürdő energetikai "
+                             "fejlesztésére 60.563.774 Ft önerő szükséges.\n"
+                             "A kemping őrzése 4 200 000 Ft évente.\n"
+                             "Általános szöveg összeg nélkül.",
+                     "sha256": "abc", "issue_hu": None}
+        records = document_records("eloterjesztes-2026.pdf", extracted)
+        self.assertEqual(len(records), 2)
+        self.assertEqual(records[0]["site"], "furdo")
+        self.assertEqual(records[0]["metric"], "energia")
+        self.assertEqual(records[0]["value"], 60563774)
+        self.assertEqual(records[1]["metric"], "őrzés")

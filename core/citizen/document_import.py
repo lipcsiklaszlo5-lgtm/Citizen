@@ -73,3 +73,57 @@ def document_summary_hu(name: str, extracted: dict) -> dict:
             "amounts_found": len(amounts), "mentions": mentions,
             "sha256": extracted["sha256"],
             "issue_hu": extracted.get("issue_hu")}
+
+
+_SITE_KEYWORDS = [
+    ("furdo", ("fürdő", "sárkány wellness", "strand")),
+    ("kemping", ("kemping",)),
+    ("muvelodesi-haz", ("művelődési", "könyvtár")),
+    ("polgarmesteri-hivatal", ("polgármesteri hivatal",)),
+    ("szocialis-szolgalat", ("szociális szolgálat",)),
+]
+
+
+def document_records(name: str, extracted: dict) -> list[dict]:
+    """Turn document amount lines into evidence records.
+
+    Only lines that name a known site and a forint amount become
+    records; everything else stays text. No invented values.
+    """
+    text = extracted["text"]
+    year_match = re.search(r"(20\d{2})", name) or re.search(r"(20\d{2})", text)
+    year = year_match.group(1) if year_match else "2026"
+    records = []
+    seen = set()
+    for line_number, line in enumerate(text.splitlines(), start=1):
+        lowered = line.lower()
+        site = next((site_id for site_id, keywords in _SITE_KEYWORDS
+                     if any(k in lowered for k in keywords)), None)
+        if site is None:
+            continue
+        amounts = _AMOUNT.findall(line)
+        if not amounts:
+            continue
+        raw = amounts[-1].replace(" ", "").replace(".", "").replace(",", ".")
+        try:
+            value = float(raw)
+        except ValueError:
+            continue
+        if value < 10000:
+            continue
+        if "energ" in lowered or "áram" in lowered or "gáz" in lowered:
+            metric = "energia"
+        elif "őrz" in lowered or "vagyonvéd" in lowered:
+            metric = "őrzés"
+        else:
+            metric = "költség"
+        key = (site, metric, value)
+        if key in seen:
+            continue
+        seen.add(key)
+        records.append({
+            "site": site, "period": f"{year}-01", "metric": metric,
+            "value": value, "unit": "HUF",
+            "lineage": {"file": name, "row": line_number,
+                        "sha256": extracted["sha256"]}})
+    return records

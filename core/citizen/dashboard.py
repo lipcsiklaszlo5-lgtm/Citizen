@@ -15,7 +15,11 @@ from .site_state import site_states
 
 
 def dashboard_payload(tenant: dict, records: list[dict],
-                      metric: str = "energia") -> dict:
+                      metric: str | None = None) -> dict:
+    if metric is None:
+        from collections import Counter
+        counts = Counter(r["metric"] for r in records)
+        metric = counts.most_common(1)[0][0] if counts else "energia"
     display = {s["id"]: s["name"] for s in tenant.get("sites", [])}
     series: dict[str, list[dict]] = defaultdict(list)
     for record in records:

@@ -16,7 +16,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from .app import EXAMPLES, ask, load_tenant
 from .auth import AuthError, AuthStore
 from .data_engineer import import_csv, import_xlsx
-from .document_import import (document_summary_hu, extract_docx_text)
+from .document_import import (document_records, document_summary_hu,
+                              extract_docx_text)
 from .pdf_import import extract_pdf_text
 from .data_quality import quality_report, quality_summary_hu
 from .frontline import Frontline
@@ -164,7 +165,11 @@ class Handler(BaseHTTPRequestHandler):
                         if lowered.endswith(".pdf") \
                         else extract_docx_text(data)
                     summary = document_summary_hu(name, extracted)
-                    self._json(200, {"stored": 0, "document": summary,
+                    doc_records = document_records(name, extracted)
+                    stored_doc = _records.save_import(doc_records)
+                    summary["records_extracted"] = len(doc_records)
+                    self._json(200, {"stored": stored_doc,
+                                     "document": summary,
                                      "quarantine_hu":
                                          [summary["issue_hu"]]
                                          if summary["issue_hu"] else [],

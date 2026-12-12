@@ -88,13 +88,16 @@ class Handler(BaseHTTPRequestHandler):
             self._json(200, {"status": "ok", "service": "citizen-core"})
             return
         if self.path in ("/api/frontline/brief", "/api/map",
-                         "/api/dashboard", "/api/objects"):
+                         "/api/dashboard", "/api/objects", "/api/imports"):
             try:
                 self._actor()
             except AuthError as error:
                 self._json(401, {"status": "auth_error", "question_hu": str(error)})
                 return
-            if self.path == "/api/objects":
+            if self.path == "/api/imports":
+                self._json(200, {"batches": _records.import_batches(),
+                                 "audit": _records.audit_events()})
+            elif self.path == "/api/objects":
                 records = _records.all_records()
                 self._json(200, {
                     "tenant": _tenant["name"],
@@ -173,9 +176,10 @@ class Handler(BaseHTTPRequestHandler):
                         else extract_docx_text(data)
                     summary = document_summary_hu(name, extracted)
                     doc_records = document_records(name, extracted)
-                    stored_doc = _records.save_import(doc_records)
+                    batch = _records.save_import_batch(doc_records, name, actor["id"])
+                    stored_doc = batch["stored"]
                     summary["records_extracted"] = len(doc_records)
-                    self._json(200, {"stored": stored_doc,
+                    self._json(200, {"stored": stored_doc, "batch_id": batch["batch_id"],
                                      "document": summary,
                                      "quarantine_hu":
                                          [summary["issue_hu"]]
@@ -184,14 +188,29 @@ class Handler(BaseHTTPRequestHandler):
                     return
                 result = import_xlsx(name, data) if lowered.endswith(".xlsx") \
                     else import_csv(name, data)
-                stored = _records.save_import(result.records)
+                batch = _records.save_import_batch(result.records, name, actor["id"])
+                stored = batch["stored"]
                 quality = quality_report(result.records)
-                self._json(200, {"stored": stored,
+                self._json(200, {"stored": stored, "batch_id": batch["batch_id"],
                                  "quarantine_hu": result.issue_list_hu[:50],
                                  "quarantine_count": len(result.quarantine),
                                  "quality_hu": quality_summary_hu(quality),
                                  "quality_clean": quality["clean"],
                                  "dropped_pii_columns": result.dropped_pii_columns})
+                return
+            if self.path == "/api/imports/mark-erroneous":
+                if actor["role"] not in ("polgarmester", "intezmenyvezeto",
+                                         "rendszergazda", "ugyvezeto"):
+                    raise AuthError("Ehhez vezetői jogosultság kell.")
+                try:
+                    result = _records.mark_batch_erroneous(
+                        str(payload.get("batch_id", "")), actor["id"],
+                        str(payload.get("reason", "téves export")))
+                except ValueError as error:
+                    self._json(400, {"status": "error",
+                                     "question_hu": str(error)})
+                    return
+                self._json(200, result)
                 return
             if self.path == "/api/approvals":
                 self._json(200, {"pending": _approvals.pending()})

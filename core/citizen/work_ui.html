@@ -196,7 +196,32 @@ button.ghost{background:#e8e8ed;color:#1d1d1f}
 let token=null,map=null,markers=[],lastSentence='',auditLog=[];
 const $=id=>document.getElementById(id);
 function audit(text){auditLog.push(new Date().toLocaleTimeString('hu-HU')+' · '+text);
- $('audit').textContent=auditLog.join('\n');}
+ renderAudit();}
+async function loadImports(){const [s,d]=await api('/api/imports');
+ if(s===200){window._batches=d.batches;window._auditEvents=d.audit;renderAudit();}}
+function renderAudit(){const box=$('audit');box.innerHTML='';
+ const head=document.createElement('div');head.style.fontWeight='700';
+ head.textContent='Importkötegek (tartósan tárolva)';box.appendChild(head);
+ (window._batches||[]).forEach(b=>{const row=document.createElement('div');
+  row.style.cssText='display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #eee';
+  const label=document.createElement('span');label.style.flex='1';
+  label.textContent=b.file_name+' · '+b.stored+' rekord · '+
+   (b.status==='active'?'aktív':'TÉVESNEK JELÖLVE');
+  row.appendChild(label);
+  if(b.status==='active'){const btn=document.createElement('button');
+   btn.textContent='Téves export';btn.className='chip';
+   btn.onclick=async()=>{await api('/api/imports/mark-erroneous','POST',
+     {batch_id:b.id,reason:'téves export'});
+    audit('Köteg tévesnek jelölve: '+b.file_name);
+    loadImports();loadDashboard();};
+   row.appendChild(btn);}
+  box.appendChild(row);});
+ const log=document.createElement('div');log.style.marginTop='14px';
+ log.style.whiteSpace='pre-wrap';
+ log.textContent='Audit napló\n'+(window._auditEvents||[])
+  .map(e=>new Date(e.created_at*1000).toLocaleString('hu-HU')+' · '+
+   e.actor+' · '+e.detail).join('\n')+'\n'+auditLog.join('\n');
+ box.appendChild(log);}
 async function api(path,method='POST',body=null){
  const r=await fetch(path,{method,headers:{'Content-Type':'application/json',
   ...(token?{'Authorization':'Bearer '+token}:{})},
@@ -209,7 +234,7 @@ async function login(){
  token=d.token;$('role').textContent=$('user').value;
  $('loginmodal').style.display='none';$('header').style.display='flex';
  $('app').style.display='flex';$('chat').classList.add('mobileactive');
- audit('Bejelentkezés: '+$('user').value);loadMap();loadDashboard();
+ audit('Bejelentkezés: '+$('user').value);loadMap();loadDashboard();loadImports();
 }
 function logout(){location.reload();}
 function toggleLogoMenu(){const m=$('logomenu');
@@ -301,7 +326,7 @@ async function importFiles(files){
  for(let i=0;i<list.length;i++){
   const note=working('Feldolgozás '+(i+1)+'/'+list.length+': '+list[i].name);
   try{await importFile(list[i]);}finally{note.remove();}}
- audit('Import kész: '+list.length+' fájl');loadDashboard();}
+ audit('Import kész: '+list.length+' fájl');loadDashboard();loadImports();}
 $('file').addEventListener('change',e=>importFiles(e.target.files));
 document.addEventListener('dragover',e=>e.preventDefault());
 document.addEventListener('drop',e=>{e.preventDefault();

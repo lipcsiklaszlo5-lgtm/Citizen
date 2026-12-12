@@ -348,6 +348,10 @@ async function loadDashboard(){
    ', trend '+(pred.trend_percent_per_month>=0?'+':'')+pred.trend_percent_per_month.toFixed(1)+'% / hó, '+
    'kockázat: <span class="risk '+pred.risk_hu+'">'+pred.risk_hu+'</span> ('+
    Math.round(pred.breach_probability*100)+'% küszöb-átlépési esély)</p></div>';}
+ if(d.alerts&&d.alerts.length){
+  html+='<div class="card fadeup"><h3>Automatikus riasztások</h3>'+
+   d.alerts.map(a=>'<div class="decision"><b>'+a.title_hu+'</b> · '+a.severity+
+    '<br>'+a.detail_hu+'<br><span class="small">Feladat jóváhagyó kártyával indítható.</span></div>').join('')+'</div>';}
  if(d.decisions.length){
   const maxSaving=Math.max(...d.decisions.map(x=>x.expected_saving),1);
   html+='<div class="card fadeup"><h3>Döntési javaslatok · várható 12 havi megtakarítás</h3>'+

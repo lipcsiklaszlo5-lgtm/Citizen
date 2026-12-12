@@ -8,7 +8,8 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from .analyst import anomalies
+from .analyst import anomalies, missing_periods
+from .automations import evaluate
 from .prediction import predictions
 from .scenario import rank_interventions
 from .site_state import site_states
@@ -38,6 +39,14 @@ def dashboard_payload(tenant: dict, records: list[dict],
         if metric in ("energia", "őrzés"):
             decisions = rank_interventions(riskiest["point"], metric)[:3]
     states = site_states(tenant, records)
+    periods = sorted({r["period"] for r in records if r["metric"] == metric})
+    missing = missing_periods(records, metric, periods) if periods else []
+    alerts = evaluate(
+        [{"site": display.get(a["site"], a["site"]), "period": a["period"],
+          "modified_z": a.get("modified_z")} for a in found],
+        forecast,
+        [{"site": display.get(m["site"], m["site"]), "period": m["period"]}
+         for m in missing])
     total_latest = 0.0
     for rows in series.values():
         if rows:
@@ -51,6 +60,7 @@ def dashboard_payload(tenant: dict, records: list[dict],
                        "period": a["period"], "value": a["value"],
                        "modified_z": a.get("modified_z")} for a in found],
         "decisions": decisions,
+        "alerts": alerts,
         "site_states": {display.get(site, site): state
                         for site, state in states.items()},
         "kpi": {"total_latest": total_latest,

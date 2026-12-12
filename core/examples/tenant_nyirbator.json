@@ -37,6 +37,51 @@
    ],
    "lat": 47.838,
    "lon": 22.132
+  },
+  {
+   "id": "inkubatorhaz",
+   "name": "Inkubátorház és Szolgáltató Központ",
+   "aliases": [
+    "inkubátorház"
+   ],
+   "lat": 47.822,
+   "lon": 22.145
+  },
+  {
+   "id": "piac",
+   "name": "Városi Piac",
+   "aliases": [
+    "piac"
+   ],
+   "lat": 47.836,
+   "lon": 22.128
+  },
+  {
+   "id": "sporttelep",
+   "name": "Városi Sporttelep",
+   "aliases": [
+    "sporttelep"
+   ],
+   "lat": 47.842,
+   "lon": 22.121
+  },
+  {
+   "id": "polgarmesteri-hivatal",
+   "name": "Polgármesteri Hivatal",
+   "aliases": [
+    "polgármesteri hivatal"
+   ],
+   "lat": 47.837,
+   "lon": 22.131
+  },
+  {
+   "id": "ovoda",
+   "name": "Kerekerdő Óvoda",
+   "aliases": [
+    "óvoda"
+   ],
+   "lat": 47.835,
+   "lon": 22.125
   }
  ]
 }

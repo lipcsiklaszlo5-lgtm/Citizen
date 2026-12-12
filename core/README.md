@@ -65,3 +65,13 @@ kell), nincs migráció/mentés/valódi térkép/offline PWA.
   lejárattal, tenant szerepkörök kikényszerítése.
 - `citizen/store.py` — importált rekordok tartós tárolása lineage-dzsel;
   meglévő kulcsot soha nem ír felül csendben.
+
+## Valós adatimport és védett API
+
+- `POST /api/login` — bejelentkezés, token visszaadása.
+- `POST /api/import` — CSV/XLSX feltöltés base64-ben, vezetői szerepkörrel;
+  válasz: tárolt sorok száma, karantén hiánylista, eldobott PII oszlopok.
+- `POST /api/ask` — bejelentkezéssel; ha van importált adat, abból válaszol,
+  különben a demó adatsorból.
+- Első admin: `CITIZEN_ADMIN_USER` és `CITIZEN_ADMIN_PASSWORD`
+  környezeti változókkal indítva jön létre. Adatbázis: `CITIZEN_DB`.

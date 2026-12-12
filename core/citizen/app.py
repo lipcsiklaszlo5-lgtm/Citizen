@@ -66,7 +66,8 @@ def _months_between(start: str, end: str) -> list[str]:
     return months
 
 
-def ask(sentence: str, tenant: dict | None = None) -> dict:
+def ask(sentence: str, tenant: dict | None = None,
+        stored_records: list[dict] | None = None) -> dict:
     tenant = tenant or load_tenant()
     try:
         spec = parse_hu(sentence, tenant)
@@ -80,10 +81,14 @@ def ask(sentence: str, tenant: dict | None = None) -> dict:
     metric = spec["focus_metrics"][0]
     period_from, period_to = spec["period"]["from"], spec["period"]["to"]
 
-    imported = import_csv("demo-energia.csv", DEMO_CSV)
+    if stored_records:
+        imported_records, quarantine = stored_records, []
+    else:
+        imported = import_csv("demo-energia.csv", DEMO_CSV)
+        imported_records, quarantine = imported.records, imported.issue_list_hu
     by_spelling, display = _site_resolver(tenant)
     records = []
-    for record in imported.records:
+    for record in imported_records:
         folded = _fold(record["site"])
         site_id = by_spelling.get(folded)
         if site_id is None:
@@ -127,4 +132,4 @@ def ask(sentence: str, tenant: dict | None = None) -> dict:
                               named(found), named(missing),
                               named(simulation) if simulation else None)
     return {"status": "done", "taskspec": spec, "report_hu": report,
-            "quarantine_hu": imported.issue_list_hu}
+            "quarantine_hu": quarantine}

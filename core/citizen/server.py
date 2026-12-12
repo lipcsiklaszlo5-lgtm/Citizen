@@ -5,10 +5,29 @@ Then open http://127.0.0.1:8765
 """
 from __future__ import annotations
 
+import base64
 import json
+import os
+import sqlite3
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from .app import ask
+from .app import ask, load_tenant
+from .auth import AuthError, AuthStore
+from .data_engineer import import_csv, import_xlsx
+from .store import RecordStore
+
+DB_PATH = os.environ.get("CITIZEN_DB", "citizen.db")
+_tenant = load_tenant()
+_db = sqlite3.connect(DB_PATH, check_same_thread=False)
+_auth = AuthStore(_db, set(_tenant["roles"]))
+_records = RecordStore(_db)
+_admin_user = os.environ.get("CITIZEN_ADMIN_USER")
+_admin_password = os.environ.get("CITIZEN_ADMIN_PASSWORD")
+if _admin_user and _admin_password:
+    try:
+        _auth.create_user(_admin_user, _tenant["roles"][0], _admin_password)
+    except AuthError:
+        pass
 
 PAGE = """<!doctype html>
 <html lang="hu"><head><meta charset="utf-8">
@@ -51,6 +70,21 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def _json(self, status, payload):
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        self._send(status, body, "application/json; charset=utf-8")
+
+    def _actor(self):
+        header = self.headers.get("Authorization", "")
+        token = header[7:] if header.startswith("Bearer ") else None
+        return _auth.authenticate(token)
+
+    def _read_json(self, limit=2_000_000):
+        length = int(self.headers.get("Content-Length", 0))
+        if length < 0 or length > limit:
+            raise ValueError("request too large")
+        return json.loads(self.rfile.read(length) or b"{}")
+
     def do_GET(self):
         if self.path not in ("/", "/index.html"):
             self._send(404, b'{"error": "not found"}', "application/json")
@@ -58,33 +92,45 @@ class Handler(BaseHTTPRequestHandler):
         self._send(200, PAGE.encode("utf-8"), "text/html; charset=utf-8")
 
     def do_POST(self):
-        if self.path != "/api/ask":
-            self._send(404, b'{"error": "not found"}', "application/json")
+        try:
+            payload = self._read_json()
+        except (ValueError, TypeError):
+            self._json(400, {"status": "clarification",
+                             "question_hu": "Nem értettem a kérést."})
             return
         try:
-            length = int(self.headers.get("Content-Length", 0))
-        except ValueError:
-            length = -1
-        if length < 0 or length > 65536:
-            self._send(413, b'{"error": "request too large"}',
-                       "application/json")
-            return
-        try:
-            payload = json.loads(self.rfile.read(length) or b"{}")
-            sentence = payload["sentence"]
-            if not isinstance(sentence, str) or len(sentence) > 4000:
-                raise ValueError("sentence must be a short string")
-        except (ValueError, KeyError, TypeError):
-            body = json.dumps(
-                {"status": "clarification",
-                 "question_hu": "Nem értettem a kérést. Írd le magyarul, "
-                                "egy mondatban, mit vizsgáljak!"},
-                ensure_ascii=False).encode("utf-8")
-            self._send(400, body, "application/json; charset=utf-8")
-            return
-        result = ask(sentence)
-        body = json.dumps(result, ensure_ascii=False).encode("utf-8")
-        self._send(200, body, "application/json; charset=utf-8")
+            if self.path == "/api/login":
+                token = _auth.login(str(payload.get("user", "")),
+                                    str(payload.get("password", "")))
+                self._json(200, {"token": token})
+                return
+            actor = self._actor()
+            if self.path == "/api/ask":
+                sentence = payload.get("sentence", "")
+                if not isinstance(sentence, str) or len(sentence) > 4000:
+                    raise ValueError("sentence")
+                self._json(200, ask(sentence, _tenant, _records.all_records()))
+                return
+            if self.path == "/api/import":
+                if actor["role"] not in ("polgarmester", "intezmenyvezeto",
+                                         "rendszergazda", "ugyvezeto",
+                                         "telephelyvezeto"):
+                    raise AuthError("Ehhez a művelethez vezetői jogosultság kell.")
+                name = str(payload.get("file_name", "import.csv"))
+                data = base64.b64decode(payload.get("content_base64", ""))
+                result = import_xlsx(name, data) if name.lower().endswith(".xlsx") \
+                    else import_csv(name, data)
+                stored = _records.save_import(result.records)
+                self._json(200, {"stored": stored,
+                                 "quarantine_hu": result.issue_list_hu,
+                                 "dropped_pii_columns": result.dropped_pii_columns})
+                return
+            self._json(404, {"error": "not found"})
+        except AuthError as error:
+            self._json(401, {"status": "auth_error", "question_hu": str(error)})
+        except (ValueError, TypeError, KeyError):
+            self._json(400, {"status": "clarification",
+                             "question_hu": "Nem értettem a kérést. Írd le magyarul, egy mondatban, mit vizsgáljak!"})
 
     def log_message(self, *args):
         pass

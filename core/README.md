@@ -75,3 +75,13 @@ kell), nincs migráció/mentés/valódi térkép/offline PWA.
   különben a demó adatsorból.
 - Első admin: `CITIZEN_ADMIN_USER` és `CITIZEN_ADMIN_PASSWORD`
   környezeti változókkal indítva jön létre. Adatbázis: `CITIZEN_DB`.
+
+## Terepi API, térkép-adat, PDF
+
+- `POST /api/frontline/event` — éjszakai esemény rögzítése bejelentkezéssel,
+  feladat automatikusan létrejön, hash-láncolt naplóba kerül.
+- `GET /api/frontline/brief` — reggeli helyzetkép nyitott feladatokkal.
+- `GET /api/map` — GeoJSON a koordinátával rendelkező telephelyekről;
+  koordináta nélküli telephely külön listában, nem kitalált pozícióval.
+- `citizen/pdf_import.py` — szöveges PDF kinyerése lineage-hash-sel;
+  szkennelt PDF karanténüzenetet kap, OCR később cserélhető rétegként.

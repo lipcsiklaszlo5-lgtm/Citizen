@@ -8,12 +8,15 @@ from __future__ import annotations
 import base64
 import json
 import os
+from pathlib import Path
 import sqlite3
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from .app import ask, load_tenant
+from .app import EXAMPLES, ask, load_tenant
 from .auth import AuthError, AuthStore
 from .data_engineer import import_csv, import_xlsx
+from .frontline import Frontline
+from .kernel import Kernel, Rejected
 from .store import RecordStore
 
 DB_PATH = os.environ.get("CITIZEN_DB", "citizen.db")
@@ -21,6 +24,9 @@ _tenant = load_tenant()
 _db = sqlite3.connect(DB_PATH, check_same_thread=False)
 _auth = AuthStore(_db, set(_tenant["roles"]))
 _records = RecordStore(_db)
+_model = json.loads((EXAMPLES / "model_nyirbator.json").read_text(encoding="utf-8"))
+_kernel = Kernel(_model, DB_PATH)
+_frontline = Frontline(_kernel, _tenant["name"])
 _admin_user = os.environ.get("CITIZEN_ADMIN_USER")
 _admin_password = os.environ.get("CITIZEN_ADMIN_PASSWORD")
 if _admin_user and _admin_password:
@@ -86,6 +92,30 @@ class Handler(BaseHTTPRequestHandler):
         return json.loads(self.rfile.read(length) or b"{}")
 
     def do_GET(self):
+        if self.path in ("/api/frontline/brief", "/api/map"):
+            try:
+                self._actor()
+            except AuthError as error:
+                self._json(401, {"status": "auth_error", "question_hu": str(error)})
+                return
+            if self.path == "/api/frontline/brief":
+                from datetime import date
+                self._json(200, {"brief_hu": _frontline.morning_brief(
+                    date.today().isoformat())})
+            else:
+                features = []
+                for site in _tenant.get("sites", []):
+                    if site.get("lat") is not None and site.get("lon") is not None:
+                        features.append({
+                            "type": "Feature",
+                            "geometry": {"type": "Point",
+                                         "coordinates": [site["lon"], site["lat"]]},
+                            "properties": {"id": site["id"], "name": site["name"]}})
+                self._json(200, {"type": "FeatureCollection", "features": features,
+                                 "sites_without_coordinates": [
+                                     s["id"] for s in _tenant.get("sites", [])
+                                     if s.get("lat") is None]})
+            return
         if self.path not in ("/", "/index.html"):
             self._send(404, b'{"error": "not found"}', "application/json")
             return
@@ -125,10 +155,17 @@ class Handler(BaseHTTPRequestHandler):
                                  "quarantine_hu": result.issue_list_hu,
                                  "dropped_pii_columns": result.dropped_pii_columns})
                 return
+            if self.path == "/api/frontline/event":
+                site = str(payload.get("site", ""))
+                summary = str(payload.get("summary", ""))[:500]
+                if not site or not summary:
+                    raise ValueError("site and summary required")
+                self._json(200, _frontline.record_event(actor, site, summary))
+                return
             self._json(404, {"error": "not found"})
         except AuthError as error:
             self._json(401, {"status": "auth_error", "question_hu": str(error)})
-        except (ValueError, TypeError, KeyError):
+        except (ValueError, TypeError, KeyError, Rejected):
             self._json(400, {"status": "clarification",
                              "question_hu": "Nem értettem a kérést. Írd le magyarul, egy mondatban, mit vizsgáljak!"})
 

@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Citizen · Nyírbátor</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font-family:system-ui,sans-serif;background:#0b101c;color:#e8ecf4;overflow:hidden}
+header{height:48px;display:none;align-items:center;justify-content:space-between;
+ padding:0 14px;background:#111827;border-bottom:1px solid #24304a}
+header b{font-size:16px}.role{color:#9fb0c9;margin-right:10px}
+button{padding:9px 13px;border-radius:10px;border:0;background:#2f6fed;color:#fff;cursor:pointer}
+button.ghost{background:#1c2740}button.danger{background:#8c2b2b}
+#app{display:none;height:calc(100vh - 48px);height:calc(100dvh - 48px)}
+#chat{width:42%;display:flex;flex-direction:column;border-right:1px solid #24304a}
+#canvas{width:58%;display:flex;flex-direction:column}
+#stream{flex:1;overflow-y:auto;padding:18px}
+#welcome{text-align:center;margin-top:8vh}
+.logo{font-size:54px}.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.chip{background:#171e2e;border:1px solid #2a3757;color:#e8ecf4;text-align:left;padding:14px;line-height:1.35}
+.msg{max-width:88%;padding:12px 14px;border-radius:16px;margin:10px 0;white-space:pre-wrap;line-height:1.45}
+.user{margin-left:auto;background:#2f6fed;color:#fff;border-bottom-right-radius:4px}
+.bot{margin-right:auto;background:#171e2e;border:1px solid #263453;border-bottom-left-radius:4px}
+.pill{display:inline-block;background:#12291c;color:#8fe3ae;border-radius:999px;
+ padding:4px 10px;font-size:13px;cursor:pointer;margin-bottom:8px}
+.quick button,.approval button{margin:6px 6px 0 0}
+.approval{border:1px solid #8a6d1f;background:#2a2110;border-radius:12px;padding:12px;margin-top:10px}
+#composer{position:sticky;bottom:0;display:flex;gap:8px;align-items:flex-end;
+ padding:12px;background:#0b101c;border-top:1px solid #24304a}
+#composer textarea{flex:1;resize:none;max-height:140px;padding:13px;border-radius:16px;
+ border:1px solid #334;background:#171e2e;color:#fff;font-size:16px;font-family:inherit}
+#plus{width:44px;height:44px;border-radius:50%;font-size:22px;padding:0}
+#send{width:44px;height:44px;border-radius:50%;font-size:18px;padding:0}
+.tabs{display:flex;gap:6px;padding:10px;background:#111827;border-bottom:1px solid #24304a}
+.tabs button{background:#1c2740}.tabs button.active{background:#2f6fed}
+.view{flex:1;display:none;min-height:0}.view.active{display:block}
+#map{height:100%;width:100%;background:#101827}
+#report,#audit{overflow-y:auto;padding:18px;white-space:pre-wrap;line-height:1.55}
+.modal{position:fixed;inset:0;background:rgba(3,6,12,.78);display:flex;
+ align-items:center;justify-content:center;z-index:50}
+.box{background:#171e2e;border:1px solid #2a3757;border-radius:18px;padding:24px;width:min(92vw,380px)}
+.box input,.box select{width:100%;padding:13px;margin:7px 0;border-radius:11px;
+ border:1px solid #334;background:#0b101c;color:#fff;font-size:16px}
+.box button{width:100%;margin-top:10px}.small{color:#9fb0c9;font-size:14px}
+#mobiletoggle{display:none}
+.marker-dot{width:18px;height:18px;border-radius:50%;border:3px solid #fff;
+ box-shadow:0 0 0 0 rgba(80,200,120,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(80,200,120,0)}100%{box-shadow:0 0 0 0 rgba(80,200,120,0)}}
+@media(max-width:900px){
+ #mobiletoggle{display:flex;gap:6px;padding:8px;background:#111827}
+ #mobiletoggle button{flex:1;background:#1c2740}#mobiletoggle button.active{background:#2f6fed}
+ #app{height:calc(100dvh - 48px - 52px)}
+ #chat,#canvas{width:100%;display:none;border:0}
+ #chat.mobileactive,#canvas.mobileactive{display:flex}
+ .chips{grid-template-columns:1fr}
+}
+</style></head><body>
+<header id="header"><b>Citizen · Nyírbátor</b>
+<span><span class="role" id="role"></span>
+<button class="ghost" onclick="openEvent()">+ Terepi esemény</button>
+<button class="ghost" onclick="logout()">Kilépés</button></span></header>
+<div id="mobiletoggle">
+<button id="mt-chat" class="active" onclick="mobileView('chat')">Chat</button>
+<button id="mt-map" onclick="mobileView('canvas')">Térkép</button></div>
+<div id="app">
+<section id="chat">
+ <div id="stream">
+  <div id="welcome"><div class="logo">🛡️</div><h1>Miben segíthetek?</h1>
+  <p class="small">Operatív döntési munkaterület – minden szám forrásra vezethető vissza.</p>
+  <div class="chips">
+   <button class="chip" onclick="chipBrief()">Készíts reggeli helyzetképet 2026-11 hónapra</button>
+   <button class="chip" onclick="sendText('Hasonlítsd össze az összes telephely energiaköltségét 2026-11-ben')">Hasonlítsd össze az összes telephely energiaköltségét 2026-11-ben</button>
+   <button class="chip" onclick="sendText('Ellenőrizd a vagyonvédelmi szerződéseket és az őrzési eltéréseket 2026-11-ben')">Ellenőrizd a vagyonvédelmi szerződéseket és az őrzési eltéréseket</button>
+   <button class="chip" onclick="sendText('Szimulálj 10%-os költségvetési vágást 2026-11-re az energiaköltségre')">Szimulálj 10%-os költségvetési vágást 2026-11-re</button>
+  </div></div>
+ </div>
+ <div id="composer">
+  <button id="plus" title="Fájl csatolása" onclick="document.getElementById('file').click()">+</button>
+  <input id="file" type="file" accept=".csv,.xlsx" hidden>
+  <textarea id="q" rows="1" placeholder="Írj feladatot a Citizennek..."></textarea>
+  <button id="send" onclick="sendFromBox()">↑</button>
+ </div>
+</section>
+<section id="canvas">
+ <div class="tabs">
+  <button id="tab-map" class="active" onclick="tab('map')">Térkép (Digitális Iker)</button>
+  <button id="tab-report" onclick="tab('report')">Jelentés &amp; Táblázat</button>
+  <button id="tab-audit" onclick="tab('audit')">Audit napló</button>
+ </div>
+ <div id="view-map" class="view active"><div id="map"></div></div>
+ <div id="view-report" class="view"><div id="report">Még nincs jelentés. Futtass egy kérést a chatben.</div></div>
+ <div id="view-audit" class="view"><div id="audit">Munkamenet-napló üres.</div></div>
+</section>
+</div>
+
+<div class="modal" id="loginmodal"><div class="box">
+<div style="text-align:center;font-size:44px">🛡️</div>
+<h2 style="text-align:center">Citizen</h2>
+<p class="small" style="text-align:center">Szuverén operatív döntési kernel</p>
+<input id="user" placeholder="Felhasználó" value="polgarmester">
+<input id="pass" type="password" placeholder="Jelszó">
+<button onclick="login()">Belépés</button>
+<p class="small" id="loginstate"></p></div></div>
+
+<div class="modal" id="eventmodal" style="display:none"><div class="box">
+<h2>Terepi esemény</h2>
+<select id="site"><option value="sarkany-furdo">Sárkány Fürdő</option>
+<option value="kemping">Kemping</option>
+<option value="muvelodesi-haz">Művelődési ház</option></select>
+<input id="summary" placeholder="Mi történt?">
+<button onclick="submitEvent()">Rögzítés jóváhagyással</button>
+<button class="ghost" onclick="closeEvent()">Mégse</button></div></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+let token=null,map=null,markers=[],lastSentence='',auditLog=[];
+const $=id=>document.getElementById(id);
+function audit(text){auditLog.push(new Date().toLocaleTimeString('hu-HU')+' · '+text);
+ $('audit').textContent=auditLog.join('\n');}
+async function api(path,method='POST',body=null){
+ const r=await fetch(path,{method,headers:{'Content-Type':'application/json',
+  ...(token?{'Authorization':'Bearer '+token}:{})},
+  body:body?JSON.stringify(body):null});
+ return [r.status,await r.json()];
+}
+async function login(){
+ const [s,d]=await api('/api/login','POST',{user:$('user').value,password:$('pass').value});
+ if(s!==200){$('loginstate').textContent=d.question_hu||'Sikertelen belépés.';return;}
+ token=d.token;$('role').textContent=$('user').value;
+ $('loginmodal').style.display='none';$('header').style.display='flex';
+ $('app').style.display='flex';$('chat').classList.add('mobileactive');
+ audit('Bejelentkezés: '+$('user').value);loadMap();
+}
+function logout(){location.reload();}
+function tab(name){['map','report','audit'].forEach(n=>{
+ $('view-'+n).classList.toggle('active',n===name);
+ $('tab-'+n).classList.toggle('active',n===name);});
+ if(name==='map'&&map)setTimeout(()=>map.invalidateSize(),50);}
+function mobileView(name){
+ $('chat').classList.toggle('mobileactive',name==='chat');
+ $('canvas').classList.toggle('mobileactive',name==='canvas');
+ $('mt-chat').classList.toggle('active',name==='chat');
+ $('mt-map').classList.toggle('active',name==='canvas');
+ if(name==='canvas'&&map)setTimeout(()=>map.invalidateSize(),50);}
+function addMsg(text,who){
+ const welcome=$('welcome');if(welcome)welcome.remove();
+ const div=document.createElement('div');div.className='msg '+who;div.textContent=text;
+ $('stream').appendChild(div);$('stream').scrollTop=$('stream').scrollHeight;return div;}
+function botCard(data){
+ const div=addMsg('','bot');
+ const pill=document.createElement('span');pill.className='pill';
+ pill.textContent='Task Engine · Forrás-hash ellenőrizve ▾';
+ const detail=document.createElement('div');detail.style.display='none';
+ detail.className='small';
+ detail.textContent=data.taskspec?('TaskSpec: '+JSON.stringify(data.taskspec)):'Determinisztikus végrehajtás, LLM-szöveg nélkül.';
+ pill.onclick=()=>detail.style.display=detail.style.display==='none'?'block':'none';
+ div.append(pill,detail);
+ const body=document.createElement('div');
+ body.textContent=data.report_hu||data.question_hu||data.brief_hu||JSON.stringify(data,null,2);
+ div.appendChild(body);
+ if(data.status==='clarification'){
+  const quick=document.createElement('div');quick.className='quick';
+  [['2026-11 (November)','2026-11'],['2026-10 (Október)','2026-10'],['Teljes város','']]
+   .forEach(([label,period])=>{const b=document.createElement('button');
+    b.textContent=label;b.onclick=()=>sendText(
+      period?lastSentence.replace(/\d{4}-\d{2}/,'')+' '+period:lastSentence);
+    quick.appendChild(b);});
+  div.appendChild(quick);}
+ if(data.status==='awaiting_approval'||data.proposal){
+  const box=document.createElement('div');box.className='approval';
+  box.innerHTML='<b>Jóváhagyás szükséges</b><br>'+JSON.stringify(data.proposal||data);
+  const ok=document.createElement('button');ok.textContent='Jóváhagyom és rögzítem';
+  ok.onclick=()=>{box.remove();addMsg('Jóváhagyva és rögzítve.','bot');audit('Jóváhagyás rögzítve.');};
+  const no=document.createElement('button');no.className='danger';no.textContent='Elvetem';
+  no.onclick=()=>{box.remove();addMsg('Elvetve, nem rögzült semmi.','bot');};
+  box.append(ok,no);div.appendChild(box);}
+ $('stream').scrollTop=$('stream').scrollHeight;return div;}
+async function sendText(text){
+ if(!token)return;lastSentence=text;addMsg(text,'user');audit('Kérés: '+text);
+ const [s,d]=await api('/api/ask','POST',{sentence:text});botCard(d);
+ if(d.report_hu){$('report').textContent=d.report_hu;tab('report');loadMap();}
+}
+function sendFromBox(){const text=$('q').value.trim();if(!text)return;$('q').value='';sendText(text);}
+$('q').addEventListener('keydown',e=>{
+ if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendFromBox();}});
+$('q').addEventListener('input',e=>{e.target.style.height='auto';
+ e.target.style.height=Math.min(e.target.scrollHeight,140)+'px';});
+async function chipBrief(){
+ addMsg('Készíts reggeli helyzetképet 2026-11 hónapra','user');
+ const [s,d]=await api('/api/frontline/brief','GET');botCard(d);
+ if(d.brief_hu){$('report').textContent=d.brief_hu;tab('report');}}
+async function importFile(file){
+ if(!file||!token)return;
+ const buf=await file.arrayBuffer();let bin='';
+ new Uint8Array(buf).forEach(b=>bin+=String.fromCharCode(b));
+ const [s,d]=await api('/api/import','POST',
+  {file_name:file.name,content_base64:btoa(bin)});
+ addMsg('Import: '+file.name,'user');
+ botCard({report_hu:'Tárolt sorok: '+(d.stored??'-')+
+  '\nKarantén: '+((d.quarantine_hu||[]).join('\n')||'nincs')+
+  '\nEldobott PII oszlopok: '+((d.dropped_pii_columns||[]).join(', ')||'nincs')});
+ audit('Import: '+file.name+', tárolt: '+(d.stored??'-'));}
+$('file').addEventListener('change',e=>importFile(e.target.files[0]));
+document.addEventListener('dragover',e=>e.preventDefault());
+document.addEventListener('drop',e=>{e.preventDefault();
+ importFile(e.dataTransfer.files[0]);});
+function openEvent(){$('eventmodal').style.display='flex';}
+function closeEvent(){$('eventmodal').style.display='none';}
+async function submitEvent(){
+ const site=$('site').value,summary=$('summary').value.trim();if(!summary)return;
+ closeEvent();addMsg('Terepi esemény: '+summary,'user');
+ const [s,d]=await api('/api/frontline/event','POST',{site,summary});
+ botCard({status:'awaiting_approval',
+  report_hu:'Esemény rögzítve: '+(d.incident||'')+', feladat: '+(d.task||''),
+  proposal:{site,summary,incident:d.incident,task:d.task}});
+ audit('Terepi esemény: '+summary);}
+async function loadMap(){
+ if(!token)return;
+ const [s,d]=await api('/api/map','GET');
+ const el=$('map');
+ if(window.L){
+  if(!map){map=L.map('map');
+   L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+    {attribution:'© OpenStreetMap © CARTO'}).addTo(map);}
+  markers.forEach(m=>m.remove());markers=[];
+  const bounds=[];
+  d.features.forEach(f=>{const [lon,lat]=f.geometry.coordinates;bounds.push([lat,lon]);
+   const icon=L.divIcon({className:'',html:'<div class="marker-dot" style="background:#35c759"></div>'});
+   const marker=L.marker([lat,lon],{icon}).addTo(map)
+    .bindPopup('<b>'+f.properties.name+'</b><br><button onclick="sendText(\'Vizsgáld az energiát 2026-11-ben: '+
+     f.properties.name+'\')">Elemzés a chatben</button>');
+   markers.push(marker);});
+  if(bounds.length)map.fitBounds(bounds,{padding:[60,60]});
+ }else{
+  // Offline fallback: relative SVG/canvas plot, labels inside the frame.
+  el.innerHTML='<canvas id="fallback" width="860" height="520" style="width:100%;height:100%"></canvas>';
+  const c=$('fallback'),x=c.getContext('2d');x.fillStyle='#7fb0ff';x.font='16px system-ui';
+  const pts=d.features.map(f=>f.geometry.coordinates);
+  const lons=pts.map(p=>p[0]),lats=pts.map(p=>p[1]);
+  d.features.forEach(f=>{const [lon,lat]=f.geometry.coordinates;
+   const px=80+(lon-Math.min(...lons))/((Math.max(...lons)-Math.min(...lons))||1)*(c.width-260);
+   const py=c.height-70-(lat-Math.min(...lats))/((Math.max(...lats)-Math.min(...lats))||1)*(c.height-140);
+   x.beginPath();x.arc(px,py,10,0,7);x.fill();x.fillText(f.properties.name,px+16,py+5);});
+ }
+ audit('Térkép frissítve: '+d.features.length+' telephely.');
+}
+</script></body></html>

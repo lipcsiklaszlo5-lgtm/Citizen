@@ -9,8 +9,10 @@ EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
 
 class TestUi(unittest.TestCase):
     def test_page_has_all_panels(self):
-        for marker in ("Bejelentkezés", "Kérdezz magyarul", "Térkép",
-                       "Adatimport", "Terepi esemény", "Reggeli helyzetkép"):
+        for marker in ("Citizen · Nyírbátor", "Írj feladatot a Citizennek",
+                       "Térkép (Digitális Iker)", "Jelentés &amp; Táblázat",
+                       "Audit napló", "+ Terepi esemény",
+                       "Készíts reggeli helyzetképet"):
             self.assertIn(marker, PAGE)
 
     def test_tenant_sites_have_coordinates(self):

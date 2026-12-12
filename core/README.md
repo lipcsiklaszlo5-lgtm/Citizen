@@ -106,3 +106,12 @@ kell), nincs migráció/mentés/valódi térkép/offline PWA.
 Bejelentkezés, magyar kérdés, térképvászon telephelyekkel, adatimport,
 terepi esemény rögzítése és reggeli helyzetkép egy oldalon.
 A nyírbátori koordináták bemutató értékek, élesítés előtt pontosítandók.
+
+## ChatGPT Work + Canvas felület
+
+`citizen/work_ui.html` — teljes képernyős kétpaneles munkaterület:
+bal oldalt beszélgetés indítókártyákkal, visszakérdező gyorsgombokkal,
+jóváhagyó kártyával és drag-and-drop importtal; jobb oldalt térkép
+(Carto Dark Matter, offline canvas-fallbackkel), jelentés és audit fül.
+Mobilon Chat | Térkép kapcsoló, 100dvh, 16px betűméret.
+Backend végpontok változatlanok.

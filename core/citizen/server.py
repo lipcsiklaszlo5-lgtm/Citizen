@@ -88,13 +88,20 @@ class Handler(BaseHTTPRequestHandler):
             self._json(200, {"status": "ok", "service": "citizen-core"})
             return
         if self.path in ("/api/frontline/brief", "/api/map",
-                         "/api/dashboard"):
+                         "/api/dashboard", "/api/objects"):
             try:
                 self._actor()
             except AuthError as error:
                 self._json(401, {"status": "auth_error", "question_hu": str(error)})
                 return
-            if self.path == "/api/dashboard":
+            if self.path == "/api/objects":
+                records = _records.all_records()
+                self._json(200, {
+                    "tenant": _tenant["name"],
+                    "sites": _tenant.get("sites", []),
+                    "record_count": len(records),
+                    "metrics": sorted({r["metric"] for r in records})})
+            elif self.path == "/api/dashboard":
                 records = _records.all_records()
                 if not records:
                     from .app import DEMO_CSV

@@ -58,3 +58,10 @@ Független adversarial átvizsgálás után javítva, regressziós tesztekkel
 Továbbra sem éles rendszer: nincs bejelentkezés/valódi jogosultság,
 az XLSX-olvasó minimális, a magyar elemző kulcsszavas (eval-készlet
 kell), nincs migráció/mentés/valódi térkép/offline PWA.
+
+## Következő réteg — bejelentkezés és tartós adattárolás
+
+- `citizen/auth.py` — PBKDF2 jelszóhash, hash-elt munkamenet-tokenek
+  lejárattal, tenant szerepkörök kikényszerítése.
+- `citizen/store.py` — importált rekordok tartós tárolása lineage-dzsel;
+  meglévő kulcsot soha nem ír felül csendben.

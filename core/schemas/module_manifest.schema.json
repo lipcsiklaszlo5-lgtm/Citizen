@@ -1,0 +1,15 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"ModuleManifest","type":"object","additionalProperties":false,
+"required":["schema_version","name","version","core_compatibility","provides"],
+"properties":{
+ "schema_version":{"type":"integer","enum":[1]},
+ "name":{"type":"string","pattern":"^[a-z][a-z0-9_]*$"},
+ "version":{"type":"string","pattern":"^\\d+\\.\\d+\\.\\d+$"},
+ "core_compatibility":{"type":"string","pattern":"^>=\\d+\\.\\d+\\.\\d+ <\\d+\\.\\d+\\.\\d+$"},
+ "provides":{"type":"object","additionalProperties":false,"properties":{
+   "object_types":{"type":"array","items":{"type":"string","pattern":"^[A-Z][A-Za-z0-9]*$"}},
+   "actions":{"type":"array","items":{"type":"string","pattern":"^[a-z][a-z0-9_]*$"}},
+   "operations":{"type":"array","items":{"type":"string","pattern":"^[a-z][a-z0-9_]*$"}},
+   "importers":{"type":"array","items":{"type":"string","pattern":"^[a-z][a-z0-9_]*$"}},
+   "report_sections":{"type":"array","items":{"type":"string","pattern":"^[a-z][a-z0-9_]*$"}}}},
+ "permissions":{"type":"array","items":{"type":"string","enum":["read","write","admin"]}}
+}}

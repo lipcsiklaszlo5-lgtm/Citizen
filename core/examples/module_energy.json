@@ -1,0 +1,4 @@
+{"schema_version":1,"name":"energy","version":"0.1.0","core_compatibility":">=0.1.0 <1.0.0",
+"provides":{"object_types":["Meter"],"actions":["record_reading"],
+"operations":["analyze_energy"],"importers":["utility_invoice_csv"],
+"report_sections":["energy_summary"]},"permissions":["read","write"]}

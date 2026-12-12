@@ -1,0 +1,5 @@
+{"schema_version":1,"tenant_id":"minta-kkv","name":"Minta Logisztika Kft.","locale":"hu-HU",
+"roles":["ugyvezeto","telephelyvezeto","karbantarto","rendszergazda"],
+"sites":[
+ {"id":"raktar-1","name":"Központi raktár","aliases":["raktár"]},
+ {"id":"uzem-1","name":"Gyártóüzem","aliases":["üzem"]}]}

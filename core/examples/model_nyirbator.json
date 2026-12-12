@@ -1,0 +1,139 @@
+{
+ "tenant_id": "nyirbator",
+ "roles": [
+  "polgarmester",
+  "intezmenyvezeto",
+  "szolgaltato",
+  "karbantarto"
+ ],
+ "types": {
+  "Site": [
+   "active",
+   "closed"
+  ],
+  "Incident": [
+   "reported",
+   "assigned",
+   "resolved",
+   "closed"
+  ],
+  "Task": [
+   "open",
+   "in_progress",
+   "done"
+  ],
+  "Key": [
+   "held",
+   "issued",
+   "lost"
+  ]
+ },
+ "actions": {
+  "assign_incident": {
+   "type": "Incident",
+   "from": [
+    "reported"
+   ],
+   "to": "assigned",
+   "roles": [
+    "intezmenyvezeto"
+   ],
+   "required": [
+    "assignee"
+   ]
+  },
+  "resolve_incident": {
+   "type": "Incident",
+   "from": [
+    "assigned"
+   ],
+   "to": "resolved",
+   "roles": [
+    "karbantarto",
+    "szolgaltato"
+   ],
+   "required": [
+    "note"
+   ]
+  },
+  "close_incident": {
+   "type": "Incident",
+   "from": [
+    "resolved"
+   ],
+   "to": "closed",
+   "roles": [
+    "intezmenyvezeto"
+   ]
+  },
+  "start_task": {
+   "type": "Task",
+   "from": [
+    "open"
+   ],
+   "to": "in_progress",
+   "roles": [
+    "karbantarto",
+    "szolgaltato"
+   ]
+  },
+  "finish_task": {
+   "type": "Task",
+   "from": [
+    "in_progress"
+   ],
+   "to": "done",
+   "roles": [
+    "karbantarto",
+    "szolgaltato"
+   ],
+   "required": [
+    "note"
+   ]
+  },
+  "issue_key": {
+   "type": "Key",
+   "from": [
+    "held"
+   ],
+   "to": "issued",
+   "roles": [
+    "szolgaltato"
+   ],
+   "required": [
+    "recipient"
+   ]
+  },
+  "return_key": {
+   "type": "Key",
+   "from": [
+    "issued"
+   ],
+   "to": "held",
+   "roles": [
+    "szolgaltato"
+   ]
+  },
+  "report_key_lost": {
+   "type": "Key",
+   "from": [
+    "held",
+    "issued"
+   ],
+   "to": "lost",
+   "roles": [
+    "szolgaltato",
+    "intezmenyvezeto"
+   ],
+   "required": [
+    "note"
+   ]
+  }
+ },
+ "relations": [
+  "reported_at",
+  "covers",
+  "operates",
+  "parent_of"
+ ]
+}

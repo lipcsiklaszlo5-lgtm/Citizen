@@ -1,0 +1,60 @@
+# Citizen Core
+
+Szuverén, lokálisan futó operatív döntési kernel. Python mag,
+nyelvfüggetlen JSON-szerződésekkel, hogy a mag később Rustba
+portolható legyen a szerződések mögött.
+
+## Fázis 0 — Szerződések és modulhatárok
+
+- `schemas/` — TaskSpec, OperationContract, eseményformátum,
+  modul-manifest, tenant séma (JSON Schema).
+- `citizen/contracts.py` — szerződés-validáció és modulregiszter
+  ütközésvizsgálattal, csak standard könyvtárral.
+- `examples/` — Nyírbátor és KKV tenant példa, minta-modul manifest.
+- `tests/` — szerződés- és regisztertesztek.
+
+Teszt: `python3 -m unittest discover -s tests -v`
+
+## Fázis 1–7 — A teljes lánc
+
+- `citizen/kernel.py` — ontológia, állapotgépek, akciószerződések,
+  SHA-256 hash-láncolt eseménynapló, időutazás, GeoJSON.
+- `citizen/data_engineer.py` — CSV/XLSX import, mértékegység-normalizálás,
+  karantén hiánylistával, lineage, PII Guard.
+- `citizen/analyst.py` — anomália, hiányzó időszak, SLA-rekonciliáció,
+  kontrafaktuális szimuláció. Determinisztikus, LLM nélkül.
+- `citizen/task_engine.py` — OperationContract regiszter, DAG-tervezés,
+  magyar visszakérdezés, staged jóváhagyás módosításnál.
+- `citizen/language.py` — magyar elemző tagadással és kivétellel,
+  cserélhető LlmProvider szerződés guardraillel.
+- `citizen/report.py` — determinisztikus magyar jelentés és reggeli brief.
+- `citizen/frontline.py` — éjszakai eseményből feladat és reggeli helyzetkép.
+- `citizen/app.py` — végponttól végpontig demó: magyar mondat → TaskSpec →
+  elemzés → jelentés.
+- `citizen/server.py` — helyi chat felület: `python3 -m citizen.server`,
+  majd http://127.0.0.1:8765
+
+Két tenant példa (Nyírbátor és KKV) ugyanazon a magon fut, kódmódosítás
+nélkül: `examples/model_nyirbator.json`, `examples/model_kkv.json`.
+
+## Robusztussági audit (2026-12-12)
+
+Független adversarial átvizsgálás után javítva, regressziós tesztekkel
+(`tests/test_hardening.py`, összesen 58 teszt):
+
+- A kizárt telephely nem jelenhet meg a jelentésben más néven sem
+  (telephely-azonosítás tenant aliasokkal, eredményre tesztelve).
+- A jóváhagyó kártya szerveroldalon rögzített, kontextushoz kötött és
+  egyszer használható; hamisított vagy újrajátszott jóváhagyás nem fut.
+- Import: érvénytelen hónap, NaN/inf és kétértelmű számformátum
+  (1.234) karanténba megy; XLSX-ben az üres cellák nem csúsztatják el
+  az oszlopokat; windows-1250 CSV is olvasható.
+- Kernel: ismeretlen szerepkör nem írhat, a 0 érték valós érték,
+  koordináták validáltak, párhuzamos írás nem szakítja szét a
+  hash-láncot, másik tenant adatbázisa nem nyitható meg.
+- Magyar elemző: "nem X, hanem Y" tagadás, összetett szavak
+  (energiaköltség) egy mutatóként, hónaptartomány megmarad.
+
+Továbbra sem éles rendszer: nincs bejelentkezés/valódi jogosultság,
+az XLSX-olvasó minimális, a magyar elemző kulcsszavas (eval-készlet
+kell), nincs migráció/mentés/valódi térkép/offline PWA.

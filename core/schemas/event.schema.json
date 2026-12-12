@@ -1,0 +1,13 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"Event","type":"object","additionalProperties":false,
+"required":["schema_version","seq","tenant_id","type","actor_id","timestamp","payload","prev_hash","hash"],
+"properties":{
+ "schema_version":{"type":"integer","enum":[1]},
+ "seq":{"type":"integer","minimum":1},
+ "tenant_id":{"type":"string","pattern":"^[a-z0-9][a-z0-9-]*$"},
+ "type":{"type":"string","pattern":"^[a-z][a-z0-9_.]*$"},
+ "actor_id":{"type":"string","minLength":1},
+ "timestamp":{"type":"string","pattern":"^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}"},
+ "payload":{"type":"object"},
+ "prev_hash":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+ "hash":{"type":"string","pattern":"^[0-9a-f]{64}$"}
+}}

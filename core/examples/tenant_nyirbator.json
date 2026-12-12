@@ -1,0 +1,6 @@
+{"schema_version":1,"tenant_id":"nyirbator","name":"Nyírbátor Város Önkormányzata","locale":"hu-HU",
+"roles":["polgarmester","intezmenyvezeto","szolgaltato","rendszergazda"],
+"sites":[
+ {"id":"sarkany-furdo","name":"Sárkány Wellness és Gyógyfürdő","aliases":["strand","fürdő"]},
+ {"id":"kemping","name":"Sárkány Apartman és Kemping","aliases":["kemping"]},
+ {"id":"muvelodesi-haz","name":"Nyírbátori Művelődési Központ és Könyvtár","aliases":["művelődési ház"]}]}

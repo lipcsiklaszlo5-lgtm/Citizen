@@ -1,0 +1,13 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"TaskSpec","type":"object","additionalProperties":false,
+"required":["schema_version","intent"],
+"properties":{
+ "schema_version":{"type":"integer","enum":[1]},
+ "intent":{"type":"string","enum":["query","analyze","report","simulate","action"]},
+ "focus_metrics":{"type":"array","items":{"type":"string","minLength":1}},
+ "exclude_metrics":{"type":"array","items":{"type":"string","minLength":1}},
+ "include_sites":{"type":"array","items":{"type":"string","minLength":1}},
+ "exclude_sites":{"type":"array","items":{"type":"string","minLength":1}},
+ "period":{"type":"object","additionalProperties":false,"required":["from","to"],"properties":{"from":{"type":"string","pattern":"^\\d{4}-\\d{2}(-\\d{2})?$"},"to":{"type":"string","pattern":"^\\d{4}-\\d{2}(-\\d{2})?$"}}},
+ "parameters":{"type":"object"},
+ "action":{"type":"string","pattern":"^[a-z][a-z0-9_]*$"}
+}}

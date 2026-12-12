@@ -1,0 +1,12 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"OperationContract","type":"object","additionalProperties":false,
+"required":["schema_version","name","version","requires","provides","permission","mutates"],
+"properties":{
+ "schema_version":{"type":"integer","enum":[1]},
+ "name":{"type":"string","pattern":"^[a-z][a-z0-9_]*$"},
+ "version":{"type":"string","pattern":"^\\d+\\.\\d+\\.\\d+$"},
+ "requires":{"type":"array","items":{"type":"string","minLength":1}},
+ "provides":{"type":"array","items":{"type":"string","minLength":1}},
+ "permission":{"type":"string","enum":["read","write","admin"]},
+ "mutates":{"type":"boolean"},
+ "description":{"type":"string"}
+}}

@@ -1,0 +1,120 @@
+{
+ "tenant_id": "minta-kkv",
+ "roles": [
+  "ugyvezeto",
+  "telephelyvezeto",
+  "karbantarto"
+ ],
+ "types": {
+  "Site": [
+   "active",
+   "closed"
+  ],
+  "Incident": [
+   "reported",
+   "assigned",
+   "resolved",
+   "closed"
+  ],
+  "Task": [
+   "open",
+   "in_progress",
+   "done"
+  ],
+  "Asset": [
+   "operating",
+   "maintenance",
+   "retired"
+  ]
+ },
+ "actions": {
+  "assign_incident": {
+   "type": "Incident",
+   "from": [
+    "reported"
+   ],
+   "to": "assigned",
+   "roles": [
+    "telephelyvezeto"
+   ],
+   "required": [
+    "assignee"
+   ]
+  },
+  "resolve_incident": {
+   "type": "Incident",
+   "from": [
+    "assigned"
+   ],
+   "to": "resolved",
+   "roles": [
+    "karbantarto"
+   ],
+   "required": [
+    "note"
+   ]
+  },
+  "close_incident": {
+   "type": "Incident",
+   "from": [
+    "resolved"
+   ],
+   "to": "closed",
+   "roles": [
+    "telephelyvezeto"
+   ]
+  },
+  "start_task": {
+   "type": "Task",
+   "from": [
+    "open"
+   ],
+   "to": "in_progress",
+   "roles": [
+    "karbantarto"
+   ]
+  },
+  "finish_task": {
+   "type": "Task",
+   "from": [
+    "in_progress"
+   ],
+   "to": "done",
+   "roles": [
+    "karbantarto"
+   ],
+   "required": [
+    "note"
+   ]
+  },
+  "send_to_maintenance": {
+   "type": "Asset",
+   "from": [
+    "operating"
+   ],
+   "to": "maintenance",
+   "roles": [
+    "karbantarto"
+   ],
+   "required": [
+    "note"
+   ]
+  },
+  "return_to_operation": {
+   "type": "Asset",
+   "from": [
+    "maintenance"
+   ],
+   "to": "operating",
+   "roles": [
+    "telephelyvezeto"
+   ]
+  }
+ },
+ "relations": [
+  "reported_at",
+  "covers",
+  "operates",
+  "parent_of"
+ ]
+}

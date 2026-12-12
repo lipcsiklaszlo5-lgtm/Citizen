@@ -14,6 +14,7 @@ import json
 import os
 import re
 import ssl
+from datetime import date
 import time
 
 from .contracts import ContractError, validate
@@ -62,7 +63,7 @@ class GeminiProvider:
         body = {
             "system_instruction": {"parts": [{"text": SYSTEM}]},
             "contents": [{"parts": [{"text":
-                f"Telephelykódok: {codes}. Mondat: {scrubbed}"}]}],
+                f"Mai dátum: {date.today().isoformat()}. Telephelykódok: {codes}. Mondat: {scrubbed}"}]}],
             "generationConfig": {
                 "temperature": 0, "maxOutputTokens": 300,
                 "responseMimeType": "application/json",
@@ -93,6 +94,9 @@ class GeminiProvider:
             payload = json.loads(raw)
             content = payload["candidates"][0]["content"]["parts"][0]["text"]
             proposal = json.loads(content)
+            if "clarification" in proposal:
+                from .task_engine import ClarificationNeeded
+                raise ClarificationNeeded(str(proposal["clarification"]))
             for field in ("include_sites", "exclude_sites"):
                 proposal[field] = [mapping.get(code, code)
                                    for code in proposal.get(field, [])]

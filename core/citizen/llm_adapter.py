@@ -11,18 +11,28 @@ from __future__ import annotations
 import http.client
 import json
 import os
+from datetime import date
 
 from .contracts import ContractError, validate
 from .language import guardrail_llm_proposal
 from .task_engine import ClarificationNeeded
 
 SYSTEM = (
-    "Magyar feladatot értelmezel. Kizárólag JSON-t adj vissza TaskSpec "
-    "formában: schema_version=1, intent (query|analyze|report|simulate), "
-    "focus_metrics, exclude_metrics, include_sites, exclude_sites, "
-    "period {from,to} YYYY-MM formában. Mutatók: energia, őrzés, "
-    "karbantartás, költség, bevétel. Tagadást és kivételt tarts tiszteletben. "
-    "Dátumot ne találj ki. Számítást ne végezz."
+    "Magyar feladatot értelmezel. Kizárólag JSON-t adj vissza. "
+    "Ha a kérés irreleváns, hiányos (nincs mutató vagy időszak), vagy "
+    "adatmódosítást kér, ezt add vissza: {\"clarification\": \"magyar kérdés\"}. "
+    "Egyébként TaskSpec: schema_version=1, intent, focus_metrics, "
+    "exclude_metrics, include_sites, exclude_sites, period {from,to} "
+    "YYYY-MM formában, parameters. Intent: vizsgáld/mutasd/mennyi/"
+    "ellenőrizd/hasonlítsd = analyze; jelentés/összefoglaló = report; "
+    "szimulálj/mi lenne ha = simulate. Mutatók: energia, őrzés, "
+    "karbantartás, költség, bevétel. Az energiaköltség egyetlen mutató: "
+    "energia, nem energia+költség. Szimulációnál parameters.change_percent "
+    "kötelező: vágás/csökkentés negatív, növekedés pozitív szám. "
+    "Tagadást és kivételt tarts tiszteletben. Dátumot ne találj ki: "
+    "év nélküli hónap a megadott mai dátum évéhez tartozik, tavaly = "
+    "előző év, elmúlt hónap = a mai dátum előtti hónap. "
+    "Számítást ne végezz."
 )
 
 
@@ -51,7 +61,7 @@ class LocalLlmProvider:
             "stream": False,
             "messages": [
                 {"role": "system", "content": SYSTEM},
-                {"role": "user", "content": sentence},
+                {"role": "user", "content": f"Mai dátum: {date.today().isoformat()}. Mondat: {sentence}"},
             ],
             "response_format": {"type": "json_object"},
         }
@@ -73,6 +83,8 @@ class LocalLlmProvider:
         try:
             content = json.loads(raw)["choices"][0]["message"]["content"]
             proposal = json.loads(content)
+            if "clarification" in proposal:
+                raise ClarificationNeeded(str(proposal["clarification"]))
             validate("taskspec", proposal)
         except (ValueError, KeyError, IndexError, TypeError, ContractError) as error:
             raise LlmUnavailable(f"Érvénytelen modell-javaslat: {error}")

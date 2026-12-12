@@ -70,24 +70,41 @@ def ask(sentence: str, tenant: dict | None = None,
         stored_records: list[dict] | None = None,
         llm_provider=None) -> dict:
     tenant = tenant or load_tenant()
+    # Gemini interprets first when configured; the deterministic core
+    # validates, calculates and reports. A Gemini proposal must pass
+    # the deterministic guardrail whenever the deterministic parser
+    # understood the sentence; on any provider failure the
+    # deterministic path stands.
+    if llm_provider is None:
+        from .gemini_adapter import GeminiProvider
+        llm_provider = GeminiProvider.from_env()
+    deterministic_spec = None
+    deterministic_error = None
     try:
-        spec = parse_hu(sentence, tenant)
+        deterministic_spec = parse_hu(sentence, tenant)
     except ClarificationNeeded as error:
-        # Deterministic parser first, always. The optional LLM provider
-        # only gets a chance when the deterministic path asks back, and
-        # its proposal still passes schema validation in the adapter.
-        if llm_provider is None:
-            from .gemini_adapter import GeminiProvider
-            llm_provider = GeminiProvider.from_env()
-        if llm_provider is None:
-            return {"status": "clarification", "question_hu": error.question_hu}
+        deterministic_error = error
+    spec = None
+    if llm_provider is not None:
         try:
-            spec = llm_provider.propose_taskspec(sentence, tenant)
+            proposal = llm_provider.propose_taskspec(sentence, tenant)
+            if deterministic_spec is not None:
+                from .language import guardrail_llm_proposal
+                spec = guardrail_llm_proposal(proposal, deterministic_spec)
+            else:
+                spec = proposal
         except ClarificationNeeded as llm_error:
-            return {"status": "clarification",
-                    "question_hu": llm_error.question_hu}
+            if deterministic_spec is None:
+                return {"status": "clarification",
+                        "question_hu": llm_error.question_hu}
         except Exception:
-            return {"status": "clarification", "question_hu": error.question_hu}
+            spec = None
+    if spec is None:
+        if deterministic_spec is not None:
+            spec = deterministic_spec
+        else:
+            return {"status": "clarification",
+                    "question_hu": deterministic_error.question_hu}
     if len(spec["focus_metrics"]) > 1:
         return {"status": "clarification",
                 "question_hu": "Egyszerre egy mutatót tudok bizonyítottan "

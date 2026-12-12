@@ -17,14 +17,23 @@ class Frontline:
         self._counter = max(suffixes, default=0)
 
     def record_event(self, actor: dict, site: str, summary: str,
-                     create_task: bool = True) -> dict:
+                     create_task: bool = True,
+                     client_event_id: str | None = None) -> dict:
+        # Offline sync idempotency: a retried submission with the same
+        # client_event_id returns the original incident, never a copy.
+        if client_event_id:
+            for obj in self.kernel.list_objects("Incident"):
+                if obj["props"].get("client_event_id") == client_event_id:
+                    return {"incident": obj["id"], "task": None,
+                            "duplicate": True}
         types = self.kernel.spec["types"]
         if "Incident" not in types or (create_task and "Task" not in types):
             raise ValueError("model has no Incident/Task type")
         self._counter += 1
         incident_id = f"inc-{self._counter:04d}"
         self.kernel.create_object(actor, incident_id, "Incident", "reported",
-                                  {"site": site, "summary": summary})
+                                  {"site": site, "summary": summary,
+                                  "client_event_id": client_event_id})
         task_id = None
         if create_task:
             task_id = f"task-{self._counter:04d}"

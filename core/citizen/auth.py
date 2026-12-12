@@ -50,6 +50,9 @@ class AuthStore:
               token_hash TEXT PRIMARY KEY, user_id TEXT, expires INTEGER);
             CREATE TABLE IF NOT EXISTS login_attempts(
               user_id TEXT, attempted_at INTEGER, success INTEGER);
+            CREATE TABLE IF NOT EXISTS password_resets(
+              token_hash TEXT PRIMARY KEY, user_id TEXT, expires INTEGER,
+              used INTEGER);
             """)
 
     def create_user(self, user_id: str, role: str, password: str) -> dict:
@@ -103,3 +106,33 @@ class AuthStore:
         token_hash = hashlib.sha256(token.encode()).hexdigest()
         with self.db:
             self.db.execute("DELETE FROM sessions WHERE token_hash=?", (token_hash,))
+
+
+    def create_password_reset(self, user_id: str) -> str:
+        """Single-use, hashed, 30-minute reset token (admin-issued)."""
+        if not self.db.execute("SELECT 1 FROM users WHERE id=?",
+                               (user_id,)).fetchone():
+            raise AuthError("Ismeretlen felhasználó.")
+        token = secrets.token_urlsafe(32)
+        with self.db:
+            self.db.execute(
+                "INSERT INTO password_resets VALUES (?,?,?,0)",
+                (hashlib.sha256(token.encode()).hexdigest(), user_id,
+                 int(time.time()) + 1800))
+        return token
+
+    def reset_password(self, token: str, new_password: str) -> None:
+        token_hash = hashlib.sha256(token.encode()).hexdigest()
+        row = self.db.execute(
+            "SELECT user_id, expires, used FROM password_resets "
+            "WHERE token_hash=?", (token_hash,)).fetchone()
+        if row is None or row[2] or row[1] < int(time.time()):
+            raise AuthError("A visszaállító hivatkozás érvénytelen vagy lejárt.")
+        with self.db:
+            self.db.execute(
+                "UPDATE users SET password_hash=? WHERE id=?",
+                (hash_password(new_password), row[0]))
+            self.db.execute(
+                "UPDATE password_resets SET used=1 WHERE token_hash=?",
+                (token_hash,))
+            self.db.execute("DELETE FROM sessions WHERE user_id=?", (row[0],))

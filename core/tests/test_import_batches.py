@@ -38,3 +38,19 @@ class TestImportBatches(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestGodMode(unittest.TestCase):
+    def test_update_delete_and_audit(self):
+        store = RecordStore(sqlite3.connect(":memory:"))
+        batch = store.save_import_batch([record()], "x.csv", "polgarmester")
+        updated = store.god_update_record(
+            "furdo", "2026-11", "energia", 250, "polgarmester")
+        self.assertEqual(updated["old_value"], 100)
+        self.assertEqual(store.all_records()[0]["value"], 250)
+        deleted = store.god_delete_batch(batch["batch_id"], "polgarmester")
+        self.assertEqual(deleted["deleted_records"], 1)
+        self.assertEqual(store.all_records(), [])
+        actions = [e["action"] for e in store.audit_events()]
+        self.assertIn("god_update", actions)
+        self.assertIn("god_delete_batch", actions)

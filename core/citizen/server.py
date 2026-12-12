@@ -212,6 +212,34 @@ class Handler(BaseHTTPRequestHandler):
                     return
                 self._json(200, result)
                 return
+            if self.path.startswith("/api/god/"):
+                if actor["role"] not in ("polgarmester", "rendszergazda"):
+                    raise AuthError(
+                        "God mode csak polgármesternek és rendszergazdának.")
+                try:
+                    if self.path == "/api/god/update-record":
+                        result = _records.god_update_record(
+                            str(payload.get("site", "")),
+                            str(payload.get("period", "")),
+                            str(payload.get("metric", "")),
+                            float(payload.get("value")), actor["id"])
+                    elif self.path == "/api/god/delete-record":
+                        result = _records.god_delete_record(
+                            str(payload.get("site", "")),
+                            str(payload.get("period", "")),
+                            str(payload.get("metric", "")), actor["id"])
+                    elif self.path == "/api/god/delete-batch":
+                        result = _records.god_delete_batch(
+                            str(payload.get("batch_id", "")), actor["id"])
+                    else:
+                        self._json(404, {"error": "not found"})
+                        return
+                except (ValueError, TypeError) as error:
+                    self._json(400, {"status": "error",
+                                     "question_hu": str(error)})
+                    return
+                self._json(200, result)
+                return
             if self.path == "/api/approvals":
                 self._json(200, {"pending": _approvals.pending()})
                 return

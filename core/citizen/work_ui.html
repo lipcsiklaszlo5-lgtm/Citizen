@@ -214,8 +214,36 @@ function renderAudit(){const box=$('audit');box.innerHTML='';
      {batch_id:b.id,reason:'téves export'});
     audit('Köteg tévesnek jelölve: '+b.file_name);
     loadImports();loadDashboard();};
-   row.appendChild(btn);}
+   row.appendChild(btn);
+   const del=document.createElement('button');
+   del.textContent='God: köteg törlése';del.className='chip';
+   del.style.color='#c00';
+   del.onclick=async()=>{if(!confirm('Biztosan törlöd a köteg összes rekordját? Az audit rögzíti.'))return;
+    const [s,d]=await api('/api/god/delete-batch','POST',{batch_id:b.id});
+    if(s!==200)alert(d.question_hu||'Nincs jogosultság.');
+    loadImports();loadDashboard();};
+   row.appendChild(del);}
   box.appendChild(row);});
+ const god=document.createElement('div');god.style.marginTop='16px';
+ god.innerHTML='<b>God mode</b> (polgármester / rendszergazda)'+
+  '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">'+
+  '<input id="god-site" placeholder="telephely id" style="flex:1">'+
+  '<input id="god-period" placeholder="2026-11" style="width:90px">'+
+  '<input id="god-metric" placeholder="energia" style="width:110px">'+
+  '<input id="god-value" placeholder="új érték" style="width:110px">'+
+  '<button class="chip" id="god-update">Módosítás</button>'+
+  '<button class="chip" id="god-delete" style="color:#c00">Rekord törlése</button></div>';
+ box.appendChild(god);
+ const godCall=async(path,extra)=>{const payload={site:$('god-site').value,
+   period:$('god-period').value,metric:$('god-metric').value,...extra};
+  const [s,d]=await api(path,'POST',payload);
+  alert(s===200?'Rögzítve az audit naplóba.':(d.question_hu||'Hiba'));
+  loadImports();loadDashboard();};
+ god.querySelector('#god-update').onclick=()=>godCall(
+   '/api/god/update-record',{value:Number($('god-value').value)});
+ god.querySelector('#god-delete').onclick=()=>{
+   if(confirm('Biztosan törlöd ezt a rekordot? Az audit rögzíti.'))
+     godCall('/api/god/delete-record',{});};
  const log=document.createElement('div');log.style.marginTop='14px';
  log.style.whiteSpace='pre-wrap';
  log.textContent='Audit napló\n'+(window._auditEvents||[])

@@ -105,3 +105,51 @@ class RecordStore:
             "ORDER BY r.site, r.period")
         return [{"site": r[0], "period": r[1], "metric": r[2], "value": r[3],
                  "unit": r[4], "lineage": json.loads(r[5])} for r in rows]
+    # God mode: mayor/admin only, enforced by the server role check.
+    # Every change writes before/after into the persistent audit log.
+    def god_update_record(self, site, period, metric, new_value, actor):
+        row = self.db.execute(
+            "SELECT value FROM records WHERE site=? AND period=? AND metric=?",
+            (site, period, metric)).fetchone()
+        if row is None:
+            raise ValueError("A rekord nem található.")
+        with self.db:
+            self.db.execute(
+                "UPDATE records SET value=? WHERE site=? AND period=? "
+                "AND metric=?", (new_value, site, period, metric))
+        self.audit(actor, "god_update",
+                   f"{site} {period} {metric}: {row[0]} -> {new_value}")
+        return {"site": site, "period": period, "metric": metric,
+                "old_value": row[0], "new_value": new_value}
+
+    def god_delete_record(self, site, period, metric, actor):
+        row = self.db.execute(
+            "SELECT value FROM records WHERE site=? AND period=? AND metric=?",
+            (site, period, metric)).fetchone()
+        if row is None:
+            raise ValueError("A rekord nem található.")
+        with self.db:
+            self.db.execute(
+                "DELETE FROM records WHERE site=? AND period=? AND metric=?",
+                (site, period, metric))
+        self.audit(actor, "god_delete",
+                   f"{site} {period} {metric} törölve, érték volt: {row[0]}")
+        return {"deleted": True, "old_value": row[0]}
+
+    def god_delete_batch(self, batch_id, actor):
+        row = self.db.execute(
+            "SELECT file_name, stored FROM import_batches WHERE id=?",
+            (batch_id,)).fetchone()
+        if row is None:
+            raise ValueError("A köteg nem található.")
+        with self.db:
+            cursor = self.db.execute(
+                "DELETE FROM records WHERE batch_id=?", (batch_id,))
+            self.db.execute(
+                "UPDATE import_batches SET status='deleted', marked_by=?, "
+                "marked_at=? WHERE id=?",
+                (actor, int(time.time()), batch_id))
+        self.audit(actor, "god_delete_batch",
+                   f"Köteg {batch_id[:8]} ({row[0]}) törölve, "
+                   f"{cursor.rowcount} rekord")
+        return {"batch_id": batch_id, "deleted_records": cursor.rowcount}

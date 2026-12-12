@@ -28,7 +28,28 @@ from .dashboard import dashboard_payload
 from .site_state import site_states
 from .store import RecordStore
 
-DB_PATH = os.environ.get("CITIZEN_DB", "citizen.db")
+def _default_db_path() -> str:
+    """Absolute database path, independent of the start directory.
+
+    A relative path meant starting the server from another folder
+    silently created an empty database and imports seemed to vanish.
+    Existing databases next to the code are adopted once.
+    """
+    target = Path.home() / ".local" / "share" / "citizen" / "citizen.db"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if not target.exists():
+        candidates = [Path.cwd() / "citizen.db",
+                      Path(__file__).resolve().parent.parent / "citizen.db",
+                      Path.cwd() / "core" / "citizen.db"]
+        existing = [c for c in candidates if c.exists()]
+        if existing:
+            import shutil
+            shutil.copy2(max(existing, key=lambda c: c.stat().st_size),
+                         target)
+    return str(target)
+
+
+DB_PATH = os.environ.get("CITIZEN_DB") or _default_db_path()
 _tenant = load_tenant()
 _db = sqlite3.connect(DB_PATH, check_same_thread=False)
 _auth = AuthStore(_db, set(_tenant["roles"]))
@@ -115,7 +136,12 @@ class Handler(BaseHTTPRequestHandler):
                     by_spelling, _ = _site_resolver(_tenant)
                     records = [r | {"site": by_spelling.get(
                         _fold(r["site"]), r["site"])} for r in records]
-                self._json(200, dashboard_payload(_tenant, records))
+                payload = dashboard_payload(_tenant, records)
+                payload["record_count"] = len(records)
+                payload["data_source"] = (
+                    "importált adat" if _records.all_records()
+                    else "bemutató adat")
+                self._json(200, payload)
             elif self.path == "/api/frontline/brief":
                 from datetime import date
                 self._json(200, {"brief_hu": _frontline.morning_brief(

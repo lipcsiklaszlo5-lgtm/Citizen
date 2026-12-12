@@ -447,7 +447,7 @@ async function loadDashboard(){
  if(!token)return;const [s,d]=await api('/api/dashboard','GET');
  if(s!==200)return;
  const k=d.kpi;
- let html='<div class="hero fadeup"><span class="live"><i></i>Élő predikció · '+new Date().toLocaleTimeString('hu-HU')+'</span><h2>Nyírbátor operatív jövőképe</h2>'+'<p>Automatikus előrejelzés, kockázat és döntési javaslat a betöltött adatokból.</p></div>'+'<div class="kpis">'+
+ let html='<div class="hero fadeup"><span class="live"><i></i>Élő predikció · '+new Date().toLocaleTimeString('hu-HU')+'</span><h2>Nyírbátor operatív jövőképe</h2>'+'<p>Adatforrás: '+(d.data_source||'ismeretlen')+' · '+(d.record_count??0)+' rekord. Automatikus előrejelzés és döntési javaslat.</p></div>'+'<div class="kpis">'+
   '<div class="kpi"><span>Legutóbbi havi összesen</span><b>'+fmtFt(k.total_latest)+'</b></div>'+
   '<div class="kpi"><span>Kiemelt eltérések</span><b>'+k.anomaly_count+'</b></div>'+
   '<div class="kpi"><span>Telephelyek</span><b>'+k.site_count+'</b></div>'+

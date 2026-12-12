@@ -235,6 +235,15 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
 .pbi-table td{padding:10px;border-bottom:1px solid #eef3f8;text-align:right}
 .pbi-table td:first-child{text-align:left;font-weight:600}
 @media(max-width:1100px){.pbi-body{grid-template-columns:1fr}.pbi-kpis{grid-template-columns:repeat(2,1fr)}}
+
+/* overflow fix */
+.pbi-body{grid-template-columns:minmax(0,1fr) 220px}
+.pbi-card{overflow:hidden}
+.table-wrap{overflow-x:auto;border-radius:12px}
+.pbi-table{min-width:640px}
+.pbi-table th,.pbi-table td{white-space:nowrap}
+@media(max-width:1450px){.pbi-body{grid-template-columns:minmax(0,1fr)}
+ .pbi-side{display:none}.pbi-kpis{grid-template-columns:repeat(2,1fr)}}
 </style></head><body>
 <header id="header"><b>Citizen · Nyírbátor</b>
 <span><span class="role" id="role"></span>
@@ -593,7 +602,7 @@ async function loadDashboard(){
   '<div class="pbi-kpi"><span>Max. küszöb-átlépési esély</span><b>'+
    Math.round(k.max_breach_probability*100)+'%</b></div></div>'+
   '<div class="pbi-card"><h3>'+d.metric+' idősor telephelyenként</h3>'+multiChart(d)+'</div>'+
-  '<div class="pbi-card"><h3>Időszak × telephely mátrix</h3>'+table+'</div>';
+  '<div class="pbi-card"><h3>Időszak × telephely mátrix</h3><div class="table-wrap">'+table+'</div></div>';
  for(const pred of d.predictions){
   html+='<div class="pbi-card"><h3>'+pred.site_name+' · '+pred.next_period+' predikció</h3>'+
    '<p>Várható érték <b>'+fmtFt(pred.point)+'</b>, sáv '+fmtFt(pred.lower)+' – '+fmtFt(pred.upper)+

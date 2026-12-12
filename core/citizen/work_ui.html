@@ -199,6 +199,42 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
 .chart-point{cursor:pointer;transition:r .15s}
 .decision p{margin:0 0 10px}
 .bar{height:14px;border-radius:999px;box-shadow:0 6px 16px rgba(0,113,227,.30)}
+
+/* Power BI style prediction surface */
+#view-dashboard{background:#eaf2fa;padding:0}
+.pbi-head{background:linear-gradient(90deg,#eaf2fa 0 46%,#0b4f9e 62%,#083d7d);
+ padding:18px 22px;display:flex;justify-content:space-between;align-items:center;
+ border-radius:0 0 26px 26px}
+.pbi-head h2{margin:0;font-size:26px;color:#10233f}
+.pbi-head .sub{color:#0b6bcb;font-weight:700;font-size:12px;letter-spacing:.08em}
+.pbi-nav{color:#fff;display:flex;gap:22px;align-items:center;font-weight:600}
+.pbi-nav .on{background:rgba(255,255,255,.22);padding:9px 16px;border-radius:10px}
+.pbi-body{display:grid;grid-template-columns:1fr 250px;gap:16px;padding:16px}
+.pbi-main{min-width:0}.pbi-side{background:#fff;border-radius:16px;padding:18px;
+ box-shadow:0 10px 30px rgba(11,79,158,.10);height:fit-content}
+.pbi-side label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
+.pbi-side select,.pbi-side input{width:100%;padding:10px;border:1px solid #d6e2ef;
+ border-radius:9px;background:#fbfdff}
+.pbi-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
+.pbi-kpi{background:#fff;border:1.5px solid #bcd7f2;border-radius:14px;padding:16px 18px;
+ box-shadow:0 8px 24px rgba(11,79,158,.08);transition:transform .25s,box-shadow .25s}
+.pbi-kpi:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(11,79,158,.16)}
+.pbi-kpi:nth-child(2){border-color:#9fd8e8}.pbi-kpi:nth-child(3){border-color:#c9b8f2}
+.pbi-kpi:nth-child(4){border-color:#f2c9b8}
+.pbi-kpi span{color:#43536a;font-size:14px}
+.pbi-kpi b{display:block;font-size:32px;color:#0b4f9e;margin-top:6px}
+.pbi-kpi:nth-child(3) b{color:#6d28c9}.pbi-kpi em{float:right;font-style:normal;
+ font-weight:700;font-size:13px}.up{color:#248a3d}.down{color:#d70015}
+.pbi-card{background:#fff;border-radius:16px;padding:18px;margin-bottom:16px;
+ box-shadow:0 10px 30px rgba(11,79,158,.10)}
+.pbi-card h3{margin:0 0 12px;font-size:17px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;margin-bottom:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px}
+.pbi-table{width:100%;border-collapse:collapse;font-size:14px}
+.pbi-table th{text-align:left;padding:10px;border-bottom:2px solid #d6e2ef}
+.pbi-table td{padding:10px;border-bottom:1px solid #eef3f8;text-align:right}
+.pbi-table td:first-child{text-align:left;font-weight:600}
+@media(max-width:1100px){.pbi-body{grid-template-columns:1fr}.pbi-kpis{grid-template-columns:repeat(2,1fr)}}
 </style></head><body>
 <header id="header"><b>Citizen · Nyírbátor</b>
 <span><span class="role" id="role"></span>
@@ -257,7 +293,7 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
 <div class="modal" id="loginmodal"><div class="box">
 <div style="text-align:center"><img class="welcome-logo" src="/logo.png" alt="Citizen"></div>
 <h2 style="text-align:center">Citizen</h2>
-<p class="small" style="text-align:center">Szuverén operatív döntési kernel</p>
+<p class="small" style="text-align:center">Don't operate. Delegate.</p>
 <input id="user" placeholder="Felhasználó" value="polgarmester">
 <input id="pass" type="password" placeholder="Jelszó">
 <button onclick="login()">Belépés</button>
@@ -498,34 +534,92 @@ function bindChartTips(){
     point.setAttribute('r','10');});
    point.addEventListener('mouseleave',()=>{tip.style.opacity='0';
     point.setAttribute('r','6');});});});}
+function multiChart(d){
+ const colors=['#0b4f9e','#29a7e1','#6d28c9','#ff9500','#34c759','#ff3b30'];
+ const sites=Object.keys(d.series);
+ const periods=[...new Set(sites.flatMap(s=>d.series[s].map(r=>r.period)))].sort();
+ if(!periods.length)return '<p class="small">Nincs idősor.</p>';
+ const vals=sites.flatMap(s=>d.series[s].map(r=>r.value));
+ const max=Math.max(...vals)*1.1,W=760,H=300,P=54;
+ const x=i=>P+i*(W-2*P)/Math.max(periods.length-1,1);
+ const y=v=>H-P-v/max*(H-2*P);
+ let grid='';
+ for(let g=0;g<=4;g++){const gy=P+g*(H-2*P)/4;
+  grid+='<line x1="'+P+'" y1="'+gy+'" x2="'+(W-P)+'" y2="'+gy+'" stroke="#e3edf7"/>'+
+   '<text x="2" y="'+(gy+4)+'" font-size="11" fill="#7a8aa0">'+
+   Math.round(max*(1-g/4)/1000)+'e</text>';}
+ const labels=periods.map((p,i)=>i%Math.ceil(periods.length/8||1)===0?
+  '<text x="'+(x(i)-22)+'" y="'+(H-12)+'" font-size="11" fill="#7a8aa0">'+p+'</text>':'').join('');
+ const lines=sites.map((site,si)=>{
+  const byPeriod=Object.fromEntries(d.series[site].map(r=>[r.period,r.value]));
+  const pts=periods.map((p,i)=>byPeriod[p]===undefined?null:[x(i),y(byPeriod[p]),p,byPeriod[p]])
+   .filter(Boolean);
+  const line=pts.map((q,i)=>(i?'L':'M')+q[0]+','+q[1]).join(' ');
+  const dots=pts.map(q=>'<circle class="chart-point" data-tip="'+site+' · '+q[2]+' · '+
+   fmtFt(q[3])+'" cx="'+q[0]+'" cy="'+q[1]+'" r="4.5" fill="'+colors[si%6]+
+   '" stroke="#fff" stroke-width="2"/>').join('');
+  return '<path class="draw" d="'+line+'" fill="none" stroke="'+colors[si%6]+
+   '" stroke-width="3" stroke-linejoin="round"/>'+dots;}).join('');
+ const legend='<div class="legend">'+sites.map((s,i)=>'<span><i style="background:'+
+  colors[i%6]+'"></i>'+s+'</span>').join('')+'</div>';
+ return legend+'<div class="chart-wrap"><div class="chart-tip"></div>'+
+  '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;display:block">'+
+  grid+lines+labels+'</svg></div>';}
 async function loadDashboard(){
  if(!token)return;const [s,d]=await api('/api/dashboard','GET');
  if(s!==200)return;
  const k=d.kpi;
- let html='<div class="hero fadeup"><span class="live"><i></i>Élő predikció · '+new Date().toLocaleTimeString('hu-HU')+'</span><h2>Nyírbátor operatív jövőképe</h2>'+'<p>Adatforrás: '+(d.data_source||'ismeretlen')+' · '+(d.record_count??0)+' rekord. Automatikus előrejelzés és döntési javaslat.</p></div>'+'<div class="kpis">'+
-  '<div class="kpi"><span>Legutóbbi havi összesen</span><b>'+fmtFt(k.total_latest)+'</b></div>'+
-  '<div class="kpi"><span>Kiemelt eltérések</span><b>'+k.anomaly_count+'</b></div>'+
-  '<div class="kpi"><span>Telephelyek</span><b>'+k.site_count+'</b></div>'+
-  '<div class="kpi"><span>Max. küszöb-átlépési esély</span><b>'+Math.round(k.max_breach_probability*100)+'%</b></div></div>';
+ const sites=Object.keys(d.series);
+ const periods=[...new Set(sites.flatMap(x=>d.series[x].map(r=>r.period)))].sort().slice(-8);
+ const allVals=sites.flatMap(x=>d.series[x].map(r=>r.value));
+ const vmax=Math.max(...allVals,1);
+ const table='<table class="pbi-table"><tr><th>Időszak</th>'+
+  sites.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+
+  periods.map(p=>'<tr><td>'+p+'</td>'+sites.map(site=>{
+   const row=d.series[site].find(r=>r.period===p);
+   if(!row)return '<td>–</td>';
+   const heat=Math.round(row.value/vmax*70);
+   return '<td style="background:rgba(41,167,225,'+(heat/100)+')">'+
+    Math.round(row.value).toLocaleString('hu-HU')+'</td>';}).join('')+'</tr>').join('')+'</table>';
+ let html='<div class="pbi-head"><div><h2>Operatív predikció · Nyírbátor</h2>'+
+  '<div class="sub">CITIZEN · '+(d.data_source||'')+' · '+(d.record_count??0)+' rekord</div></div>'+
+  '<div class="pbi-nav"><span class="on">Áttekintés</span><span>Telephelyek</span>'+
+  '<span>Kockázat</span><span>Források</span></div></div>'+
+  '<div class="pbi-body"><div class="pbi-main">'+
+  '<div class="pbi-kpis">'+
+  '<div class="pbi-kpi"><span>Legutóbbi havi összesen</span><b>'+fmtFt(k.total_latest)+'</b></div>'+
+  '<div class="pbi-kpi"><span>Kiemelt eltérések</span><b>'+k.anomaly_count+'</b></div>'+
+  '<div class="pbi-kpi"><span>Telephelyek</span><b>'+k.site_count+'</b></div>'+
+  '<div class="pbi-kpi"><span>Max. küszöb-átlépési esély</span><b>'+
+   Math.round(k.max_breach_probability*100)+'%</b></div></div>'+
+  '<div class="pbi-card"><h3>'+d.metric+' idősor telephelyenként</h3>'+multiChart(d)+'</div>'+
+  '<div class="pbi-card"><h3>Időszak × telephely mátrix</h3>'+table+'</div>';
  for(const pred of d.predictions){
-  const rows=d.series[pred.site_name]||[];
-  html+='<div class="card fadeup"><h3>'+pred.site_name+' · '+pred.next_period+' predikció</h3>'+
-   chartSvg(rows,pred)+
+  html+='<div class="pbi-card"><h3>'+pred.site_name+' · '+pred.next_period+' predikció</h3>'+
    '<p>Várható érték <b>'+fmtFt(pred.point)+'</b>, sáv '+fmtFt(pred.lower)+' – '+fmtFt(pred.upper)+
-   ', trend '+(pred.trend_percent_per_month>=0?'+':'')+pred.trend_percent_per_month.toFixed(1)+'% / hó, '+
-   'kockázat: <span class="risk '+pred.risk_hu+'">'+pred.risk_hu+'</span> ('+
+   ', trend '+(pred.trend_percent_per_month>=0?'+':'')+pred.trend_percent_per_month.toFixed(1)+
+   '% / hó, kockázat: <span class="risk '+pred.risk_hu+'">'+pred.risk_hu+'</span> ('+
    Math.round(pred.breach_probability*100)+'% küszöb-átlépési esély)</p></div>';}
  if(d.alerts&&d.alerts.length){
-  html+='<div class="card fadeup"><h3>Automatikus riasztások</h3>'+
+  html+='<div class="pbi-card"><h3>Automatikus riasztások</h3>'+
    d.alerts.map(a=>'<div class="decision"><b>'+a.title_hu+'</b> · '+a.severity+
-    '<br>'+a.detail_hu+'<br><span class="small">Feladat jóváhagyó kártyával indítható.</span></div>').join('')+'</div>';}
+    '<br>'+a.detail_hu+'</div>').join('')+'</div>';}
  if(d.decisions.length){
   const maxSaving=Math.max(...d.decisions.map(x=>x.expected_saving),1);
-  html+='<div class="card fadeup"><h3>Döntési javaslatok · várható 12 havi megtakarítás</h3>'+
-   d.decisions.map(x=>'<div class="decision"><p>'+x.interventions.join(' + ')+'<br><b>'+fmtFt(x.expected_saving)+
-    '</b> · beruházás '+fmtFt(x.cost_huf)+' · esély '+Math.round(x.saving_probability*100)+'%</p>'+
-    '<div class="bar" style="width:'+Math.max(4,x.expected_saving/maxSaving*100)+'%"></div>').join('')+'</div>';}
- $('dashboard').innerHTML=html||'Nincs elég adat a predikcióhoz.';bindChartTips();}
+  html+='<div class="pbi-card"><h3>Döntési javaslatok · várható 12 havi megtakarítás</h3>'+
+   d.decisions.map(x=>'<div class="decision"><p>'+x.interventions.join(' + ')+'<br><b>'+
+    fmtFt(x.expected_saving)+'</b> · beruházás '+fmtFt(x.cost_huf)+' · esély '+
+    Math.round(x.saving_probability*100)+'%</p><div class="bar" style="width:'+
+    Math.max(4,x.expected_saving/maxSaving*100)+'%"></div>').join('')+'</div>';}
+ html+='</div><aside class="pbi-side"><b>Szűrők</b>'+
+  '<label>Mutató</label><select><option>'+d.metric+'</option></select>'+
+  '<label>Telephely</label><select><option>Mind</option>'+
+  sites.map(x=>'<option>'+x+'</option>').join('')+'</select>'+
+  '<label>Időszak</label><input value="'+(periods[0]||'')+' – '+(periods[periods.length-1]||'')+'">'+
+  '<label>Adatforrás</label><select><option>'+(d.data_source||'')+'</option></select>'+
+  '<p class="small">Élő frissítés 20 másodpercenként. Minden szám forrásra vezethető vissza.</p>'+
+  '</aside></div>';
+ $('dashboard').innerHTML=html;bindChartTips();}
 setInterval(()=>{if(token&&document.getElementById('view-dashboard').classList.contains('active'))loadDashboard();},20000);
 async function loadMap(){
  if(!token)return;

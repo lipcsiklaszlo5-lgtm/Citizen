@@ -17,6 +17,8 @@ import unicodedata
 from pathlib import Path
 
 from .analyst import anomalies, missing_periods, simulate_budget
+from .prediction import prediction_lines_hu, predictions
+from .scenario import decision_lines_hu
 from .data_engineer import import_csv
 from .language import parse_hu
 from .report import energy_report_hu
@@ -122,6 +124,14 @@ def ask(sentence: str, tenant: dict | None = None,
                 "question_hu": "Egyszerre egy mutatót tudok bizonyítottan "
                                "vizsgálni. Melyiket nézzem először: "
                                + ", ".join(spec["focus_metrics"]) + "?"}
+    if not spec["focus_metrics"]:
+        if spec["intent"] == "simulate":
+            spec["focus_metrics"] = ["energia"]
+        else:
+            return {"status": "clarification",
+                    "question_hu": "Melyik mutatót vizsgáljam: energiát, "
+                                   "őrzést, karbantartást, költséget vagy "
+                                   "bevételt?"}
     metric = spec["focus_metrics"][0]
     period_from, period_to = spec["period"]["from"], spec["period"]["to"]
 
@@ -166,7 +176,8 @@ def ask(sentence: str, tenant: dict | None = None,
     missing = missing_periods(history, metric, expected)
     simulation = simulate_budget(
         [r for r in metric_records if period_from <= r["period"] <= period_to],
-        metric, -0.1) if spec["intent"] == "simulate" else None
+        metric, spec.get("parameters", {}).get("change_percent", -10)
+        / 100) if spec["intent"] == "simulate" else None
 
     def named(rows):
         return [row | {"site": display.get(row["site"], row["site"])}
@@ -175,5 +186,19 @@ def ask(sentence: str, tenant: dict | None = None,
     report = energy_report_hu(tenant["name"], period_from,
                               named(found), named(missing),
                               named(simulation) if simulation else None)
+    forecast_items = predictions(history, metric)
+    if forecast_items:
+        lines = report.split("\n")
+        footer = lines[-2:]
+        decision = []
+        riskiest = max(forecast_items,
+                       key=lambda i: i["breach_probability"])
+        if metric in ("energia", "őrzés"):
+            decision = decision_lines_hu(
+                riskiest["point"], metric,
+                display.get(riskiest["site"], riskiest["site"]))
+        report = "\n".join(lines[:-2]
+                            + prediction_lines_hu(forecast_items, display)
+                            + decision + footer)
     return {"status": "done", "taskspec": spec, "report_hu": report,
             "quarantine_hu": quarantine}

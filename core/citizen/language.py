@@ -78,6 +78,8 @@ def parse_hu(sentence: str, tenant: dict, year: int | None = None,
         spec["intent"] = "report"
     if any(w in text for w in ("szimulal", "mi lenne", "csokkentes")):
         spec["intent"] = "simulate"
+        if "koltsegvetes" in text or "vagas" in text:
+            spec.setdefault("parameters", {})
 
     # Negation: "ne/nem az orzest, hanem az energiat"; also a bare
     # "nem az orzest vizsgald". "nem csak X, hanem Y" negates nothing.
@@ -182,6 +184,8 @@ def parse_hu(sentence: str, tenant: dict, year: int | None = None,
             periods.append(f"{y}-{m}")
         spec["period"] = {"from": periods[0], "to": periods[-1]}
 
+    if not spec["focus_metrics"] and spec["intent"] == "simulate":
+        spec["focus_metrics"] = ["energia"]
     if not spec["focus_metrics"]:
         raise ClarificationNeeded(
             "Melyik mutatót vizsgáljam: energiát, őrzést, karbantartást, "

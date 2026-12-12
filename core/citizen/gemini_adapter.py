@@ -15,6 +15,7 @@ import os
 import re
 import ssl
 from datetime import date
+from pathlib import Path
 import time
 
 from .contracts import ContractError, validate
@@ -40,6 +41,25 @@ def scrub_sentence(sentence: str, tenant: dict) -> tuple[str, dict]:
     return text, mapping
 
 
+def _load_user_env() -> None:
+    """Load ~/.config/citizen/env (KEY=VALUE lines) if present.
+
+    The file lives outside the repository, is never committed, and
+    existing environment variables always win.
+    """
+    path = Path.home() / ".config" / "citizen" / "env"
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip())
+
+
 class GeminiProvider:
     def __init__(self, api_key: str, model: str = "gemini-2.5-flash",
                  timeout: float = 20.0):
@@ -49,6 +69,7 @@ class GeminiProvider:
 
     @classmethod
     def from_env(cls) -> "GeminiProvider | None":
+        _load_user_env()
         if os.environ.get("CITIZEN_LLM_PROVIDER") != "gemini":
             return None
         key = os.environ.get("CITIZEN_GEMINI_API_KEY", "")

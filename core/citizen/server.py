@@ -16,6 +16,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from .app import EXAMPLES, ask, load_tenant
 from .auth import AuthError, AuthStore
 from .data_engineer import import_csv, import_xlsx
+from .data_quality import quality_report, quality_summary_hu
 from .frontline import Frontline
 from .kernel import Kernel, Rejected
 from .migrations import migrate
@@ -138,8 +139,11 @@ class Handler(BaseHTTPRequestHandler):
                 result = import_xlsx(name, data) if name.lower().endswith(".xlsx") \
                     else import_csv(name, data)
                 stored = _records.save_import(result.records)
+                quality = quality_report(result.records)
                 self._json(200, {"stored": stored,
                                  "quarantine_hu": result.issue_list_hu,
+                                 "quality_hu": quality_summary_hu(quality),
+                                 "quality_clean": quality["clean"],
                                  "dropped_pii_columns": result.dropped_pii_columns})
                 return
             if self.path == "/api/frontline/event":

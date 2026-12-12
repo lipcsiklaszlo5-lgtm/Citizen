@@ -115,7 +115,7 @@ def import_rows(rows: list[dict], file_name: str, file_bytes: bytes,
             "row": 0,
             "issue_hu": f"Hiányzó kötelező oszlop: {', '.join(sorted(missing))}."})
         return result
-    seen: dict[tuple, int] = {}
+    seen: dict[tuple, tuple[int, float]] = {}
     for index, raw in enumerate(rows, start=2):  # row 1 is the header
         row = {mapping[k]: v for k, v in raw.items() if k in mapping}
         site, period = _norm(row.get("site", "")), str(row.get("period", "")).strip()
@@ -148,11 +148,20 @@ def import_rows(rows: list[dict], file_name: str, file_bytes: bytes,
         unit, factor = UNIT_FACTORS.get(unit_raw, (None, 1))
         key = (site, period, metric)
         if key in seen:
+            first_row, first_value = seen[key]
+            if value * factor == first_value:
+                issue = (f"{index}. sor: pontos duplikátum, ugyanaz az érték "
+                         f"már szerepelt a {first_row}. sorban; egyszer számoljuk.")
+            else:
+                issue = (f"{index}. sor: ELLENTMONDÁS, ugyanarra a "
+                         f"telephely/időszak/mutatóra két érték érkezett "
+                         f"({first_value:g} a {first_row}. sorban, "
+                         f"{value * factor:g} itt). Emberi döntés kell, "
+                         f"nem választunk csendben.")
             result.quarantine.append({"row": index, "lineage": lineage,
-                "issue_hu": f"{index}. sor: duplikátum, ugyanaz a telephely/időszak/mutató "
-                            f"már szerepelt a {seen[key]}. sorban."})
+                                      "issue_hu": issue})
             continue
-        seen[key] = index
+        seen[key] = (index, value * factor)
         result.records.append({
             "site": site, "period": period, "metric": metric,
             "value": value * factor, "unit": unit, "lineage": lineage})

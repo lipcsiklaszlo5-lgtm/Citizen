@@ -18,6 +18,7 @@ from pathlib import Path
 
 from .analyst import anomalies, missing_periods, simulate_budget
 from .prediction import prediction_lines_hu, predictions
+from .causal import nyirbator_graph, propagation_lines_hu
 from .scenario import decision_lines_hu
 from .data_engineer import import_csv
 from .language import parse_hu
@@ -197,8 +198,13 @@ def ask(sentence: str, tenant: dict | None = None,
             decision = decision_lines_hu(
                 riskiest["point"], metric,
                 display.get(riskiest["site"], riskiest["site"]))
+        causal = []
+        if metric == "energia" and found:
+            shock = max(found, key=lambda a: abs(a["deviation_ratio"]))
+            causal = propagation_lines_hu(nyirbator_graph().propagate(
+                {"furdo_energia": round(shock["deviation_ratio"] * 100, 1)}))
         report = "\n".join(lines[:-2]
                             + prediction_lines_hu(forecast_items, display)
-                            + decision + footer)
+                            + decision + causal + footer)
     return {"status": "done", "taskspec": spec, "report_hu": report,
             "quarantine_hu": quarantine}

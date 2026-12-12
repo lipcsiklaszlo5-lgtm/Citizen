@@ -23,6 +23,7 @@ from .frontline import Frontline
 from .kernel import Kernel, Rejected
 from .migrations import migrate
 from .approvals import ApprovalError, ApprovalStore
+from .dashboard import dashboard_payload
 from .site_state import site_states
 from .store import RecordStore
 
@@ -85,13 +86,26 @@ class Handler(BaseHTTPRequestHandler):
         if self.path == "/health":
             self._json(200, {"status": "ok", "service": "citizen-core"})
             return
-        if self.path in ("/api/frontline/brief", "/api/map"):
+        if self.path in ("/api/frontline/brief", "/api/map",
+                         "/api/dashboard"):
             try:
                 self._actor()
             except AuthError as error:
                 self._json(401, {"status": "auth_error", "question_hu": str(error)})
                 return
-            if self.path == "/api/frontline/brief":
+            if self.path == "/api/dashboard":
+                records = _records.all_records()
+                if not records:
+                    from .app import DEMO_CSV
+                    from .data_engineer import import_csv as _ic
+                    records = _ic("demo-energia.csv", DEMO_CSV).records
+                    # demo site spellings -> tenant ids
+                    from .app import _site_resolver, _fold
+                    by_spelling, _ = _site_resolver(_tenant)
+                    records = [r | {"site": by_spelling.get(
+                        _fold(r["site"]), r["site"])} for r in records]
+                self._json(200, dashboard_payload(_tenant, records))
+            elif self.path == "/api/frontline/brief":
                 from datetime import date
                 self._json(200, {"brief_hu": _frontline.morning_brief(
                     date.today().isoformat())})

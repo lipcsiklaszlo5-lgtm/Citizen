@@ -91,6 +91,15 @@ button.ghost{background:#e8e8ed;color:#1d1d1f}
 .logo-menu button:hover{background:#f0f0f3}
 .welcome-logo{width:104px;height:104px;border-radius:26px;object-fit:cover;
  box-shadow:0 18px 44px rgba(0,0,0,.18)}
+
+#view-dashboard{overflow:auto;padding:18px;background:linear-gradient(180deg,#fbfbfd,#f5f5f7)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.kpi{background:#fff;border-radius:18px;padding:16px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.kpi b{font-size:24px;display:block}.kpi span{color:#6e6e73;font-size:13px}
+.card{background:#fff;border-radius:20px;padding:18px;margin-bottom:14px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card h3{margin:0 0 10px;font-size:17px}
+.bar{height:10px;border-radius:6px;background:linear-gradient(90deg,#0071e3,#34c759)}
+.risk{font-weight:700}.risk.alacsony{color:#248a3d}.risk.közepes{color:#b25000}.risk.magas{color:#d70015}
 </style></head><body>
 <header id="header"><b>Citizen · Nyírbátor</b>
 <span><span class="role" id="role"></span>
@@ -127,11 +136,13 @@ button.ghost{background:#e8e8ed;color:#1d1d1f}
 </section>
 <section id="canvas">
  <div class="tabs">
-  <button id="tab-map" class="active" onclick="tab('map')">Térkép (Digitális Iker)</button>
+  <button id="tab-dashboard" class="active" onclick="tab('dashboard')">Predikció</button>
+  <button id="tab-map" onclick="tab('map')">Térkép (Digitális Iker)</button>
   <button id="tab-report" onclick="tab('report')">Jelentés &amp; Táblázat</button>
   <button id="tab-audit" onclick="tab('audit')">Audit napló</button>
  </div>
- <div id="view-map" class="view active"><div id="map"></div></div>
+ <div id="view-dashboard" class="view active"><div id="dashboard">Predikció betöltése…</div></div>
+ <div id="view-map" class="view"><div id="map"></div></div>
  <div id="view-report" class="view"><div id="report">Még nincs jelentés. Futtass egy kérést a chatben.</div></div>
  <div id="view-audit" class="view"><div id="audit">Munkamenet-napló üres.</div></div>
 </section>
@@ -173,14 +184,14 @@ async function login(){
  token=d.token;$('role').textContent=$('user').value;
  $('loginmodal').style.display='none';$('header').style.display='flex';
  $('app').style.display='flex';$('chat').classList.add('mobileactive');
- audit('Bejelentkezés: '+$('user').value);loadMap();
+ audit('Bejelentkezés: '+$('user').value);loadMap();loadDashboard();
 }
 function logout(){location.reload();}
 function toggleLogoMenu(){const m=$('logomenu');
  m.style.display=m.style.display==='block'?'none':'block';}
 document.addEventListener('click',e=>{
  if(!e.target.closest('.logo-wrap'))$('logomenu').style.display='none';});
-function tab(name){['map','report','audit'].forEach(n=>{
+function tab(name){['dashboard','map','report','audit'].forEach(n=>{
  $('view-'+n).classList.toggle('active',n===name);
  $('tab-'+n).classList.toggle('active',n===name);});
  if(name==='map'&&map)setTimeout(()=>map.invalidateSize(),50);}
@@ -227,7 +238,7 @@ async function sendText(text){
  if(!token)return;lastSentence=text;addMsg(text,'user');audit('Kérés: '+text);
  const note=working('Citizen dolgozik');
  const [s,d]=await api('/api/ask','POST',{sentence:text});note.remove();botCard(d);
- if(d.report_hu){$('report').textContent=d.report_hu;tab('report');loadMap();}
+ if(d.report_hu){$('report').textContent=d.report_hu;loadMap();loadDashboard();}
 }
 function sendFromBox(){const text=$('q').value.trim();if(!text)return;$('q').value='';sendText(text);}
 $('q').addEventListener('keydown',e=>{
@@ -260,7 +271,7 @@ async function importFiles(files){
  for(let i=0;i<list.length;i++){
   const note=working('Feldolgozás '+(i+1)+'/'+list.length+': '+list[i].name);
   try{await importFile(list[i]);}finally{note.remove();}}
- audit('Import kész: '+list.length+' fájl');}
+ audit('Import kész: '+list.length+' fájl');loadDashboard();}
 $('file').addEventListener('change',e=>importFiles(e.target.files));
 document.addEventListener('dragover',e=>e.preventDefault());
 document.addEventListener('drop',e=>{e.preventDefault();
@@ -275,6 +286,45 @@ async function submitEvent(){
   report_hu:'Esemény rögzítve: '+(d.incident||'')+', feladat: '+(d.task||''),
   proposal:{site,summary,incident:d.incident,task:d.task}});
  audit('Terepi esemény: '+summary);}
+
+function fmtFt(v){return Math.round(v).toLocaleString('hu-HU')+' Ft';}
+function chartSvg(rows,pred){
+ const vals=rows.map(r=>r.value);if(pred)vals.push(pred.upper);
+ const max=Math.max(...vals)*1.1,min=0,W=640,H=220,P=34;
+ const x=i=>P+i*(W-2*P)/Math.max(rows.length,1);
+ const y=v=>H-P-(v-min)/(max-min)*(H-2*P);
+ let pts=rows.map((r,i)=>x(i)+','+y(r.value)).join(' ');
+ let band='',dot='';
+ if(pred){const fx=x(rows.length);
+  band='<polygon points="'+x(rows.length-1)+','+y(rows[rows.length-1].value)+' '+fx+','+y(pred.upper)+' '+fx+','+y(pred.lower)+'" fill="rgba(0,113,227,.16)"/>';
+  dot='<circle cx="'+fx+'" cy="'+y(pred.point)+'" r="6" fill="#0071e3"/><text x="'+(fx-8)+'" y="'+(y(pred.point)-12)+'" font-size="13" fill="#0071e3" font-weight="700">'+fmtFt(pred.point)+'</text>';}
+ return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto">'+band+
+  '<polyline points="'+pts+'" fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/>'+
+  rows.map((r,i)=>'<circle cx="'+x(i)+'" cy="'+y(r.value)+'" r="4" fill="#ff9500"/><text x="'+(x(i)-16)+'" y="'+(H-8)+'" font-size="11" fill="#6e6e73">'+r.period.slice(5)+'</text>').join('')+dot+'</svg>';}
+async function loadDashboard(){
+ if(!token)return;const [s,d]=await api('/api/dashboard','GET');
+ if(s!==200)return;
+ const k=d.kpi;
+ let html='<div class="kpis">'+
+  '<div class="kpi"><span>Legutóbbi havi összesen</span><b>'+fmtFt(k.total_latest)+'</b></div>'+
+  '<div class="kpi"><span>Kiemelt eltérések</span><b>'+k.anomaly_count+'</b></div>'+
+  '<div class="kpi"><span>Telephelyek</span><b>'+k.site_count+'</b></div>'+
+  '<div class="kpi"><span>Max. küszöb-átlépési esély</span><b>'+Math.round(k.max_breach_probability*100)+'%</b></div></div>';
+ for(const pred of d.predictions){
+  const rows=d.series[pred.site_name]||[];
+  html+='<div class="card"><h3>'+pred.site_name+' · '+pred.next_period+' predikció</h3>'+
+   chartSvg(rows,pred)+
+   '<p>Várható érték <b>'+fmtFt(pred.point)+'</b>, sáv '+fmtFt(pred.lower)+' – '+fmtFt(pred.upper)+
+   ', trend '+(pred.trend_percent_per_month>=0?'+':'')+pred.trend_percent_per_month.toFixed(1)+'% / hó, '+
+   'kockázat: <span class="risk '+pred.risk_hu+'">'+pred.risk_hu+'</span> ('+
+   Math.round(pred.breach_probability*100)+'% küszöb-átlépési esély)</p></div>';}
+ if(d.decisions.length){
+  const maxSaving=Math.max(...d.decisions.map(x=>x.expected_saving),1);
+  html+='<div class="card"><h3>Döntési javaslatok · várható 12 havi megtakarítás</h3>'+
+   d.decisions.map(x=>'<p>'+x.interventions.join(' + ')+'<br><b>'+fmtFt(x.expected_saving)+
+    '</b> · beruházás '+fmtFt(x.cost_huf)+' · esély '+Math.round(x.saving_probability*100)+'%</p>'+
+    '<div class="bar" style="width:'+Math.max(4,x.expected_saving/maxSaving*100)+'%"></div>').join('')+'</div>';}
+ $('dashboard').innerHTML=html||'Nincs elég adat a predikcióhoz.';}
 async function loadMap(){
  if(!token)return;
  const [s,d]=await api('/api/map','GET');

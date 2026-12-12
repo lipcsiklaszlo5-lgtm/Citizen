@@ -187,7 +187,8 @@ class Handler(BaseHTTPRequestHandler):
                 stored = _records.save_import(result.records)
                 quality = quality_report(result.records)
                 self._json(200, {"stored": stored,
-                                 "quarantine_hu": result.issue_list_hu,
+                                 "quarantine_hu": result.issue_list_hu[:50],
+                                 "quarantine_count": len(result.quarantine),
                                  "quality_hu": quality_summary_hu(quality),
                                  "quality_clean": quality["clean"],
                                  "dropped_pii_columns": result.dropped_pii_columns})

@@ -285,9 +285,14 @@ async function importFile(file,progress){
   bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+32768));
  const [s,d]=await api('/api/import','POST',
   {file_name:file.name,content_base64:btoa(bin)});
+ if(s!==200){botCard({report_hu:'Import hiba ('+s+'): '+
+   (d.question_hu||d.error||'ismeretlen hiba')+
+   '\nValószínűleg lejárt a munkamenet vagy régi szerver fut. '+
+   'Indítsd újra a szervert és jelentkezz be újra.'});
+  audit('Import hiba: '+file.name+' '+s);return;}
  const doc=d.document?d.document.summary_hu+'\n':'';
  botCard({report_hu:doc+'Tárolt sorok: '+(d.stored??'-')+
-  '\nKarantén: '+((d.quarantine_hu||[]).join('\n')||'nincs')+
+  '\nKarantén: '+(d.quarantine_count??(d.quarantine_hu||[]).length)+' sor'+((d.quarantine_hu||[]).length?'\n'+d.quarantine_hu.slice(0,10).join('\n'):'')+
   '\nEldobott PII oszlopok: '+((d.dropped_pii_columns||[]).join(', ')||'nincs')});
  audit('Import: '+file.name+', tárolt: '+(d.stored??'-'));}
 async function importFiles(files){

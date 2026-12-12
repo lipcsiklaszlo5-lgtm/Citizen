@@ -92,3 +92,11 @@ kell), nincs migráció/mentés/valódi térkép/offline PWA.
 - `GET /health` állapotvégpont üzemeltetési ellenőrzéshez.
 - `citizen/backup.py` — SQLite online mentés hash-sel és
   integritás-ellenőrzéssel.
+
+## Integráció, migráció, naplózás
+
+- Teljes HTTP integrációs teszt: health → bejelentkezés → import →
+  kérdés → terepi esemény → reggeli brief → térkép-adat.
+- `citizen/migrations.py` — verziózott, idempotens séma-migráció;
+  újabb adatbázist a kód elutasít, visszalépés nincs.
+- Szerver-naplózás metódus és útvonal szinten, kérés-törzs nélkül.

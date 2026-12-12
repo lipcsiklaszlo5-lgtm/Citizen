@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import base64
 import json
+import logging
 import os
 from pathlib import Path
 import sqlite3
@@ -17,6 +18,7 @@ from .auth import AuthError, AuthStore
 from .data_engineer import import_csv, import_xlsx
 from .frontline import Frontline
 from .kernel import Kernel, Rejected
+from .migrations import migrate
 from .store import RecordStore
 
 DB_PATH = os.environ.get("CITIZEN_DB", "citizen.db")
@@ -27,6 +29,10 @@ _records = RecordStore(_db)
 _model = json.loads((EXAMPLES / "model_nyirbator.json").read_text(encoding="utf-8"))
 _kernel = Kernel(_model, DB_PATH)
 _frontline = Frontline(_kernel, _tenant["name"])
+migrate(_db)
+logging.basicConfig(level=logging.INFO,
+                    format='%(asctime)s %(levelname)s %(message)s')
+_log = logging.getLogger('citizen')
 _admin_user = os.environ.get("CITIZEN_ADMIN_USER")
 _admin_password = os.environ.get("CITIZEN_ADMIN_PASSWORD")
 if _admin_user and _admin_password:
@@ -172,13 +178,14 @@ class Handler(BaseHTTPRequestHandler):
             self._json(400, {"status": "clarification",
                              "question_hu": "Nem értettem a kérést. Írd le magyarul, egy mondatban, mit vizsgáljak!"})
 
-    def log_message(self, *args):
-        pass
+    def log_message(self, format, *args):
+        _log.info('%s %s', self.command, self.path)
 
 
 def main():
-    server = ThreadingHTTPServer(("127.0.0.1", 8765), Handler)
-    print("Citizen fut: http://127.0.0.1:8765 (Ctrl+C leállítja)")
+    port = int(os.environ.get("CITIZEN_PORT", "8765"))
+    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    print(f"Citizen fut: http://127.0.0.1:{port} (Ctrl+C leállítja)")
     server.serve_forever()
 
 

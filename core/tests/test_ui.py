@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from citizen.server import PAGE
+PAGE = (Path(__file__).resolve().parents[1] / "citizen" / "work_ui.html").read_text(encoding="utf-8")
 
 EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
 

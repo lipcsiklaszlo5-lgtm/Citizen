@@ -1,0 +1,46 @@
+{
+  "ontology_id": "civitas.operational-twin",
+  "version": "1.0.0",
+  "metadata": {
+    "name": "CIVITAS — Context, Infrastructure, Value, Incidents, Tasks, Assets, Services",
+    "purpose_hu": "Bizonyítékhoz kötött, időtudatos városi operatív ontológia, logisztikai és ipari park bővítési csomagokkal."
+  },
+  "domains": {
+    "core": {"label_hu": "Közös operatív mag"},
+    "city": {"label_hu": "Városi infrastruktúra és közszolgáltatás"},
+    "logistics": {"label_hu": "Logisztika"},
+    "industrial": {"label_hu": "Ipari park és termelés"}
+  },
+  "types": {
+    "Thing": {"domain": "core", "label_hu": "Ontológiai objektum", "properties": {"name": {"kind": "string", "required": true}}},
+    "Place": {"domain": "core", "label_hu": "Hely", "extends": "Thing", "properties": {"lat": {"kind": "number", "unit": "degree"}, "lon": {"kind": "number", "unit": "degree"}, "geometry_ref": {"kind": "string"}}},
+    "Organization": {"domain": "core", "label_hu": "Szervezet", "extends": "Thing", "properties": {"organization_kind": {"kind": "string", "enum": ["municipality", "operator", "supplier", "tenant", "agency"]}}},
+    "Asset": {"domain": "core", "label_hu": "Eszköz", "extends": "Thing", "states": ["active", "maintenance", "retired"], "properties": {"asset_tag": {"kind": "string"}, "criticality": {"kind": "string", "enum": ["low", "medium", "high", "critical"]}}},
+    "Event": {"domain": "core", "label_hu": "Esemény", "extends": "Thing", "properties": {"occurred_at": {"kind": "string"}, "severity": {"kind": "string", "enum": ["info", "low", "medium", "high", "critical"]}}},
+    "Observation": {"domain": "core", "label_hu": "Mérés vagy megfigyelés", "extends": "Thing", "properties": {"metric": {"kind": "string", "required": true}, "value": {"kind": "number", "required": true}, "unit": {"kind": "string", "required": true}, "quality": {"kind": "string", "enum": ["valid", "estimated", "suspect", "missing"]}}},
+    "WorkOrder": {"domain": "core", "label_hu": "Munkalap", "extends": "Event", "states": ["open", "assigned", "in_progress", "blocked", "completed", "cancelled"], "properties": {"due_at": {"kind": "string"}, "priority": {"kind": "integer"}}},
+    "Facility": {"domain": "city", "label_hu": "Városi létesítmény", "extends": "Place", "states": ["operational", "degraded", "closed"], "properties": {"facility_kind": {"kind": "string", "enum": ["building", "park", "road", "bridge", "water", "waste", "lighting", "other"]}, "operator_id": {"kind": "string"}}},
+    "RoadSegment": {"domain": "city", "label_hu": "Útszakasz", "extends": "Asset", "properties": {"length_m": {"kind": "number", "unit": "m"}, "road_class": {"kind": "string"}}},
+    "UtilityNetwork": {"domain": "city", "label_hu": "Közműhálózat", "extends": "Asset", "properties": {"utility_kind": {"kind": "string", "enum": ["water", "wastewater", "electricity", "district_heat", "gas", "telecom"]}}},
+    "Service": {"domain": "city", "label_hu": "Közszolgáltatás", "extends": "Thing", "properties": {"service_level": {"kind": "string"}, "sla_minutes": {"kind": "integer", "unit": "min"}}},
+    "Sensor": {"domain": "city", "label_hu": "Szenzor", "extends": "Asset", "properties": {"sensor_kind": {"kind": "string"}, "sampling_seconds": {"kind": "integer", "unit": "s"}}},
+    "Route": {"domain": "logistics", "label_hu": "Útvonal", "extends": "Asset", "properties": {"mode": {"kind": "string", "enum": ["road", "rail", "water", "multimodal"]}, "capacity_kg": {"kind": "number", "unit": "kg"}}},
+    "Shipment": {"domain": "logistics", "label_hu": "Szállítmány", "extends": "Event", "states": ["planned", "in_transit", "delayed", "delivered", "exception"], "properties": {"weight_kg": {"kind": "number", "unit": "kg"}, "eta": {"kind": "string"}, "load_reference": {"kind": "string", "sensitive": true}}},
+    "Warehouse": {"domain": "logistics", "label_hu": "Raktár", "extends": "Place", "properties": {"capacity_m2": {"kind": "number", "unit": "m2"}, "temperature_controlled": {"kind": "boolean"}}},
+    "Vehicle": {"domain": "logistics", "label_hu": "Jármű", "extends": "Asset", "properties": {"vehicle_kind": {"kind": "string"}, "capacity_kg": {"kind": "number", "unit": "kg"}}},
+    "IndustrialPark": {"domain": "industrial", "label_hu": "Ipari park", "extends": "Place", "properties": {"zone_code": {"kind": "string"}, "area_ha": {"kind": "number", "unit": "ha"}}},
+    "ProductionLine": {"domain": "industrial", "label_hu": "Gyártósor", "extends": "Asset", "properties": {"process_code": {"kind": "string"}, "rated_output": {"kind": "number"}, "output_unit": {"kind": "string"}}}
+  },
+  "relationships": {
+    "operated_by": {"label_hu": "üzemeltetője", "source": ["Facility", "Warehouse", "IndustrialPark"], "target": ["Organization"]},
+    "located_at": {"label_hu": "helye", "source": ["Asset", "RoadSegment", "UtilityNetwork", "Sensor", "Route", "Vehicle", "ProductionLine"], "target": ["Place", "Facility", "Warehouse", "IndustrialPark"]},
+    "measured_by": {"label_hu": "mérőeszköze", "source": ["Facility", "RoadSegment", "UtilityNetwork", "ProductionLine"], "target": ["Sensor"]},
+    "observes": {"label_hu": "megfigyeli", "source": ["Observation"], "target": ["Asset", "Facility", "RoadSegment", "UtilityNetwork", "ProductionLine"]},
+    "affects": {"label_hu": "érinti", "source": ["Event", "Observation", "WorkOrder", "Shipment"], "target": ["Asset", "Facility", "Service", "RoadSegment", "UtilityNetwork", "Route", "Warehouse", "Vehicle", "IndustrialPark", "ProductionLine"]},
+    "assigned_to": {"label_hu": "felelőse", "source": ["WorkOrder"], "target": ["Organization"]},
+    "serves": {"label_hu": "kiszolgálja", "source": ["Facility", "Organization"], "target": ["Service"]},
+    "uses_route": {"label_hu": "útvonala", "source": ["Shipment", "Vehicle"], "target": ["Route"]},
+    "stored_at": {"label_hu": "tárolási helye", "source": ["Shipment"], "target": ["Warehouse"]},
+    "part_of": {"label_hu": "része", "source": ["Facility", "Warehouse", "ProductionLine", "RoadSegment", "UtilityNetwork"], "target": ["IndustrialPark", "Facility"]}
+  }
+}

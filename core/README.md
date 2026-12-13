@@ -4,6 +4,24 @@ Szuverén, lokálisan futó operatív döntési kernel. Python mag,
 nyelvfüggetlen JSON-szerződésekkel, hogy a mag később Rustba
 portolható legyen a szerződések mögött.
 
+## Gyors pilotindítás szintetikus adatokkal
+
+Tiszta, helyi adatbázis esetén:
+
+```bash
+cd core
+python3 -m citizen.server
+```
+
+Nyisd meg a terminálban jelzett `http://127.0.0.1:8765` címet. Első indításkor a szerver 100+ jelölt, szintetikus CIVITAS-objektumot, kapcsolatot, hétvégi energia-idősort, eseményt és munkalapot tölt be. A belépési felhasználó `polgarmester`; az egyszer generált jelszót a szerver kiírja, és fájlba menti a DB mellé: `citizen.db.pilot-credentials.txt` (0600 jogosultság, ahol támogatott). A DB alaphelye `~/.local/share/citizen/citizen.db`. Környezeti változóval saját admin adható meg: `CITIZEN_ADMIN_USER` és `CITIZEN_ADMIN_PASSWORD` együtt. A generált fixture letiltása: `CITIZEN_DEMO_DATA=0`.
+
+Belépés után a fő nézet műveleti összefoglalót, nyitott mintamunkalapokat, eseményeket, adatforrás-állapotot és domain-lefedettséget mutat; a gráf és térkép a CIVITAS nézetben érhető el. A „hétvégi energia-áttekintés” gomb az előző teljes hónap generált mérésén fut, ezért a cél → capability-terv → eseménykorreláció → bizonyítékos eredmény útvonal első indítás után kipróbálható. A generált rekordok `DEMO` névvel, `demo://` forrással és `assumption` státusszal vannak címkézve; ezek nem valós települési adatok. Ez helyi pilot/demo profil, nem production-ready biztonsági konfiguráció.
+
+```bash
+python3 -m unittest discover -s tests -p 'test_demo_data.py' -v
+python3 -m unittest discover -s tests -p 'test_goal_http.py' -v
+```
+
 ## Fázis 0 — Szerződések és modulhatárok
 
 - `schemas/` — TaskSpec, OperationContract, eseményformátum,
@@ -121,6 +139,34 @@ Backend végpontok változatlanok.
 Fehér alap, SF rendszerbetűtípus, üveges fejléc, Citizen logó jobb
 felül legördülő menüvel (frissítés, helyzetkép, audit, kilépés),
 világos térkép-csempék.
+
+## CIVITAS — közös városi, logisztikai és ipari ontológia
+
+A `citizen/ontology.py` és `examples/civitas_ontology.json` definiálja a közös, típusozott, bizonyíték- és időtudatos ontológiát; a `citizen/twin.py` tartós SQLite-gráfot, tenant-szintű scope-ot, forrás-tulajdonlást és hash-láncolt auditot ad. `server.py` API-kon keresztül fogad validált graf-, Point GeoJSON- és IoT-telemetria-batch-eket; a HMAC-kapuzott connector ingress timestampet és egyszer használatos nonce-ot kér. A Térkép nézet az ontológiai gráffal és a forrás-/audit-állapottal bővült. Konkrét külső GIS/IoT/TMS/MES rendszerek nincsenek csatlakoztatva; az adapter-szerződés nem vendor-integráció és nem éles biztonsági tanúsítás.
+
+```bash
+cd core
+python -m unittest discover -s tests -p 'test_ontology.py' -v
+python -m unittest discover -s tests -p 'test_twin*.py' -v
+```
+
+Részletek: `docs/civitas-ontology-hu.md`. Szintén prototípus; a szenzitív mezőcímke önmagában nem jogosultsági vagy adatvédelmi kontroll.
+
+## Citizen Core — célból ellenőrizhető munkafolyamat
+
+A `citizen/orchestrator.py` első, determinisztikus Core-útvonala a hétvégi épületienergia-áttekintés: célfelismerés → épületfeloldás a CIVITAS gráfban → energia- és eseménybizonyíték betöltése → robusztus eltérésvizsgálat → időbeli eseménykorreláció → emberi ellenőrzést javasló munkatermék. A capability-k OperationContract alapján terveződnek és jogosultság-ellenőrzésen mennek át; az LLM nem választ függvényt és nem végez üzleti műveletet. A futások, lépések, jóváhagyások és hash-láncolt események tartósan SQLite-ba kerülnek.
+
+Hitelesített API: `POST /api/goals/interpret`, `POST /api/goals`, `GET /api/goals`, `GET /api/goals/{run_id}`, `POST /api/goals/{run_id}/resume` és `POST /api/goals/{run_id}/approve`. A Work UI a felismert célt erre az útvonalra irányítja; más kérések továbbra is a meglévő lekérdező pipeline-ba mennek. Az eseménylánc API-n visszakapott trailje ellenőrzésre szolgál, de nem külső, aláírt vagy változtathatatlan WORM-tároló.
+
+Ez még nem általános autonóm operációs rendszer és nem éles energiafelügyeleti szolgáltatás: jelenleg egyetlen cél/workflow van, a küszöb demonstrációs szabály, a tényleges külső adatforrások és a lefedettség nem garantált, az események közelsége nem bizonyít ok-okozatot, automatikus beavatkozás nincs. A telepítéshez még külön fenyegetésmodell, tenant/actor-scope audit, SQLite-konkurencia- és migrációs terv, valamint valódi GIS/IoT/TMS/MES adapterek és operátori validáció szükséges.
+
+Core-integrációs és HTTP-újraindítási tesztek:
+
+```bash
+cd core
+python -m unittest discover -s tests -p 'test_orchestrator.py' -v
+python -m unittest discover -s tests -p 'test_goal_http.py' -v
+```
 
 ## Magyar eval-készlet
 

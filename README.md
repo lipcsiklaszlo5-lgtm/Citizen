@@ -1,5 +1,7 @@
 # Citizen V0.44 — Intelligence First
 
+> **CIVITAS digitálisiker-prototípus:** a közös városi/logisztikai/ipari ontológia, tartós gráftárolás, HMAC-kapuzott GeoJSON/IoT-bemenet, auditlánc és interaktív térkép/gráf nézet aktuális fejlesztői állapota a [`core/README.md`](core/README.md) és [`core/docs/civitas-ontology-hu.md`](core/docs/civitas-ontology-hu.md) fájlban található. Ez még nem éles Palantir-szintű platform, nincs éles GIS/IoT/TMS/MES kapcsolat, és nem jogosít valós érzékeny adat betöltésére.
+
 Data Daynamic. The operational intelligence layer for cities. Builds on V0.43; history in `README_v43.md` and prior files. CPU-only Python/SQLite sandbox; no new runtime dependencies.
 
 ## Product correction: no parallel cashier administration

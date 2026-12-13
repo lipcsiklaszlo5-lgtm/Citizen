@@ -2,13 +2,14 @@
 <html lang="hu"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Citizen · Nyírbátor</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/leaflet/leaflet.css">
 <style>
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:system-ui,sans-serif;background:#0b101c;color:#e8ecf4;overflow:hidden}
 header{height:48px;display:none;align-items:center;justify-content:space-between;
  padding:0 14px;background:#111827;border-bottom:1px solid #24304a}
 header b{font-size:16px}.role{color:#9fb0c9;margin-right:10px}
+.pilot-badge{display:none;background:#fff0c2;color:#705400;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:800;letter-spacing:.04em}
 button{padding:9px 13px;border-radius:10px;border:0;background:#2f6fed;color:#fff;cursor:pointer}
 button.ghost{background:#1c2740}button.danger{background:#8c2b2b}
 #app{display:none;height:calc(100vh - 48px);height:calc(100dvh - 48px)}
@@ -202,6 +203,8 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
 
 /* Power BI style prediction surface */
 #view-dashboard{background:#eaf2fa;padding:0}
+.ops-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 14px}.ops-head h2{margin:0;color:#12304f}.ops-head p,.ops-domains{color:#60738a;font-size:13px}.ops-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}.ops-kpi,.ops-list{background:rgba(255,255,255,.82);border:1px solid rgba(30,90,160,.12);border-radius:16px;padding:14px;box-shadow:0 6px 18px rgba(30,90,160,.08)}.ops-kpi span{display:block;color:#61738a;font-size:12px}.ops-kpi b{display:block;font-size:24px;color:#14355d;margin-top:5px}.ops-lists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.ops-list h3{font-size:14px;margin:0 0 8px}.ops-list p{font-size:12px;line-height:1.4;border-top:1px solid #edf1f5;padding-top:7px;overflow-wrap:anywhere}.ops-demo-note{padding:10px 12px;background:#fff3cd;border-radius:12px;color:#624d03;font-size:13px}.pilot-badge{white-space:nowrap}
+@media(max-width:1000px){.ops-lists{grid-template-columns:1fr}.ops-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pilot-badge{display:none!important}}
 .pbi-head{background:linear-gradient(90deg,#eaf2fa 0 46%,#0b4f9e 62%,#083d7d);
  padding:18px 22px;display:flex;justify-content:space-between;align-items:center;
  border-radius:0 0 26px 26px}
@@ -268,9 +271,24 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
  border-radius:999px;background:#fbfdff}
 .chart-point{opacity:0}
 .chart-wrap:hover .chart-point{opacity:.85}
+.twin-switch{height:52px;display:flex;align-items:center;gap:8px;padding:8px 14px;background:#f7f8fa;border-bottom:1px solid #e2e6eb}
+.twin-switch button{background:#e8e8ed;color:#1d1d1f;padding:7px 13px}.twin-switch button.active{background:#0071e3;color:#fff}
+#twin-status{margin-left:auto;font-size:12px;color:#687386;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.twin-pane{display:none;height:calc(100% - 52px);min-height:0}.twin-pane.active{display:block}
+#mapwrap{height:100%;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:12px;padding:12px}
+#mapside{background:#f8f9fb;border-radius:18px;padding:14px;overflow:auto}
+#graphwrap{height:100%;display:grid;grid-template-columns:minmax(0,1fr) 280px;grid-template-rows:46px minmax(0,1fr);padding:10px;gap:8px}
+.graph-toolbar{grid-column:1 / -1;display:flex;align-items:center;gap:10px;padding:0 8px;font-size:13px;color:#526074}
+.graph-toolbar select{padding:7px 10px;border:1px solid #d6e2ef;border-radius:9px;background:#fff}
+#twin-svg{width:100%;height:100%;background:radial-gradient(ellipse at center,#fff,#f3f7fb);border:1px solid #e7edf4;border-radius:16px}
+#twin-detail{overflow:auto;padding:14px;background:#f8f9fb;border-radius:16px;color:#273246;font-size:13px}
+#twin-detail h3{margin:0 0 10px}.detail-row{padding:7px 0;border-bottom:1px solid #e4e8ee;overflow-wrap:anywhere}
+.twin-node{cursor:pointer}.twin-node circle{stroke:#fff;stroke-width:3;filter:drop-shadow(0 2px 4px rgba(25,55,90,.22))}
+.twin-node text{font:12px system-ui;fill:#304259;pointer-events:none}.twin-edge{stroke:#9aabc0;stroke-width:1.4;opacity:.72}
+@media(max-width:1100px){#mapside,#twin-detail{display:none}#mapwrap,#graphwrap{grid-template-columns:1fr}}
 </style></head><body>
 <header id="header"><b>Citizen · Nyírbátor</b>
-<span><span class="role" id="role"></span>
+<span><span id="pilot-badge" class="pilot-badge">SZINTETIKUS PILOTADAT</span> <span class="role" id="role"></span>
 <button class="ghost" onclick="openEvent()">+ Terepi esemény</button>
 <button class="ghost" onclick="logout()">Kilépés</button>
 <span class="logo-wrap"><img class="logo-img" src="/logo.png" alt="Citizen" onclick="toggleLogoMenu()">
@@ -299,6 +317,7 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
    <button class="chip" onclick="chipBrief()">Készíts reggeli helyzetképet 2026-11 hónapra</button>
    <button class="chip" onclick="sendText('Hasonlítsd össze az összes telephely energiaköltségét 2026-11-ben')">Hasonlítsd össze az összes telephely energiaköltségét 2026-11-ben</button>
    <button class="chip" onclick="sendText('Ellenőrizd a vagyonvédelmi szerződéseket és az őrzési eltéréseket 2026-11-ben')">Ellenőrizd a vagyonvédelmi szerződéseket és az őrzési eltéréseket</button>
+   <button class="chip" onclick="sendText(pilotEnergyPrompt())">Indítsd el az előző teljes hónap hétvégi energia-áttekintését</button>
    <button class="chip" onclick="sendText('Szimulálj 10%-os költségvetési vágást 2026-11-re az energiaköltségre')">Szimulálj 10%-os költségvetési vágást 2026-11-re</button>
   </div></div>
  </div>
@@ -316,8 +335,12 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
   <button id="tab-report" onclick="tab('report')">Jelentés &amp; Táblázat</button>
   <button id="tab-audit" onclick="tab('audit')">Audit napló</button>
  </div>
- <div id="view-dashboard" class="view active"><div id="dashboard">Predikció betöltése…</div></div>
- <div id="view-map" class="view"><div id="mapwrap"><div id="map"></div><aside id="mapside"><h3>Digitális iker</h3><div id="sitelist">Betöltés…</div></aside></div></div>
+ <div id="view-dashboard" class="view active"><div id="operations-summary">Működési összefoglaló betöltése…</div><div id="dashboard">Predikció betöltése…</div></div>
+ <div id="view-map" class="view">
+  <div class="twin-switch"><button id="twin-map-button" class="active" onclick="twinMode('map')">Térkép</button><button id="twin-graph-button" onclick="twinMode('graph')">Ontológiai gráf</button><span id="twin-status">Iker betöltése…</span></div>
+  <div id="twin-map-pane" class="twin-pane active"><div id="mapwrap"><div id="map"></div><aside id="mapside"><h3>Digitális iker</h3><div id="sitelist">Betöltés…</div></aside></div></div>
+  <div id="twin-graph-pane" class="twin-pane"><div id="graphwrap"><div class="graph-toolbar"><label for="graph-domain">Domain</label><select id="graph-domain" onchange="renderTwinGraph()"><option value="all">Minden domain</option><option value="city">Város</option><option value="logistics">Logisztika</option><option value="industrial">Ipari park</option><option value="core">Közös mag</option></select><span id="graph-count"></span></div><svg id="twin-svg" role="img" aria-label="Ontológiai kapcsolati gráf"></svg><aside id="twin-detail"><h3>Objektum részletei</h3><p>Válassz egy csomópontot a gráfon.</p></aside></div></div>
+ </div>
  <div id="view-report" class="view"><div id="report">Még nincs jelentés. Futtass egy kérést a chatben.</div></div>
  <div id="view-audit" class="view"><div id="audit">Munkamenet-napló üres.</div></div>
 </section>
@@ -330,7 +353,7 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
 <input id="user" placeholder="Felhasználó" value="polgarmester">
 <input id="pass" type="password" placeholder="Jelszó">
 <button onclick="login()">Belépés</button>
-<p class="small" id="loginstate"></p></div></div>
+<p class="small" id="loginstate"></p><p class="small">Első indításkor a helyi pilot jelszavát a szerverterminál, illetve a DB melletti .pilot-credentials.txt fájl mutatja. Demo-adatok: generáltak, nem valós városi adatok.</p></div></div>
 
 <div class="modal" id="eventmodal" style="display:none"><div class="box">
 <h2>Terepi esemény</h2>
@@ -341,14 +364,16 @@ header{margin:14px 16px 0;border-radius:24px;border:1px solid rgba(255,255,255,.
 <button onclick="submitEvent()">Rögzítés jóváhagyással</button>
 <button class="ghost" onclick="closeEvent()">Mégse</button></div></div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/leaflet/leaflet.js"></script>
 <script>
-let token=null,map=null,markers=[],lastSentence='',auditLog=[];
+let token=null,map=null,markers=[],lastSentence='',auditLog=[],twinGraph=null,pendingGoalText='';
 const $=id=>document.getElementById(id);
 function audit(text){auditLog.push(new Date().toLocaleTimeString('hu-HU')+' · '+text);
  renderAudit();}
-async function loadImports(){const [s,d]=await api('/api/imports');
- if(s===200){window._batches=d.batches;window._auditEvents=d.audit;renderAudit();}}
+async function loadImports(){const [[s,d],[ts,td],[gs,gd]]=await Promise.all([
+ api('/api/imports','GET'),api('/api/twin/audit','GET'),api('/api/goals','GET')]);
+ if(s===200){window._batches=d.batches;window._auditEvents=d.audit;}
+ window._twinAudit=ts===200?td:null;window._goalRuns=gs===200?gd.runs:[];renderAudit();}
 function renderAudit(){const box=$('audit');box.innerHTML='';
  const head=document.createElement('div');head.style.fontWeight='700';
  head.textContent='Importkötegek (tartósan tárolva)';box.appendChild(head);
@@ -399,7 +424,12 @@ function renderAudit(){const box=$('audit');box.innerHTML='';
  log.textContent='Audit napló\n'+(window._auditEvents||[])
   .map(e=>new Date(e.created_at*1000).toLocaleString('hu-HU')+' · '+
    e.actor+' · '+e.detail).join('\n')+'\n'+auditLog.join('\n');
- box.appendChild(log);}
+ box.appendChild(log);
+ const twinHead=document.createElement('h3');twinHead.style.marginTop='22px';twinHead.textContent='Digitális iker · hash-láncolt forrásnapló';box.appendChild(twinHead);
+ const twinStatus=document.createElement('div');twinStatus.className='small';
+ twinStatus.textContent=window._twinAudit?(window._twinAudit.integrity.valid?'Integritás rendben · '+window._twinAudit.integrity.events+' esemény':'INTEGRITÁSI HIBA'):'Audit-hozzáférés nincs engedélyezve.';box.appendChild(twinStatus);
+ (window._twinAudit?.events||[]).forEach(e=>{const row=document.createElement('div');row.className='detail-row';
+  row.textContent=(e.created_at?new Date(e.created_at).toLocaleString('hu-HU'):'')+' · '+e.actor+' · '+e.action+' · '+e.entity_id+' · '+e.hash.slice(0,12);box.appendChild(row);});}
 async function api(path,method='POST',body=null){
  const r=await fetch(path,{method,headers:{'Content-Type':'application/json',
   ...(token?{'Authorization':'Bearer '+token}:{})},
@@ -412,7 +442,7 @@ async function login(){
  token=d.token;$('role').textContent=$('user').value;
  $('loginmodal').style.display='none';$('header').style.display='flex';
  $('app').style.display='flex';$('chat').classList.add('mobileactive');
- audit('Bejelentkezés: '+$('user').value);loadMap();loadDashboard();loadImports();
+ audit('Bejelentkezés: '+$('user').value);loadMap();loadDashboard();loadImports();loadOperationsSummary();
 }
 function logout(){location.reload();}
 function toggleLogoMenu(){const m=$('logomenu');
@@ -462,9 +492,36 @@ function botCard(data){
   no.onclick=()=>{box.remove();addMsg('Elvetve, nem rögzült semmi.','bot');};
   box.append(ok,no);div.appendChild(box);}
  $('stream').scrollTop=$('stream').scrollHeight;return div;}
+function renderGoalRun(run){
+ const box=addMsg('','bot');box.classList.add('goal-run');
+ const heading=document.createElement('b');heading.textContent='Citizen Core · '+({completed:'befejezve',awaiting_approval:'jóváhagyásra vár',paused:'folytatható',failed:'hibás',rejected:'elutasítva',waiting_for_input:'pontosítás szükséges'}[run.status]||run.status);box.appendChild(heading);
+ if(run.question_hu){const q=document.createElement('p');q.textContent=run.question_hu;box.appendChild(q);}
+ if(run.work_product){const summary=document.createElement('pre');summary.textContent=run.work_product.summary_hu||JSON.stringify(run.work_product,null,2);box.appendChild(summary);}
+ const list=document.createElement('ol');(run.steps||[]).forEach(step=>{const row=document.createElement('li');row.textContent=(step.description_hu||step.capability)+' — '+step.status+' · '+(step.evidence_count||0)+' bizonyíték';list.appendChild(row);(step.evidence_refs||[]).forEach(ref=>{const proof=document.createElement('div');proof.className='small';proof.textContent='↳ '+(ref.object_id||'objektum')+' · '+(ref.source_ref||'forráshivatkozás')+' · SHA-256 '+(ref.object_hash||'');row.appendChild(proof);});});box.appendChild(list);
+ const audit=document.createElement('small');audit.textContent='Auditlánc: '+(run.audit?.valid?'érvényes':'érvénytelen')+' · '+(run.audit?.events||0)+' esemény';box.appendChild(audit);
+ const trail=document.createElement('details'),trailTitle=document.createElement('summary');trailTitle.textContent='Döntési és végrehajtási napló';trail.appendChild(trailTitle);
+ (run.audit?.event_log||[]).forEach(event=>{const line=document.createElement('div');line.className='small';line.textContent=`#${event.seq} ${event.created_at} · ${event.actor_id} · ${event.kind} · ${JSON.stringify(event.payload||{})} · ${event.hash}`;trail.appendChild(line);});box.appendChild(trail);
+ if(run.audit&&!run.audit.valid){audit.style.color='#b42318';}
+ const approval=(run.steps||[]).find(step=>step.approval_id);
+ if(run.status==='awaiting_approval'&&approval){for(const [label,decision] of [['Jóváhagyás',true],['Elutasítás',false]]){const button=document.createElement('button');button.textContent=label;button.onclick=async()=>{const [status,data]=await api(`/api/goals/${encodeURIComponent(run.run_id)}/approve`,'POST',{approval_id:approval.approval_id,approve:decision});if(status===200)renderGoalRun(data);else addMsg(data.question_hu||'A döntés nem menthető.','bot');};box.appendChild(button);}}
+ if(['paused','failed'].includes(run.status)){const button=document.createElement('button');button.textContent=run.status==='failed'?'Biztonságos újrapróbálás':'Folytatás';button.onclick=async()=>{const [status,data]=await api(`/api/goals/${encodeURIComponent(run.run_id)}/resume`,'POST',{});if(status===200)renderGoalRun(data);else addMsg(data.question_hu||'A futás nem folytatható.','bot');};box.appendChild(button);}
+ return box;
+}
 async function sendText(text){
  if(!token)return;lastSentence=text;addMsg(text,'user');audit('Kérés: '+text);
+ let goalSentence=text;
+ if(pendingGoalText){
+  if(/\b(?:30|60|90)\s*nap\b|20\d{2}-\d{2}(?:-\d{2})?/.test(text))goalSentence=pendingGoalText+' '+text;
+  pendingGoalText='';
+ }
  const note=working('Citizen dolgozik');
+ const [goalStatus,goal]=await api('/api/goals/interpret','POST',{sentence:goalSentence});
+ if(goalStatus===200&&goal.status==='matched'){
+  const [status,data]=await api('/api/goals','POST',{goal_type:goal.goal_type,period_from:goal.period_from,period_to:goal.period_to,facility_ids:[]});note.remove();
+  if(status===200)renderGoalRun(data);else addMsg(data.question_hu||'A célfutás nem indítható.','bot');return;
+ }
+ if(goalStatus===200&&goal.status==='clarification'){pendingGoalText=goalSentence;note.remove();addMsg((goal.question_hu||'Pontosítsd az időszakot.')+' A válaszban megadhatsz például 30 napot, ISO-dátumot vagy dátumtartományt.','bot');return;}
+ if(goalStatus!==200){note.remove();addMsg(goal.question_hu||'A cél értelmezése nem sikerült.','bot');return;}
  const [s,d]=await api('/api/ask','POST',{sentence:text});note.remove();botCard(d);
  if(d.report_hu){$('report').textContent=d.report_hu;loadMap();loadDashboard();}
 }
@@ -598,6 +655,20 @@ function multiChart(d){
  return legend+'<div class="chart-wrap"><div class="chart-tip"></div>'+
   '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;display:block">'+
   grid+lines+labels+'</svg></div>';}
+function pilotEnergyPrompt(){const now=new Date(),month=new Date(now.getFullYear(),now.getMonth()-1,1);return 'Vizsgáld meg az önkormányzati épületek hétvégi energiafogyasztását '+month.getFullYear()+'-'+String(month.getMonth()+1).padStart(2,'0')+' hónapban, keresd meg a kapcsolódó eseményeket és jelezd az intézkedési igényt.';}
+async function loadOperationsSummary(){
+ if(!token)return;const [[status,data],[pilotStatus,pilotData]]=await Promise.all([api('/api/operations/summary','GET'),api('/api/pilot/status','GET')]);
+ if(status!==200)return;const box=$('operations-summary');if(!box)return;box.replaceChildren();
+ const badge=$('pilot-badge');if(pilotStatus===200&&pilotData.pilot?.synthetic){badge.style.display='inline-block';badge.title='A betöltött demonstrációs adatok generáltak, nem valós városi adatok.';}
+ const heading=document.createElement('div');heading.className='ops-head';const title=document.createElement('h2');title.textContent='Városi műveleti áttekintés';heading.appendChild(title);
+ const meta=document.createElement('p');meta.textContent=data.object_count+' objektum · '+data.relationship_count+' kapcsolat · audit '+(data.audit?.valid?'rendben':'HIBÁS');heading.appendChild(meta);box.appendChild(heading);
+ const metrics=[['Objektumok',data.object_count],['Nyitott munkalapok',(data.open_work_orders||[]).length],['Friss magas súlyosságú események',(data.recent_high_severity_events||[]).length],['Degradált / lezárt létesítmények',(data.degraded_facilities||[]).length],['Egészséges adatforrások',(data.sources||[]).filter(x=>x.status==='healthy').length+' / '+(data.sources||[]).length],['Generált adatobjektumok',data.synthetic_object_count]];
+ const cards=document.createElement('div');cards.className='ops-kpis';metrics.forEach(([label,value])=>{const card=document.createElement('article');card.className='ops-kpi';const name=document.createElement('span');name.textContent=label;const number=document.createElement('b');number.textContent=value;card.append(name,number);cards.appendChild(card);});box.appendChild(cards);
+ const domains=document.createElement('p');domains.className='ops-domains';domains.textContent='Ontológiai domain-ek: '+Object.entries(data.domain_counts||{}).map(([key,value])=>key+' '+value).join(' · ');box.appendChild(domains);
+ const lists=document.createElement('div');lists.className='ops-lists';
+ for(const [label,items,detail] of [['Nyitott munkalapok',data.open_work_orders||[],item=>item.state+' · prioritás '+item.priority],['Események · magas súlyosság',data.recent_high_severity_events||[],item=>item.severity+' · '+item.occurred_at],['Létesítmények figyelmet igényelnek',data.degraded_facilities||[],item=>item.state]]){const panel=document.createElement('section');panel.className='ops-list';const h=document.createElement('h3');h.textContent=label;panel.appendChild(h);if(!items.length){const empty=document.createElement('p');empty.textContent='Nincs rögzített tétel.';panel.appendChild(empty);}items.slice(0,5).forEach(item=>{const row=document.createElement('p');row.textContent=item.name+' · '+detail(item)+' · '+item.id;panel.appendChild(row);});lists.appendChild(panel);}box.appendChild(lists);
+ if(pilotStatus===200&&pilotData.pilot?.synthetic){const notice=document.createElement('p');notice.className='ops-demo-note';notice.textContent='PILOT / DEMÓ: a gráf '+pilotData.pilot.object_count+' generált objektumot tartalmaz; minden ilyen rekord assumption/demo forrással van címkézve. Nem valós adat. A hétvégi energia-anomália vizsgálatához előző teljes hónapra kattints:';box.appendChild(notice);const button=document.createElement('button');button.textContent='Energia-eltérés vizsgálata · előző hónap';button.onclick=()=>sendText(pilotEnergyPrompt());box.appendChild(button);}
+}
 async function loadDashboard(){
  if(!token)return;const [s,d]=await api('/api/dashboard','GET');
  if(s!==200)return;
@@ -658,10 +729,18 @@ async function loadDashboard(){
   '<p class="small">Élő frissítés 20 másodpercenként. Minden szám forrásra vezethető vissza.</p>'+
   '</aside></div>';
  $('dashboard').innerHTML=html;bindChartTips();}
-setInterval(()=>{if(token&&document.getElementById('view-dashboard').classList.contains('active'))loadDashboard();},20000);
+setInterval(()=>{if(token&&document.getElementById('view-dashboard').classList.contains('active')){loadDashboard();loadOperationsSummary();}},20000);
 async function loadMap(){
  if(!token)return;
- const [s,d]=await api('/api/map','GET');
+ const [[mapStatus,mapData],[graphStatus,graphData],[sourceStatus,sourceData]]=
+  await Promise.all([api('/api/map','GET'),api('/api/twin/graph','GET'),api('/api/twin/sources','GET')]);
+ if(mapStatus!==200||graphStatus!==200){$('twin-status').textContent='Digitális iker nem érhető el.';return;}
+ twinGraph=graphData;
+ const features=mapData.features||[];
+ const sources=sourceStatus===200?(sourceData.sources||[]):[];
+ const healthy=sources.filter(s=>s.status==='healthy').length;
+ $('twin-status').textContent=(graphData.objects.length+' objektum · '+graphData.relationships.length+
+  ' kapcsolat · '+healthy+'/'+sources.length+' forrás · audit '+(graphData.audit.valid?'rendben':'HIBA'));
  const el=$('map');
  if(window.L){
   if(!map){map=L.map('map');
@@ -669,31 +748,95 @@ async function loadMap(){
     {attribution:'© OpenStreetMap © CARTO'}).addTo(map);}
   markers.forEach(m=>m.remove());markers=[];
   const bounds=[];
-  d.features.forEach(f=>{const [lon,lat]=f.geometry.coordinates;bounds.push([lat,lon]);
-   const colors={green:'#35c759',yellow:'#ffcc00',red:'#ff3b30'};const icon=L.divIcon({className:'',html:'<div class="marker-dot" style="background:'+(colors[f.properties.state]||colors.green)+'"></div>'});
-   const marker=L.marker([lat,lon],{icon}).addTo(map)
-    .bindPopup('<b>'+f.properties.name+'</b><br>'+(f.properties.reason_hu||'')+'<br><button onclick="sendText(\'Vizsgáld az energiát 2026-11-ben: '+
-     f.properties.name+'\')">Elemzés a chatben</button>');
-   markers.push(marker);});
+  features.forEach(f=>{const [lon,lat]=f.geometry.coordinates;bounds.push([lat,lon]);
+   const colors={green:'#35c759',yellow:'#ffcc00',red:'#ff3b30'};
+   const icon=L.divIcon({className:'',html:'<div class="marker-dot" style="background:'+(colors[f.properties.state]||colors.green)+'"></div>'});
+   const marker=L.marker([lat,lon],{icon}).addTo(map);
+   const popup=document.createElement('div');
+   const title=document.createElement('strong');title.textContent=f.properties.name||f.properties.id;
+   const meta=document.createElement('div');meta.textContent=(f.properties.type||'Objektum')+' · '+
+    (f.properties.verification||'ismeretlen')+' · bizalom '+Math.round((f.properties.confidence||0)*100)+'%';
+   const reason=document.createElement('div');reason.textContent=f.properties.reason_hu||'Nincs riasztás.';
+   const button=document.createElement('button');button.textContent='Elemzés a chatben';button.style.marginTop='8px';
+   button.onclick=()=>sendText('Vizsgáld meg ezt az objektumot: '+(f.properties.name||f.properties.id));
+   popup.append(title,meta,reason,button);marker.bindPopup(popup);markers.push(marker);
+  });
   if(bounds.length)map.fitBounds(bounds,{padding:[60,60]});
-  const colors2={green:'#35c759',yellow:'#ffcc00',red:'#ff3b30'};
-  $('sitelist').innerHTML=d.features.map(f=>
-   '<div class="site-row"><div class="site-dot" style="background:'+
-   (colors2[f.properties.state]||colors2.green)+'"></div><div><b>'+
-   f.properties.name+'</b><span>'+(f.properties.reason_hu||'Állapot rendben')+
-   '</span></div></div>').join('')+
-   '<p class="small">Koordináták bemutató értékek, éles üzemben pontosítandók.</p>';
  }else{
-  // Offline fallback: relative SVG/canvas plot, labels inside the frame.
-  el.innerHTML='<canvas id="fallback" width="860" height="520" style="width:100%;height:100%"></canvas>';
-  const c=$('fallback'),x=c.getContext('2d');x.fillStyle='#7fb0ff';x.font='16px system-ui';
-  const pts=d.features.map(f=>f.geometry.coordinates);
-  const lons=pts.map(p=>p[0]),lats=pts.map(p=>p[1]);
-  d.features.forEach(f=>{const [lon,lat]=f.geometry.coordinates;
-   const px=80+(lon-Math.min(...lons))/((Math.max(...lons)-Math.min(...lons))||1)*(c.width-260);
-   const py=c.height-70-(lat-Math.min(...lats))/((Math.max(...lats)-Math.min(...lats))||1)*(c.height-140);
-   x.beginPath();x.arc(px,py,10,0,7);x.fill();x.fillText(f.properties.name,px+16,py+5);});
+  el.replaceChildren();const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 900 600');svg.setAttribute('width','100%');svg.setAttribute('height','100%');
+  const points=features.map(f=>f.geometry.coordinates),lons=points.map(p=>p[0]),lats=points.map(p=>p[1]);
+  features.forEach(f=>{const [lon,lat]=f.geometry.coordinates;const circle=document.createElementNS(svg.namespaceURI,'circle');
+   circle.setAttribute('cx',80+(lon-Math.min(...lons))/((Math.max(...lons)-Math.min(...lons))||1)*720);
+   circle.setAttribute('cy',540-(lat-Math.min(...lats))/((Math.max(...lats)-Math.min(...lats))||1)*480);
+   circle.setAttribute('r','8');circle.setAttribute('fill','#0071e3');svg.appendChild(circle);
+   const label=document.createElementNS(svg.namespaceURI,'text');label.setAttribute('x',Number(circle.getAttribute('cx'))+12);
+   label.setAttribute('y',Number(circle.getAttribute('cy'))+4);label.textContent=f.properties.name||f.properties.id;svg.appendChild(label);});el.appendChild(svg);
  }
- audit('Térkép frissítve: '+d.features.length+' telephely.');
+ const list=$('sitelist');list.replaceChildren();
+ features.forEach(f=>{const row=document.createElement('div');row.className='site-row';
+  const dot=document.createElement('div');dot.className='site-dot';
+  dot.style.background=({green:'#35c759',yellow:'#ffcc00',red:'#ff3b30'})[f.properties.state]||'#8e9aab';
+  const details=document.createElement('div');const title=document.createElement('b');title.textContent=f.properties.name||f.properties.id;
+  const meta=document.createElement('span');meta.textContent=(f.properties.type||'Objektum')+' · '+
+   (f.properties.verification||'ismeretlen')+' · '+(f.properties.reason_hu||'Állapot rendben');
+  details.append(title,meta);row.append(dot,details);list.appendChild(row);});
+ const disclaimer=document.createElement('p');disclaimer.className='small';
+ disclaimer.textContent='Az „ismeretlen / unverified” eredetű és koordinátájú adatok nem tekinthetők ellenőrzött ténynek.';list.appendChild(disclaimer);
+ renderTwinGraph();audit('Digitális iker frissítve: '+features.length+' térképi objektum.');
+}
+function twinMode(mode){
+ const graph=mode==='graph';$('twin-map-pane').classList.toggle('active',!graph);
+ $('twin-graph-pane').classList.toggle('active',graph);
+ $('twin-map-button').classList.toggle('active',!graph);$('twin-graph-button').classList.toggle('active',graph);
+ if(graph)renderTwinGraph();else if(map)setTimeout(()=>map.invalidateSize(),50);
+}
+function renderTwinGraph(){
+ const svg=$('twin-svg');if(!svg||!twinGraph)return;
+ const ns='http://www.w3.org/2000/svg';svg.replaceChildren();
+ const defs=document.createElementNS(ns,'defs'),marker=document.createElementNS(ns,'marker');
+ marker.setAttribute('id','twin-arrow');marker.setAttribute('viewBox','0 0 8 8');marker.setAttribute('refX','7');
+ marker.setAttribute('refY','4');marker.setAttribute('markerWidth','7');marker.setAttribute('markerHeight','7');marker.setAttribute('orient','auto-start-reverse');
+ const arrow=document.createElementNS(ns,'path');arrow.setAttribute('d','M 0 0 L 8 4 L 0 8 z');arrow.setAttribute('fill','#91a2b7');marker.appendChild(arrow);defs.appendChild(marker);svg.appendChild(defs);
+ const domainFilter=$('graph-domain').value;
+ const all=twinGraph.objects||[];
+ const nodes=all.filter(o=>domainFilter==='all'||o.domain===domainFilter).slice(0,180);
+ const byId=new Map(nodes.map(o=>[o.id,o]));
+ const domains=['city','core','logistics','industrial'].filter(d=>nodes.some(o=>o.domain===d));
+ const width=Math.max(640,svg.clientWidth||900),height=Math.max(420,svg.clientHeight||600);
+ svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
+ const positions=new Map();
+ domains.forEach((domain,di)=>{
+  const members=nodes.filter(o=>o.domain===domain);
+  members.forEach((node,i)=>positions.set(node.id,{x:(di+1)*width/(domains.length+1),y:(i+1)*height/(members.length+1)}));
+  const heading=document.createElementNS(ns,'text');heading.setAttribute('x',(di+1)*width/(domains.length+1));heading.setAttribute('y','22');
+  heading.setAttribute('text-anchor','middle');heading.setAttribute('font-size','13');heading.setAttribute('font-weight','700');
+  heading.setAttribute('fill','#8290a3');heading.textContent=({city:'VÁROS',core:'KÖZÖS MAG',logistics:'LOGISZTIKA',industrial:'IPARI PARK'})[domain];svg.appendChild(heading);
+ });
+ (twinGraph.relationships||[]).forEach(edge=>{const a=positions.get(edge.source),b=positions.get(edge.target);if(!a||!b)return;
+  const line=document.createElementNS(ns,'line');line.setAttribute('x1',a.x);line.setAttribute('y1',a.y);line.setAttribute('x2',b.x);line.setAttribute('y2',b.y);line.setAttribute('class','twin-edge');line.setAttribute('marker-end','url(#twin-arrow)');
+  const title=document.createElementNS(ns,'title');title.textContent=edge.type;line.appendChild(title);svg.appendChild(line);
+ });
+ const colors={city:'#0071e3',core:'#6b7280',logistics:'#9a57d1',industrial:'#e1812c'};
+ nodes.forEach(node=>{const p=positions.get(node.id);if(!p)return;
+  const group=document.createElementNS(ns,'g');group.setAttribute('class','twin-node');group.setAttribute('tabindex','0');
+  const circle=document.createElementNS(ns,'circle');circle.setAttribute('cx',p.x);circle.setAttribute('cy',p.y);circle.setAttribute('r','13');circle.setAttribute('fill',colors[node.domain]||'#6b7280');
+  const text=document.createElementNS(ns,'text');text.setAttribute('x',p.x+19);text.setAttribute('y',p.y+4);text.textContent=(node.props.name||node.id).slice(0,30);
+  const title=document.createElementNS(ns,'title');title.textContent=(node.label_hu||node.type)+' · '+node.id;group.append(circle,text,title);
+  group.addEventListener('click',()=>showTwinObject(node));group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showTwinObject(node);}});svg.appendChild(group);
+ });
+ const truncated=(twinGraph.objects||[]).length>nodes.length;
+ $('graph-count').textContent=nodes.length+' / '+all.length+' objektum · '+(twinGraph.relationships||[]).length+' kapcsolat'+(truncated?' · nézetkorlát: 180':'')+
+  (twinGraph.truncated?' · API-részlet':'');
+}
+function showTwinObject(node){
+ const box=$('twin-detail');box.replaceChildren();const title=document.createElement('h3');title.textContent=node.props.name||node.id;box.appendChild(title);
+ const values=[['Típus',node.label_hu||node.type],['Azonosító',node.id],['Domain',node.domain],['Állapot',node.state||'—'],
+  ['Forrás',node.source_id],['Bizonyíték',node.provenance.verification],['Forráshivatkozás',node.provenance.source_ref],
+  ['Rögzítve',node.provenance.observed_at],['Érvényes ettől',node.provenance.valid_time.from],
+  ['Bizalmi érték',Math.round(node.provenance.confidence*100)+'%']];
+ Object.entries(node.props).forEach(([key,value])=>{if(key!=='name')values.push([key,typeof value==='object'?JSON.stringify(value):String(value)]);});
+ values.forEach(([key,value])=>{const row=document.createElement('div');row.className='detail-row';
+  const label=document.createElement('b');label.textContent=key+': ';const val=document.createElement('span');val.textContent=String(value);row.append(label,val);box.appendChild(row);});
 }
 </script></body></html>
